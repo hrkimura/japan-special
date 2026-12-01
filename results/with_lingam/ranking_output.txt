@@ -1,0 +1,245 @@
+  日本の欠損: 12 / 503
+  日本の欠損: 13 / 432
+  日本の欠損: 0 / 73
+  日本の欠損: 25 / 1025
+  日本の欠損: 29 / 1883
+  [WDI × 上下の数%に入る割合] 1位 Somalia, Fed. Rep. (SOM)  日本 20/158
+  [WDI × 単独1位・最下位の割合] 1位 Qatar (QAT)  日本 18/158
+  [WDI × PCA 主成分空間での距離] 1位 Qatar (QAT)  日本 70/154
+  [WDI × PCA 直交距離] 1位 Timor-Leste (TLS)  日本 70/154
+  [WDI × カーネルPCA 再構成誤差] 1位 Singapore (SGP)  日本 76/154
+  [WDI × LOF] 1位 Cyprus (CYP)  日本 26/154
+  [WDI × LiNGAM 外生的な誤差] 1位 Qatar (QAT)  日本 37/156
+  [WDI × マハラノビス距離] 1位 United Arab Emirates (ARE)  日本 18/156
+== WDI: 単位 154、方法 8。日本 28位(総合点 0.269)
+   1. Singapore (SGP)  総合点 0.037
+   2. Djibouti (DJI)  総合点 0.046
+   3. Somalia, Fed. Rep. (SOM)  総合点 0.054
+   4. Afghanistan (AFG)  総合点 0.079
+   5. West Bank and Gaza (PSE)  総合点 0.110
+   6. South Sudan (SSD)  総合点 0.110
+   7. Sudan (SDN)  総合点 0.124
+   8. Qatar (QAT)  総合点 0.132
+   9. Yemen, Republic of (YEM)  総合点 0.132
+  10. Central African Republic (CAF)  総合点 0.147
+  [V-Dem × 上下の数%に入る割合] 1位 Korea, Democratic People’s Republic of (PRK)  日本 41/179
+  [V-Dem × 単独1位・最下位の割合] 1位 Korea, Democratic People’s Republic of (PRK)  日本 122/179
+  [V-Dem × PCA 主成分空間での距離] 1位 Qatar (QAT)  日本 77/159
+  [V-Dem × PCA 直交距離] 1位 Niger (NER)  日本 156/159
+  [V-Dem × カーネルPCA 再構成誤差] 1位 Switzerland (CHE)  日本 142/159
+  [V-Dem × LOF] 1位 Niger (NER)  日本 158/159
+  [V-Dem × LiNGAM 外生的な誤差] 1位 Eswatini (SWZ)  日本 63/156
+  [V-Dem × マハラノビス距離] 1位 Eswatini (SWZ)  日本 65/156
+== V-Dem: 単位 156、方法 8。日本 105位(総合点 0.631)
+   1. Korea, Democratic People’s Republic of (PRK)  総合点 0.049
+   2. Saudi Arabia (SAU)  総合点 0.071
+   3. Afghanistan (AFG)  総合点 0.097
+   4. Qatar (QAT)  総合点 0.103
+   5. Somalia, Fed. Rep. (SOM)  総合点 0.113
+   6. Nicaragua (NIC)  総合点 0.130
+   7. China (CHN)  総合点 0.134
+   8. United Arab Emirates (ARE)  総合点 0.150
+   9. Yemen, Republic of (YEM)  総合点 0.154
+  10. Uruguay (URY)  総合点 0.162
+  [FAO × 単独1位・最下位の割合] 1位 Democratic Republic of the Congo (Democratic Republic of the Congo)  日本 182/182
+  [FAO × 上下の数%に入る割合] 1位 Democratic Republic of the Congo (Democratic Republic of the Congo)  日本 86/182
+  [FAO × PCA 主成分空間での距離] 1位 Hong Kong SAR, China (HKG)  日本 30/145
+  [FAO × PCA 直交距離] 1位 Mongolia (MNG)  日本 80/145
+  [FAO × カーネルPCA 再構成誤差] 1位 Mongolia (MNG)  日本 69/145
+  [FAO × LOF] 1位 Mongolia (MNG)  日本 34/145
+  [FAO × LiNGAM 外生的な誤差] 1位 Dominican Republic (DOM)  日本 39/145
+  [FAO × マハラノビス距離] 1位 Dominican Republic (DOM)  日本 39/145
+== FAO: 単位 143、方法 8。日本 47位(総合点 0.420)
+   1. Korea (KOR)  総合点 0.099
+   2. Albania (ALB)  総合点 0.110
+   3. Portugal (PRT)  総合点 0.110
+   4. Dominican Republic (DOM)  総合点 0.116
+   5. Greece (GRC)  総合点 0.120
+   6. Niger (NER)  総合点 0.166
+   7. Mongolia (MNG)  総合点 0.170
+   8. Croatia (HRV)  総合点 0.172
+   9. Cambodia (KHM)  総合点 0.177
+  10. Papua New Guinea (PNG)  総合点 0.179
+  [WVS第7波 × 単独1位・最下位の割合] 1位 Viet Nam (VNM)  日本 6/66
+  [WVS第7波 × 平均の隔たり] 1位 Egypt, Arab Republic of (EGY)  日本 12/66
+  [WVS第7波 × 上下の数%に入る割合] 1位 Egypt, Arab Republic of (EGY)  日本 5/66
+  [WVS第7波 × PCA 主成分空間での距離] 1位 Viet Nam (VNM)  日本 43/66
+  [WVS第7波 × PCA 直交距離] 1位 Myanmar (MMR)  日本 3/66
+  [WVS第7波 × カーネルPCA 再構成誤差] 1位 Myanmar (MMR)  日本 8/66
+  [WVS第7波 × LOF] 1位 Viet Nam (VNM)  日本 3/66
+  [WVS第7波 × LiNGAM 外生的な誤差] 1位 Egypt, Arab Republic of (EGY)  日本 18/61
+  [WVS第7波 × マハラノビス距離] 1位 Egypt, Arab Republic of (EGY)  日本 15/61
+== WVS第7波: 単位 61、方法 9。日本 6位(総合点 0.199)
+   1. Viet Nam (VNM)  総合点 0.031
+   2. Myanmar (MMR)  総合点 0.064
+   3. Egypt, Arab Republic of (EGY)  総合点 0.078
+   4. Netherlands (NLD)  総合点 0.184
+   5. Korea (KOR)  総合点 0.189
+   6. Japan (JPN)  総合点 0.199
+   7. Jordan (JOR)  総合点 0.209
+   8. China (CHN)  総合点 0.220
+   9. Germany (DEU)  総合点 0.220
+  10. Libya (LBY)  総合点 0.233
+  [ISSP 2021 × 単独1位・最下位の割合] 1位 TW (TW)  日本 2/30
+  [ISSP 2021 × 上下の数%に入る割合] 1位 TW (TW)  日本 2/30
+  [ISSP 2021 × 平均の隔たり] 1位 TW (TW)  日本 5/30
+  [ISSP 2021 × PCA 主成分空間での距離] 1位 TW (TW)  日本 18/30
+  [ISSP 2021 × PCA 直交距離] 1位 Japan (JP)  日本 1/30
+  [ISSP 2021 × カーネルPCA 再構成誤差] 1位 TW (TW)  日本 4/30
+  [ISSP 2021 × LOF] 1位 Japan (JP)  日本 1/30
+  [ISSP 2021 × マハラノビス距離] 1位 TW (TW)  日本 3/30
+  [ISSP 2021 × LiNGAM 外生的な誤差] 1位 TW (TW)  日本 3/30
+== ISSP 2021: 単位 30、方法 9。日本 4位(総合点 0.144)
+   1. TW (TW)  総合点 0.041
+   2. India (IN)  総合点 0.111
+   3. Russian Federation (RU)  総合点 0.122
+   4. Japan (JP)  総合点 0.144
+   5. China (CN)  総合点 0.159
+   6. Slovak Republic (SK)  総合点 0.241
+   7. Philippines (PH)  総合点 0.244
+   8. Poland (PL)  総合点 0.267
+   9. South Africa (ZA)  総合点 0.311
+  10. Mexico (MX)  総合点 0.396
+  [ISSP 2022 × 上下の数%に入る割合] 1位 India (IN)  日本 16/32
+  [ISSP 2022 × 単独1位・最下位の割合] 1位 India (IN)  日本 10/32
+  [ISSP 2022 × 平均の隔たり] 1位 India (IN)  日本 16/32
+  [ISSP 2022 × PCA 主成分空間での距離] 1位 India (IN)  日本 22/32
+  [ISSP 2022 × PCA 直交距離] 1位 India (IN)  日本 4/32
+  [ISSP 2022 × カーネルPCA 再構成誤差] 1位 India (IN)  日本 7/32
+  [ISSP 2022 × LOF] 1位 TW (TW)  日本 3/32
+  [ISSP 2022 × マハラノビス距離] 1位 India (IN)  日本 8/32
+  [ISSP 2022 × LiNGAM 外生的な誤差] 1位 India (IN)  日本 11/32
+== ISSP 2022: 単位 32、方法 9。日本 8位(総合点 0.337)
+   1. India (IN)  総合点 0.035
+   2. Philippines (PH)  総合点 0.094
+   3. TW (TW)  総合点 0.094
+   4. Russian Federation (RU)  総合点 0.215
+   5. Thailand (TH)  総合点 0.260
+   6. Bulgaria (BG)  総合点 0.271
+   7. Denmark (DK)  総合点 0.274
+   8. Japan (JP)  総合点 0.337
+   9. Slovak Republic (SK)  総合点 0.344
+  10. South Africa (ZA)  総合点 0.347
+  [GPS × 単独1位・最下位の割合] 1位 Egypt, Arab Republic of (EGY)  日本 76/76
+  [GPS × PCA 主成分空間での距離] 1位 Hungary (HUN)  日本 15/76
+  [GPS × PCA 直交距離] 1位 Bangladesh (BGD)  日本 51/76
+  [GPS × カーネルPCA 再構成誤差] 1位 South Africa (ZAF)  日本 19/76
+  [GPS × LOF] 1位 Hungary (HUN)  日本 21/76
+  [GPS × LiNGAM 外生的な誤差] 1位 South Africa (ZAF)  日本 35/76
+  [GPS × マハラノビス距離] 1位 Bangladesh (BGD)  日本 21/76
+== GPS: 単位 76、方法 7。日本 20位(総合点 0.447)
+   1. Czechia (CZE)  総合点 0.098
+   2. South Africa (ZAF)  総合点 0.102
+   3. Bangladesh (BGD)  総合点 0.117
+   4. Mexico (MEX)  総合点 0.118
+   5. Nicaragua (NIC)  総合点 0.145
+   6. Egypt, Arab Republic of (EGY)  総合点 0.156
+   7. Hungary (HUN)  総合点 0.188
+   8. Portugal (PRT)  総合点 0.190
+   9. Sweden (SWE)  総合点 0.239
+  10. Croatia (HRV)  総合点 0.244
+  [WALS × 平均の不一致率] 1位 Kisi (kis)  日本 179/321
+  [WALS × PCA 主成分空間での距離] 1位 Wintu (win)  日本 117/321
+  [WALS × PCA 直交距離] 1位 Doyayo (doy)  日本 298/321
+  [WALS × カーネルPCA 再構成誤差] 1位 Kisi (kis)  日本 297/321
+  [WALS × LOF] 1位 Nivkh (niv)  日本 23/321
+  [WALS × 値の珍しさ] 1位 Tiipay (Jamul) (tja)  日本 190/321
+== WALS: 単位 321、方法 6。日本 200位(総合点 0.573)
+   1. Kisi (kis)  総合点 0.119
+   2. Cayuvava (cyv)  総合点 0.131
+   3. Latvian (lat)  総合点 0.147
+   4. Miya (miy)  総合点 0.166
+   5. Kurdish (Central) (krd)  総合点 0.180
+   6. Doyayo (doy)  総合点 0.180
+   7. Turkana (tna)  総合点 0.181
+   8. Oneida (ond)  総合点 0.182
+   9. Paumarí (pau)  総合点 0.187
+  10. Tigré (tgr)  総合点 0.196
+  [Grambank × PCA 主成分空間での距離] 1位 Northern Tosk Albanian (tosk1239)  日本 599/1475
+  [Grambank × PCA 直交距離] 1位 Kwaza (kwaz1243)  日本 936/1475
+  [Grambank × カーネルPCA 再構成誤差] 1位 Taulil (taul1251)  日本 911/1475
+  [Grambank × LOF] 1位 Yurok (yuro1248)  日本 1140/1475
+  [Grambank × 値の珍しさ] 1位 Tariana (tari1256)  日本 484/1475
+== Grambank: 単位 1475、方法 5。日本 867位(総合点 0.552)
+   1. Lavukaleve (lavu1241)  総合点 0.058
+   2. Movima (movi1243)  総合点 0.059
+   3. Irish (iris1253)  総合点 0.063
+   4. Yele (yele1255)  総合点 0.065
+   5. Polish (poli1260)  総合点 0.071
+   6. Pnar (pnar1238)  総合点 0.074
+   7. Noon (noon1242)  総合点 0.091
+   8. Olo (oloo1241)  総合点 0.093
+   9. Breton (bret1244)  総合点 0.096
+  10. Merei (mere1242)  総合点 0.097
+  [Ethnographic Atlas × 平均の不一致率] 1位 Tuareg Ahaggar (Cc9)  日本 12/939
+  [Ethnographic Atlas × PCA 主成分空間での距離] 1位 Comox (Nb14)  日本 84/939
+  [Ethnographic Atlas × PCA 直交距離] 1位 Tuareg Ahaggar (Cc9)  日本 123/939
+  [Ethnographic Atlas × カーネルPCA 再構成誤差] 1位 Tuareg Ahaggar (Cc9)  日本 46/939
+  [Ethnographic Atlas × LOF] 1位 Nabesna (Na1)  日本 77/939
+  [Ethnographic Atlas × 値の珍しさ] 1位 Punjabi (Ea13)  日本 48/939
+== Ethnographic Atlas: 単位 939、方法 6。日本 1位(総合点 0.069)
+   1. Japanese (Ed5)  総合点 0.069
+   2. Lithuanian Tatar (ch23)  総合点 0.073
+   3. Punjabi (Ea13)  総合点 0.080
+   4. Herero (Ab1)  総合点 0.085
+   5. Manus (Ig9)  総合点 0.085
+   6. Kerala (Eg6)  総合点 0.088
+   7. Uttar Pradesh (Ef11)  総合点 0.095
+   8. Okinawans (Ed7)  総合点 0.105
+   9. Bemba (Ac3)  総合点 0.105
+  10. Udmurt (ch26)  総合点 0.105
+  [SCCS × 平均の不一致率] 1位 Tuareg Ahaggar (SCCS41)  日本 11/182
+  [SCCS × PCA 主成分空間での距離] 1位 Javanese (SCCS83)  日本 3/182
+  [SCCS × PCA 直交距離] 1位 Tuareg Ahaggar (SCCS41)  日本 61/182
+  [SCCS × カーネルPCA 再構成誤差] 1位 Tuareg Ahaggar (SCCS41)  日本 11/182
+  [SCCS × LOF] 1位 Tuareg Ahaggar (SCCS41)  日本 34/182
+  [SCCS × 値の珍しさ] 1位 Blin (SCCS38)  日本 66/183
+== SCCS: 単位 182、方法 6。日本 12位(総合点 0.169)
+   1. Negri Sembilan (SCCS82)  総合点 0.055
+   2. Fur (SCCS29)  総合点 0.086
+   3. Javanese (SCCS83)  総合点 0.099
+   4. Tuareg Ahaggar (SCCS41)  総合点 0.125
+   5. Igbo (SCCS17)  総合点 0.125
+   6. Songhai (SCCS24)  総合点 0.145
+   7. Marquesans (SCCS105)  総合点 0.147
+   8. Rwala (SCCS46)  総合点 0.147
+   9. Teda (SCCS40)  総合点 0.156
+  10. Wodaabe Fulani (SCCS25)  総合点 0.158
+  [統合A × 単独1位・最下位の割合] 1位 Afghanistan (AFG)  日本 36/155
+  [統合A × 上下の数%に入る割合] 1位 Afghanistan (AFG)  日本 22/155
+  [統合A × PCA 主成分空間での距離] 1位 Lesotho (LSO)  日本 10/155
+  [統合A × PCA 直交距離] 1位 Mongolia (MNG)  日本 92/155
+  [統合A × カーネルPCA 再構成誤差] 1位 Mongolia (MNG)  日本 81/155
+  [統合A × LOF] 1位 Mongolia (MNG)  日本 25/155
+  [統合A × LiNGAM 外生的な誤差] 1位 Lesotho (LSO)  日本 4/155
+  [統合A × マハラノビス距離] 1位 Lesotho (LSO)  日本 4/155
+== 統合A: 単位 155、方法 8。日本 21位(総合点 0.221)
+   1. Switzerland (CHE)  総合点 0.046
+   2. Hong Kong SAR, China (HKG)  総合点 0.062
+   3. Lesotho (LSO)  総合点 0.069
+   4. Niger (NER)  総合点 0.107
+   5. Singapore (SGP)  総合点 0.116
+   6. Timor-Leste (TLS)  総合点 0.131
+   7. United Arab Emirates (ARE)  総合点 0.135
+   8. China (CHN)  総合点 0.142
+   9. Tajikistan (TJK)  総合点 0.144
+  10. Afghanistan (AFG)  総合点 0.165
+  [統合B × 単独1位・最下位の割合] 1位 Myanmar (MMR)  日本 6/60
+  [統合B × 上下の数%に入る割合] 1位 Myanmar (MMR)  日本 6/60
+  [統合B × PCA 主成分空間での距離] 1位 Tajikistan (TJK)  日本 7/60
+  [統合B × PCA 直交距離] 1位 Mongolia (MNG)  日本 21/60
+  [統合B × カーネルPCA 再構成誤差] 1位 Mongolia (MNG)  日本 18/60
+  [統合B × LOF] 1位 Korea (KOR)  日本 4/60
+  [統合B × LiNGAM 外生的な誤差] 1位 Ethiopia (ETH)  日本 4/60
+  [統合B × マハラノビス距離] 1位 Ethiopia (ETH)  日本 3/60
+== 統合B: 単位 60、方法 8。日本 4位(総合点 0.144)
+   1. Ethiopia (ETH)  総合点 0.075
+   2. Tajikistan (TJK)  総合点 0.090
+   3. Myanmar (MMR)  総合点 0.117
+   4. Japan (JPN)  総合点 0.144
+   5. Netherlands (NLD)  総合点 0.156
+   6. Hong Kong SAR, China (HKG)  総合点 0.158
+   7. Libya (LBY)  総合点 0.175
+   8. Nigeria (NGA)  総合点 0.187
+   9. China (CHN)  総合点 0.204
+  10. Korea (KOR)  総合点 0.217

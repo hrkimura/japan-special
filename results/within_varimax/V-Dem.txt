@@ -1,0 +1,28 @@
+==== V-Dem: 国 156、指標 290
+  平行分析の因子数 9 → 使う因子数 6
+  F1 正: v2x_clpol(+0.99) / v2x_diagacc(+0.99) / v2x_freexp(+0.98) / v2x_freexp_altinf(+0.98) / v2x_electoral_integrity(+0.98) / v2x_accountability(+0.97)
+  F1 負: v2xnp_pres(-0.89) / v2x_neopat(-0.84) / v2csstruc_0(-0.74) / v2exdfdshs(-0.63)
+     得点の高い国: DNK, IRL, EST, NOR, SWE  低い国: PRK, NIC, BLR, TKM, CHN
+  F2 正: v2x_corr(+0.76) / v2xnp_regcorr(+0.73) / v2x_pubcorr(+0.70) / v2x_execorr(+0.68) / v2xnp_client(+0.67) / v2csantimv(+0.50)
+  F2 負: v2xeg_eqdr(-0.74) / v2pehealth(-0.72) / v2peedueq(-0.70) / v2excrptps(-0.70)
+     得点の高い国: HTI, MDG, COD, CAF, LBN  低い国: ARE, QAT, HKG, SGP, OMN
+  F3 正: v2x_ex_hereditary(+0.40) / v2smlawpr(+0.30) / v2exctlhs_3(+0.29) / v2exrmhsol_3(+0.25) / v2strenarm(+0.25) / v2smgovshutcap(+0.21)
+  F3 負: v2ellocgov(-0.34) / v2x_mpi(-0.31) / v2x_regime_amb(-0.30) / v2x_regime(-0.30)
+     得点の高い国: JOR, SGP, MAR, TZA, KWT  低い国: NIC, BLR, AFG, BEL, BOL
+  F4 正: v2x_ex_military(+0.44) / v2smorgtypes_7(+0.37) / v2exctlhs_5(+0.34) / v2exctlhs_6(+0.31) / v2exfxtmhs(+0.30) / v2smorgtypes_8(+0.30)
+  F4 負: v2xlg_elecreg(-0.80) / v2x_elecreg(-0.78) / v2fsuffrage(-0.77) / v2xex_elecleg(-0.75)
+     得点の高い国: NER, HTI, SYR, SOM, KWT  低い国: TUR, NIC, HUN, ECU, RUS
+  F5 正: v2ex_hogw(+0.83) / v2ex_legconhog(+0.72) / v2exdfpphs(+0.69) / v2x_ex_confidence(+0.52) / v2smhargr_2(+0.44) / v2ex_legconhos(+0.41)
+  F5 負: v2exdfdmhs(-0.86) / v2exdfcbhs(-0.82) / v2exdfcbhs_rec(-0.80) / v2x_ex_direlect(-0.73)
+     得点の高い国: KHM, ETH, PAK, IRQ, GEO  低い国: CHL, URY, CRI, DOM, BEN
+  F6 正: v2regdur(+0.26) / v2smfordom(+0.25) / v2smhargr_6(+0.21) / v2exctlhs_3(+0.21) / v2smpolsoc(+0.21) / v2exrmhsol_5(+0.21)
+  F6 負: v2clslavef(-0.50) / v2clsocgrp(-0.47) / v2xcl_slave(-0.45) / v2cldmovew(-0.42)
+     得点の高い国: AFG, GTM, PRK, LAO, SWZ  低い国: GAB, BLR, SRB, NER, BEN
+  正規性 F1: Shapiro p=5e-07、歪度 -0.57、尖度 -0.81
+  正規性 F2: Shapiro p=0.0688、歪度 -0.01、尖度 -0.71
+  正規性 F3: Shapiro p=0.000408、歪度 +0.73、尖度 +0.46
+  正規性 F4: Shapiro p=3.13e-10、歪度 +1.36、尖度 +1.81
+  正規性 F5: Shapiro p=0.00113、歪度 +0.16、尖度 -1.01
+  正規性 F6: Shapiro p=0.961、歪度 -0.11、尖度 +0.32
+  順序: F6 → F4 → F5 → F2 → F3 → F1
+  確かな辺: 0本

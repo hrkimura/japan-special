@@ -1,0 +1,8 @@
+[V-Dem] record: 指標数=514 国数=179 日本の順位=93 p=0.520 上位: PRK:0.120, DNK:0.099, AFG:0.071, NIC:0.058, SWE:0.052, CHE:0.051
+[V-Dem] tail: 指標数=514 国数=179 日本の順位=40 p=0.229 上位: PRK:0.239, DNK:0.187, ERI:0.178, CHE:0.171, AFG:0.170, NIC:0.147
+  指標ごと: BYでq<0.05は0件
+FAOの年 2024
+[FAO] record: 指標数=101 国数=182 日本の順位=172 p=0.945 上位: Democratic Republic of the Congo:0.085, Chad:0.064, Niger:0.062, Mongolia:0.047, Iceland:0.045, Belgium:0.044
+[FAO] tail: 指標数=101 国数=182 日本の順位=86 p=0.473 上位: Democratic Republic of the Congo:0.150, Chad:0.144, Niger:0.122, Myanmar:0.102, Iceland:0.093, Bahamas:0.091
+  指標ごと: BYでq<0.05は0件
+データ間のHolm補正(V-Dem, FAO): [1. 1.]

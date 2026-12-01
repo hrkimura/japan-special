@@ -1,0 +1,38 @@
+  日本の欠損: 25 / 1025
+  日本の欠損: 29 / 1883
+WVS第7波: (66, 773)
+WVS第7波(中立を除く): (66, 751)
+統合A: (155, 1011)
+統合B: (60, 1860)
+設定                             K=2   K=3   K=5   K=8  ...   k=5   k=8  k=10  k=15
+データ           方法                                      ...                        
+WVS第7波        PCA 主成分空間での距離   24.0  28.0  43.0  51.0  ...   NaN   NaN   NaN   NaN
+              PCA 直交距離        10.0   9.0   3.0   3.0  ...   NaN   NaN   NaN   NaN
+              LOF              NaN   NaN   NaN   NaN  ...   3.0   6.0   7.0  11.0
+WVS第7波(中立を除く) PCA 主成分空間での距離   24.0  33.0  44.0  49.0  ...   NaN   NaN   NaN   NaN
+              PCA 直交距離        16.0  13.0   9.0   7.0  ...   NaN   NaN   NaN   NaN
+              LOF              NaN   NaN   NaN   NaN  ...   7.0  10.0  12.0  28.0
+統合A           PCA 主成分空間での距離  107.0  35.0  10.0  19.0  ...   NaN   NaN   NaN   NaN
+              PCA 直交距離        32.0  48.0  92.0  86.0  ...   NaN   NaN   NaN   NaN
+              LOF              NaN   NaN   NaN   NaN  ...  25.0  22.0  16.0  26.0
+統合B           PCA 主成分空間での距離    7.0   4.0   7.0  22.0  ...   NaN   NaN   NaN   NaN
+              PCA 直交距離        17.0  24.0  21.0  16.0  ...   NaN   NaN   NaN   NaN
+              LOF              NaN   NaN   NaN   NaN  ...   4.0   7.0   7.0  12.0
+
+[12 rows x 11 columns]
+
+p<0.10 の設定の数 / 設定の数
+                             sum  count
+データ           方法                       
+WVS第7波        PCA 主成分空間での距離    0      6
+              PCA 直交距離         4      6
+              LOF              2      5
+WVS第7波(中立を除く) PCA 主成分空間での距離    0      6
+              PCA 直交距離         1      6
+              LOF              0      5
+統合A           PCA 主成分空間での距離    1      6
+              PCA 直交距離         0      6
+              LOF              0      5
+統合B           PCA 主成分空間での距離    1      6
+              PCA 直交距離         0      6
+              LOF              1      5

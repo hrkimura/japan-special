@@ -1,0 +1,20 @@
+==== 地形: 国 157、指標 9
+  平行分析の因子数 3 → 使う因子数 3
+  F1 の尺度: 指標 3個
+  F2 の尺度: 指標 2個
+  F3 の尺度: 指標 2個
+  尺度どうしの相関の絶対値: 最大 0.16
+  F1 正: rugged(+0.98) / rugged_pc(+0.98) / rugged_popw(+0.76) / soil(+0.13) / near_coast(+0.09) / abs_lat(+0.05)
+  F1 負: desert(-0.18) / tropical(-0.17) / dist_coast(-0.04) / abs_lat(+0.05)
+     得点の高い国: LSO, RWA, LBN, NPL, TJK  低い国: SGP, NLD, BEN, BGD, MRT
+  F2 正: abs_lat(+0.98) / soil(+0.19) / rugged(+0.11) / dist_coast(+0.11) / rugged_pc(+0.09) / desert(+0.01)
+  F2 負: tropical(-0.76) / rugged_popw(-0.11) / near_coast(-0.07) / desert(+0.01)
+     得点の高い国: FIN, NOR, SWE, RUS, CAN  低い国: GAB, COG, SGP, GNQ, UGA
+  F3 正: dist_coast(+0.79) / desert(+0.30) / abs_lat(-0.00) / rugged_popw(-0.00) / rugged(-0.03) / rugged_pc(-0.08)
+  F3 負: near_coast(-0.79) / soil(-0.38) / tropical(-0.20) / rugged_pc(-0.08)
+     得点の高い国: KAZ, KGZ, RUS, MNG, UZB  低い国: BHR, HKG, SGP, MUS, TTO
+  正規性 F1: Shapiro p=1.5e-10、歪度 +1.48、尖度 +3.04
+  正規性 F2: Shapiro p=1.6e-08、歪度 -0.25、尖度 -1.42
+  正規性 F3: Shapiro p=2.15e-05、歪度 +0.44、尖度 -0.32
+  順序: F2 → F3 → F1
+  確かな辺: 0本

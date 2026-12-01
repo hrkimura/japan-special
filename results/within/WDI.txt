@@ -1,0 +1,41 @@
+==== WDI: 国 156、指標 165
+  平行分析の因子数 9 → 使う因子数 6
+  F1 の尺度: 指標 82個
+  F2 の尺度: 指標 6個
+  F3 の尺度: 指標 15個
+  F4 の尺度: 指標 19個
+  F5 の尺度: 指標 1個
+  F6 の尺度: 指標 1個
+  尺度どうしの相関の絶対値: 最大 0.65
+  F1 正: SP.POP.1014.FE.5Y(+0.98) / SP.POP.0509.FE.5Y(+0.97) / SP.POP.0004.FE.5Y(+0.96) / SP.POP.0014.MA.ZS(+0.95) / SP.POP.1519.FE.5Y(+0.95) / SP.DYN.CBRT.IN(+0.95)
+  F1 負: SP.POP.5559.MA.5Y(-0.96) / SP.POP.5054.MA.5Y(-0.95) / SP.POP.5559.FE.5Y(-0.94) / SP.POP.6569.MA.5Y(-0.94)
+     得点の高い国: CAF, TCD, SSD, BDI, COD  低い国: JPN, HKG, CHE, DEU, ITA
+  F2 正: SH.STA.DIAB.ZS(+0.52) / SL.UEM.NEET.FE.ME.ZS(+0.52) / TM.VAL.MRCH.AL.ZS(+0.39) / SL.UEM.NEET.ME.ZS(+0.36) / TX.VAL.MRCH.AL.ZS(+0.36) / TM.VAL.MRCH.OR.ZS(+0.34)
+  F2 負: SL.TLF.CACT.FM.ZS(-0.94) / SL.TLF.TOTL.FE.ZS(-0.89) / SL.TLF.CACT.FE.ZS(-0.86) / SL.TLF.ACTI.FE.ZS(-0.81)
+     得点の高い国: AFG, YEM, SYR, IRQ, DZA  低い国: BDI, MDG, NGA, MOZ, MDA
+  F3 正: SP.POP.3034.MA.5Y(+0.91) / SP.POP.3539.FE.5Y(+0.89) / SP.POP.3034.FE.5Y(+0.88) / SP.POP.3539.MA.5Y(+0.87) / SP.POP.1564.TO.ZS(+0.77) / SP.POP.1564.MA.ZS(+0.74)
+  F3 負: SP.POP.DPND(-0.72) / SP.POP.TOTL.FE.ZS(-0.71) / SP.DYN.CDRT.IN(-0.55) / EG.FEC.RNEW.ZS(-0.40)
+     得点の高い国: QAT, ARE, KWT, BHR, OMN  低い国: CAF, NER, SOM, COD, MLI
+  F4 正: SL.UEM.1524.MA.ZS(+0.71) / SL.UEM.TOTL.MA.ZS(+0.71) / SL.UEM.1524.ZS(+0.70) / SL.UEM.TOTL.ZS(+0.70) / SL.UEM.TOTL.FE.ZS(+0.62) / SL.UEM.1524.FE.ZS(+0.62)
+  F4 負: SL.EMP.TOTL.SP.MA.ZS(-0.92) / SL.EMP.1524.SP.MA.ZS(-0.86) / SL.TLF.CACT.MA.ZS(-0.85) / SL.TLF.ACTI.MA.ZS(-0.84)
+     得点の高い国: DJI, SWZ, ZAF, SOM, LBY  低い国: KHM, QAT, TZA, NER, MDG
+  F5 正: NY.GNP.PCAP.KD(+0.58) / NY.GDP.PCAP.CD(+0.56) / SM.POP.TOTL.ZS(+0.54) / GOV_WGI_CC_EST(+0.53) / GOV_WGI_RL_EST(+0.47) / GOV_WGI_RQ_EST(+0.47)
+  F5 負: SP.POP.TOTL.FE.ZS(-0.39) / SP.RUR.TOTL.ZS(-0.39) / SL.EMP.VULN.MA.ZS(-0.36) / SL.EMP.SELF.MA.ZS(-0.35)
+     得点の高い国: QAT, ARE, KWT, BHR, SGP  低い国: CUB, CHN, MMR, MDG, PHL
+  F6 正: SE.SEC.DURS(+0.47) / TM.VAL.MRCH.R2.ZS(+0.30) / SE.PRM.AGES(+0.27) / SL.IND.EMPL.ZS(+0.27) / SP.DYN.CDRT.IN(+0.27) / SP.POP.3539.MA.5Y(+0.27)
+  F6 負: SP.POP.2024.MA.5Y(-0.45) / SP.POP.2529.FE.5Y(-0.45) / SP.POP.2024.FE.5Y(-0.40) / SE.PRM.DURS(-0.39)
+     得点の高い国: SVK, DEU, TUR, TKM, ROU  低い国: SGP, CRI, HND, BWA, JAM
+  正規性 F1: Shapiro p=4.13e-05、歪度 +0.11、尖度 -1.18
+  正規性 F2: Shapiro p=5.23e-09、歪度 +1.09、尖度 +0.54
+  正規性 F3: Shapiro p=6.04e-11、歪度 +1.82、尖度 +6.23
+  正規性 F4: Shapiro p=0.00218、歪度 +0.66、尖度 +0.97
+  正規性 F5: Shapiro p=9.1e-18、歪度 +2.81、尖度 +8.93
+  正規性 F6: Shapiro p=8.18e-10、歪度 +0.34、尖度 -0.10
+  順序: F6 → F1 → F5 → F3 → F2 → F4
+  F5 → F3: 出現確率 0.978〜0.990 係数 +0.65 確か
+  F3 → F2: 出現確率 0.825〜0.844 係数 +0.39 確か
+  F2 → F4: 出現確率 0.786〜0.814 係数 +0.65 
+  F1 → F5: 出現確率 0.682〜0.730 係数 -0.42 
+  F3 → F4: 出現確率 0.662〜0.698 係数 -0.29 
+  F1 → F2: 出現確率 0.500〜0.527 係数 +0.24 
+  確かな辺: 2本

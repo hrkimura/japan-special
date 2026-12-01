@@ -1,0 +1,515 @@
+ind,name,N,rank_top,rank_bottom,JPN,median,p,q_BY
+v2clstown,State ownership of economy,179,1,179,2.98,0.717,0.0111731843575419,1.0
+v2psparban,Party ban,179,2,178,2.61,1.223,0.0223463687150838,1.0
+v2peedueq,Educational equality,179,2,178,3.391,0.445,0.0223463687150838,1.0
+v2xeg_eqprotec,Equal protection index,179,3,177,0.978,0.651,0.0335195530726257,1.0
+v2xeg_eqdr,Equal distribution of resources index,179,3,177,0.973,0.589,0.0335195530726257,1.0
+v2dlcountr,Respect counterarguments,179,3,177,2.7,0.489,0.0335195530726257,1.0
+v2ellocons,Lower chamber election consecutive,179,3,177,44.0,11.0,0.0335195530726257,1.0
+v2clacjust,Social class equality in respect for civil liberty,179,3,177,3.321,1.058,0.0335195530726257,1.0
+v2x_frassoc_thick,Freedom of association thick index  ,179,3,177,0.924,0.721,0.0335195530726257,1.0
+v2clrgunev,Subnational civil liberties unevenness,179,3,177,2.622,0.647,0.0335195530726257,1.0
+v2lgsrvlo,Lower chamber members serve in government,168,3,166,2.246,-0.736,0.03571428571428571,1.0
+v2elsnlfc_21,v2elsnlfc_21,135,3,135,1.0,0.0,0.044444444444444446,1.0
+v2pepwrsoc,Power distributed by social group,179,4,176,2.903,0.926,0.0446927374301676,1.0
+v2smgovsm,Government social media shut down in practice ,179,4,176,1.941,0.986,0.0446927374301676,1.0
+v2cseeorgs,CSO entry and exit,179,4,176,3.002,1.102,0.0446927374301676,1.0
+v2x_egal,Egalitarian component index,179,4,176,0.944,0.586,0.0446927374301676,1.0
+v2cacritic,Academics as critics ,175,4,172,2.491,0.394,0.045714285714285714,1.0
+v2stcritapparm,Criteria for appointment decisions in the armed forces,179,5,175,2.526,0.161,0.055865921787709494,1.0
+v2clrelig,Freedom of religion,179,5,175,2.579,1.286,0.055865921787709494,1.0
+v2pehealth,Health equality,179,5,175,3.19,0.427,0.055865921787709494,1.0
+v2juaccnt,Judicial accountability,178,5,174,3.055,0.734,0.056179775280898875,1.0
+v2lgstafflo,Lower chamber staff,168,5,164,2.434,0.21700000000000003,0.05952380952380952,1.0
+v2elirreg,Election other voting irregularities,162,5,158,2.366,0.2025,0.06172839506172839,1.0
+v2x_feduni,Division of power index,179,6,175,0.991,0.469,0.0670391061452514,1.0
+v2cltrnslw,Transparent laws with predictable enforcement,179,6,174,3.084,0.504,0.0670391061452514,1.0
+v2csantimv,CSO anti-system movements,179,174,6,-2.693,-0.522,0.0670391061452514,1.0
+v2jupoatck,Government attacks on judiciary,179,6,174,2.537,0.759,0.0670391061452514,1.0
+v2xel_regelec,Regional government index,179,6,175,0.988,0.173,0.0670391061452514,1.0
+v2smpolcap,Political parties cyber security capacity ,179,7,173,1.811,-0.509,0.0782122905027933,1.0
+v2smgovsmmon,Government social media monitoring ,179,7,173,2.303,-0.026,0.0782122905027933,1.0
+v2regidnr,Regime ID,177,171,7,906.0,9511.0,0.07909604519774012,1.0
+v2elrgpwr,Regional offices relative power,139,6,134,2.3,0.237,0.08633093525179857,1.0
+v2elsnmrfc_21,v2elsnmrfc_21,135,6,135,1.0,0.0,0.08888888888888889,1.0
+v2jucorrdc,Judicial corruption decision,179,8,172,2.68,0.213,0.0893854748603352,1.0
+v2x_EDcomp_thick,Electoral component index,179,8,173,0.907,0.581,0.0893854748603352,1.0
+v2csreprss,CSO repression,179,8,172,2.933,0.934,0.0893854748603352,1.0
+v2smparab,Party dissemination of false information abroad ,179,8,172,1.599,-0.409,0.0893854748603352,1.0
+v2lgqstexp,Legislature questions officials in practice,168,8,161,2.243,0.8625,0.09523809523809523,1.0
+v2elfrcamp,Election free campaign media,162,8,155,2.281,0.9735,0.09876543209876543,1.0
+v2elffelr,Subnational elections free and fair,160,8,153,2.931,0.8845000000000001,0.1,1.0
+v2elffelrbin,Subnational elections held,179,9,172,1.339,-0.101,0.1005586592178771,1.0
+v2dlreason,Reasoned justification,179,9,171,2.459,0.551,0.1005586592178771,1.0
+v2ellocumul,Lower chamber election cumulative,179,9,173,44.0,18.0,0.1005586592178771,1.0
+v2clsocgrp,Social group equality in respect for civil liberties,179,9,171,2.646,0.894,0.1005586592178771,1.0
+v2lgdsadlobin,Representation of disadvantaged social groups binary,168,160,9,-1.492,0.624,0.10714285714285714,1.0
+v2smgovshut,Government Internet shut down in practice ,179,10,170,1.904,1.021,0.11173184357541899,1.0
+v2jupack,Court packing,179,10,170,1.84,0.87,0.11173184357541899,1.0
+v2xcs_ccsi,Core civil society index,179,10,170,0.95,0.721,0.11173184357541899,1.0
+v2exdjdshg,HOG dissolution in practice,117,7,111,1.624,-0.44,0.11965811965811966,1.0
+v2clprptyw,Property rights for women,179,11,169,2.641,1.344,0.12290502793296089,1.0
+v2xeg_eqaccess,Equal access index,179,11,169,0.918,0.651,0.12290502793296089,1.0
+v2exdfvths,HOS veto power in practice,179,169,11,-3.078,-0.218,0.12290502793296089,1.0
+v2xel_locelec,Local government index,172,11,162,0.991,0.843,0.12790697674418605,1.0
+v2x_egaldem,Egalitarian democracy index,179,12,168,0.758,0.317,0.1340782122905028,1.0
+v2cagenmob,Mass mobilization,175,164,12,-2.132,0.19,0.13714285714285715,1.0
+v2cacamps,Political polarization,175,164,12,-1.738,0.327,0.13714285714285715,1.0
+v2lglegplo,Lower chamber legislates in practice,168,12,157,2.06,1.065,0.14285714285714285,1.0
+v2ellocpwr,Local offices relative power,166,12,155,2.42,1.113,0.14457831325301204,1.0
+v2clkill,Freedom from political killings,179,13,167,3.113,1.366,0.1452513966480447,1.0
+v2caautmob,Mobilization for autocracy,175,162,14,-2.069,-0.6,0.16,1.0
+v2ddlexor,Enforcement of Constitutional changes through popular vote,179,15,179,2.0,1.0,0.16759776536312848,1.0
+v2x_ex_party,Ruling party dimension index,179,15,168,0.375,0.1,0.16759776536312848,1.0
+v2smprivex,Privacy protection by law exists,179,15,165,1.693,0.33,0.16759776536312848,1.0
+v2exdjcbhg,HOG appoints cabinet in practice,117,10,108,2.021,0.145,0.17094017094017094,1.0
+v2psbars,Barriers to parties,179,16,164,2.476,1.2,0.1787709497206704,1.0
+v2exctlhg_2,v2exctlhg_2,117,11,109,0.75,0.25,0.18803418803418803,1.0
+v2x_gencl,Women civil liberties index,179,17,164,0.927,0.693,0.18994413407821228,1.0
+v2jupurge,Judicial purges,179,17,163,2.23,0.929,0.18994413407821228,1.0
+v2x_egaldem_stock,Egalitarian Democracy Stock,173,17,157,0.427,0.148,0.19653179190751446,1.0
+v2smpolsoc,Polarization of society ,179,18,162,1.559,-0.438,0.2011173184357542,1.0
+v2x_pubcorr,Public sector corruption index,179,162,18,0.036,0.519,0.2011173184357542,1.0
+v2x_corr,Political corruption index,179,162,18,0.05,0.507,0.2011173184357542,1.0
+v2elsnmrfc_1,v2elsnmrfc_1,135,135,14,0.0,0.875,0.2074074074074074,1.0
+v2elintim,Election government intimidation,162,17,147,1.867,0.2385,0.20987654320987653,1.0
+v2elaccept,Election losers accept results,162,17,146,1.607,0.45899999999999996,0.20987654320987653,1.0
+v2smprivcon,Privacy protection by law content ,171,18,154,1.52,0.303,0.21052631578947367,1.0
+v2exthftps,Public sector theft,179,19,161,2.282,-0.277,0.2122905027932961,1.0
+v2x_delibdem,Deliberative democracy index,179,19,162,0.729,0.329,0.2122905027932961,1.0
+v2xcl_acjst,Access to justice,179,19,161,0.955,0.676,0.2122905027932961,1.0
+v2psnatpar,National party control,179,161,19,-1.776,0.296,0.2122905027932961,1.0
+v2xcl_rol,Equality before the law and individual liberty index,179,19,161,0.958,0.72,0.2122905027932961,1.0
+v2smdefabu,Abuse of defamation and copyright law by elites ,179,19,161,1.968,0.128,0.2122905027932961,1.0
+v2excrptps,Public sector corrupt exchanges,179,19,161,2.053,-0.369,0.2122905027932961,1.0
+v2exfemhog,HOG female,118,13,118,1.0,0.0,0.22033898305084745,1.0
+v2exrmhgnp_2,v2exrmhgnp_2,117,13,107,0.75,0.25,0.2222222222222222,1.0
+v2stcritrecadm,Criteria for appointment decisions in the state administration,179,20,160,1.737,0.298,0.22346368715083798,1.0
+v2x_rule,Rule of law index,179,20,160,0.956,0.564,0.22346368715083798,1.0
+v2x_clpriv,Private civil liberties index,179,20,160,0.917,0.747,0.22346368715083798,1.0
+v2clacjstw,Access to justice for women,179,20,160,2.433,0.786,0.22346368715083798,1.0
+v2x_civlib,Civil liberties index,179,20,160,0.925,0.741,0.22346368715083798,1.0
+v2clacjstm,Access to justice for men,179,20,160,2.503,0.735,0.22346368715083798,1.0
+v2exdfpphs,HOS proposes legislation in practice,179,21,159,2.708,0.072,0.2346368715083799,1.0
+v2xcl_prpty,Property rights,179,21,159,0.924,0.77,0.2346368715083799,1.0
+v2xdl_delib,Deliberative component index,179,21,160,0.901,0.608,0.2346368715083799,1.0
+v2smarrest,Arrests for political content ,179,21,159,2.292,-0.064,0.2346368715083799,1.0
+v2mecenefi,Internet censorship effort,178,21,158,2.014,0.5455000000000001,0.23595505617977527,1.0
+v2lgcomslo,Lower chamber committees,168,20,149,2.114,0.9684999999999999,0.23809523809523808,1.0
+v2x_libdem_stock,Liberal Democracy Stock,167,20,148,0.445,0.152,0.23952095808383234,1.0
+v2psorgs,Party organizations,179,22,158,2.173,0.934,0.24581005586592178,1.0
+v2x_horacc,Horizontal accountability index,179,22,158,1.458,0.431,0.24581005586592178,1.0
+v2x_regime_amb,Regimes of the world -- the RoW measure with categories for ambiguous cases,179,22,179,9.0,4.0,0.24581005586592178,1.0
+v2juhccomp,Compliance with high court,179,22,158,2.029,0.849,0.24581005586592178,1.0
+v2exfxtmhs,HOS term length by law,179,22,179,100.0,5.0,0.24581005586592178,1.0
+v2eldonate,Disclosure of campaign donations,179,22,158,2.561,0.926,0.24581005586592178,1.0
+v2elboycot,Election boycotts,162,20,143,1.345,0.5195000000000001,0.24691358024691357,1.0
+v2x_delibdem_stock,Deliberative Democracy Stock,173,22,152,0.406,0.14,0.2543352601156069,1.0
+v2x_electoral_integrity,Electoral Integrity Index,179,23,157,0.936,0.753,0.2569832402234637,1.0
+v2mecorrpt,Media corrupt,179,23,157,2.13,0.406,0.2569832402234637,1.0
+v2smpolhate,Political parties hate speech ,179,23,157,1.429,-0.311,0.2569832402234637,1.0
+v2x_polyarchy_stock,Electoral Democracy Stock,171,22,150,0.483,0.198,0.2573099415204678,1.0
+v2x_partipdem_stock,Participatory Democracy Stock,170,22,149,0.304,0.1145,0.25882352941176473,1.0
+v2regdur,Regime duration,177,23,155,26545.0,11123.0,0.2598870056497175,1.0
+v2exrescon,Executive respects constitution,179,24,156,1.833,0.572,0.2681564245810056,1.0
+v2x_liberal,Liberal component index,179,24,156,0.905,0.643,0.2681564245810056,1.0
+v2x_mpi,Multiplicative polyarchy index,179,24,156,0.716,0.248,0.2681564245810056,1.0
+v2x_libdem,Liberal democracy index,179,24,156,0.734,0.348,0.2681564245810056,1.0
+v2xcl_dmove,Freedom of domestic movement,179,24,158,0.91,0.746,0.2681564245810056,1.0
+v2x_polyarchy,Electoral democracy index,179,25,156,0.819,0.493,0.27932960893854747,1.0
+v2x_accountability,Accountability index,179,25,155,1.49,0.688,0.27932960893854747,1.0
+v2x_api,Additive polyarchy index,179,25,156,0.922,0.739,0.27932960893854747,1.0
+v2elvotbuy,Election vote buying,162,23,140,1.932,-0.2505,0.2839506172839506,1.0
+v2lgcrrpt,Legislature corrupt activities,168,24,145,1.595,-0.0445,0.2857142857142857,1.0
+v2psprbrch,Party branches,179,26,154,2.055,0.903,0.2905027932960894,1.0
+v2xnp_regcorr,Regime corruption,179,154,26,0.067,0.5,0.2905027932960894,1.0
+v2smregcon,Internet legal regulation content ,179,26,154,1.931,0.498,0.2905027932960894,1.0
+v2elsnlsff,Subnational election unevenness,176,26,151,1.813,-0.019999999999999997,0.29545454545454547,1.0
+v2xel_frefair,Clean elections index,179,27,153,0.937,0.545,0.3016759776536313,1.0
+v2cldmovew,Freedom of domestic movement for women,179,27,153,2.223,1.168,0.3016759776536313,1.0
+v2x_veracc,Vertical accountability index,179,27,153,1.414,0.7,0.3016759776536313,1.0
+v2x_neopat,Neopatrimonial Rule Index,179,153,27,0.09,0.461,0.3016759776536313,1.0
+v2casurv,Campus integrity  ,175,27,149,1.969,0.42,0.30857142857142855,1.0
+v2xlg_legcon,Legislative constraints on the executive index,173,27,147,0.901,0.622,0.31213872832369943,1.0
+v2lginvstp,Legislature investigates in practice,173,27,147,1.85,0.486,0.31213872832369943,1.0
+v2clprptym,Property rights for men,179,28,152,2.1,1.358,0.3128491620111732,1.0
+v2jucomp,Compliance with judiciary,179,28,152,1.849,0.616,0.3128491620111732,1.0
+v2smregapp,Government online content regulation approach ,179,28,152,1.264,0.358,0.3128491620111732,1.0
+v2x_ex_confidence,Confidence dimension index,179,28,179,1.0,0.333,0.3128491620111732,1.0
+v2elfrfair,Election free and fair,162,26,137,1.92,0.4175,0.32098765432098764,1.0
+v2elpdcamp,Election paid campaign advertisements,162,26,137,2.065,0.6944999999999999,0.32098765432098764,1.0
+v2smpardom,Party dissemination of false information domestic ,179,29,151,1.209,0.059,0.3240223463687151,1.0
+v2exdfcbhs,HOS appoints cabinet in practice,179,151,29,-1.67,-0.03,0.3240223463687151,1.0
+v2cldmovem,Freedom of domestic movement for men,179,29,151,2.01,1.188,0.3240223463687151,1.0
+v2x_clpol,Political civil liberties index,179,29,152,0.92,0.743,0.3240223463687151,1.0
+v2cafres,Freedom to research and teach  ,175,29,147,1.807,0.601,0.3314285714285714,1.0
+v2exdfdmhs,HOS dismisses ministers in practice,179,150,30,-2.245,0.722,0.33519553072625696,1.0
+v2smonper,Online media perspectives ,179,30,150,1.59,0.459,0.33519553072625696,1.0
+v2elasmoff,Election assume office,162,28,136,0.618,0.551,0.345679012345679,1.0
+v2x_diagacc,Diagonal accountability index,179,31,149,1.351,0.681,0.3463687150837989,1.0
+v2mefemjrn,Female journalists,179,149,31,29.125,43.6,0.3463687150837989,1.0
+v2x_regime,Regimes of the world -- the RoW measure,179,31,179,3.0,1.0,0.3463687150837989,1.0
+v2xnp_client,Clientelism Index,179,149,31,0.14,0.501,0.3463687150837989,1.0
+v2x_clphy,Physical violence index,179,31,149,0.949,0.787,0.3463687150837989,1.0
+v2caconmob,Mass mobilization concentration,175,145,31,-1.01,-0.113,0.35428571428571426,1.0
+v2elsnlfc_2,v2elsnlfc_2,135,135,24,0.0,0.667,0.35555555555555557,1.0
+v2exdfcbhs_rec,HOS appoints cabinet in practice,179,148,32,-1.447,0.042,0.3575418994413408,1.0
+v2x_partipdem,Participatory democracy index,179,32,148,0.526,0.29,0.3575418994413408,1.0
+v2smgovcapsec,Government cyber security capacity ,179,32,148,1.43,0.145,0.3575418994413408,1.0
+v2pepwrses,Power distributed by socioeconomic position,179,32,148,1.368,0.593,0.3575418994413408,1.0
+v2smgovsmcenprc,Government social media censorship in practice ,179,32,148,1.683,0.481,0.3575418994413408,1.0
+v2exdfpphg,HOG proposes legislation in practice,117,97,21,-0.898,0.368,0.358974358974359,1.0
+v2x_jucon,Judicial constraints on the executive index,179,33,147,0.881,0.668,0.3687150837988827,1.0
+v2regoppgroups_2,v2regoppgroups_2,176,33,148,0.571,0.25,0.375,1.0
+v2clrspct,Rigorous and impartial public administration,179,34,147,1.636,0.313,0.37988826815642457,1.0
+v2exrmhsol_2,v2exrmhsol_2,179,34,146,0.375,0.143,0.37988826815642457,1.0
+v2clacfree,Freedom of academic and cultural expression,179,34,146,2.065,0.933,0.37988826815642457,1.0
+v2xnp_pres,Presidentialism Index,179,146,34,0.094,0.34,0.37988826815642457,1.0
+v2x_execorr,Executive corruption index,179,146,34,0.093,0.504,0.37988826815642457,1.0
+v2exbribe,Executive bribery and corrupt exchanges,179,34,146,1.579,-0.197,0.37988826815642457,1.0
+v2exembez,Executive embezzlement and theft,179,34,146,1.645,-0.09,0.37988826815642457,1.0
+v2regoppgroups_12,v2regoppgroups_12,176,34,145,0.286,0.0,0.38636363636363635,1.0
+v2regoppgroupssize,Regime opposition groups size,176,143,34,-1.458,0.209,0.38636363636363635,1.0
+v2exdfdshs,HOS dissolution in practice,179,145,35,-1.746,-0.617,0.39106145251396646,1.0
+v2lgfemleg,Lower chamber female legislators,168,136,33,15.7,27.25,0.39285714285714285,1.0
+v2xps_party,Party institutionalization index,168,33,136,0.864,0.6134999999999999,0.39285714285714285,1.0
+v2lgotovst,Executive oversight,173,34,140,1.919,0.64,0.3930635838150289,1.0
+v2exdfdshg,HOG dismisses ministers in practice,117,23,96,1.806,0.907,0.39316239316239315,1.0
+v2regimpoppgroup,Regime most important opposition group,176,172,35,2.0,7.0,0.3977272727272727,1.0
+v2caassemb,Freedom of peaceful assembly ,175,35,141,2.029,0.724,0.4,1.0
+v2elsnmrfc_4,v2elsnmrfc_4,135,135,27,0.0,0.5,0.4,1.0
+v2elembcap,EMB capacity,179,36,144,1.938,0.908,0.4022346368715084,1.0
+v2canonpol,Engagement in independent non-political associations ,175,36,140,1.566,0.767,0.4114285714285714,1.0
+v2smmefra,Online media fractionalization ,179,37,143,1.119,0.175,0.4134078212290503,1.0
+v2smorgtypes_3,v2smorgtypes_3,179,148,37,0.2,0.5,0.4134078212290503,1.0
+v2svdomaut,Domestic autonomy,179,37,144,1.783,1.394,0.4134078212290503,1.0
+v2smonex,Online media existence ,179,37,144,1.63,0.565,0.4134078212290503,1.0
+v2dlencmps,Particularistic or public goods,179,37,143,1.485,0.684,0.4134078212290503,1.0
+v2lgoppart,Legislature opposition parties,168,35,134,1.641,0.723,0.4166666666666667,1.0
+v2exdfvthg,HOG veto power in practice,117,93,25,-1.631,-1.181,0.42735042735042733,1.0
+v2regsupgroups_11,v2regsupgroups_11,176,38,140,0.429,0.21100000000000002,0.4318181818181818,1.0
+v2regsupgroups_5,v2regsupgroups_5,176,176,38,0.0,0.4145,0.4318181818181818,1.0
+v2smorgviol,Use of social media to organize offline violence ,179,39,141,1.008,-0.032,0.43575418994413406,1.0
+v2elembaut,EMB autonomy,179,39,141,2.069,0.784,0.43575418994413406,1.0
+v2cldiscm,Freedom of discussion for men,179,39,141,2.024,1.114,0.43575418994413406,1.0
+v2smgovfilprc,Government Internet filtering in practice ,179,39,141,1.758,0.613,0.43575418994413406,1.0
+v2exremhog,HOG removal by legislature in practice,117,26,92,1.536,0.744,0.4444444444444444,1.0
+v2mecrit,Print/broadcast media critical,179,40,140,1.742,0.831,0.44692737430167595,1.0
+v2regoppgroups_9,v2regoppgroups_9,176,40,141,0.429,0.2,0.45454545454545453,1.0
+v2pscomprg,Party competition across regions,179,41,139,1.588,0.831,0.4581005586592179,1.0
+v2pssunpar,Subnational party control,179,41,139,1.915,0.576,0.4581005586592179,1.0
+v2regsupgroups_1,v2regsupgroups_1,176,41,138,0.286,0.1085,0.4659090909090909,1.0
+v2stfisccap,State fiscal source of revenue,179,42,138,2.146,1.169,0.4692737430167598,1.0
+v2xme_altinf,Alternative sources of information index,179,42,138,0.824,0.697,0.4692737430167598,1.0
+v2psplats,Distinct party platforms,179,42,138,2.124,0.875,0.4692737430167598,1.0
+v2elsnmrfc_3,v2elsnmrfc_3,135,135,32,0.0,0.5,0.4740740740740741,1.0
+v2expathhs,HOS appointment in practice ,179,157,43,4.0,7.0,0.48044692737430167,1.0
+v2x_freexp_altinf,Freedom of Expression and Alternative Sources of Information index,179,43,137,0.847,0.688,0.48044692737430167,1.0
+v2xcl_slave,Freedom from forced labor,179,43,138,0.812,0.694,0.48044692737430167,1.0
+v2mecenefm,Government censorship effort --- Media,179,44,136,1.431,0.549,0.49162011173184356,1.0
+v2smhargr_0,v2smhargr_0,179,145,44,0.2,0.429,0.49162011173184356,1.0
+v2smhargr_6,v2smhargr_6,179,44,143,0.4,0.2,0.49162011173184356,1.0
+v2lgfunds,Legislature controls resources,168,42,127,1.779,0.8674999999999999,0.5,1.0
+v2merange,Print/broadcast media perspectives,179,45,135,1.662,0.948,0.5027932960893855,1.0
+v2dlconslt,Range of consultation,179,45,135,1.533,0.691,0.5027932960893855,1.0
+v2x_freexp,Freedom of expression index,179,45,135,0.857,0.697,0.5027932960893855,1.0
+v2lgdsadlo,Representation of disadvantaged social groups,168,43,126,1.111,0.544,0.5119047619047619,1.0
+v2dlengage,Engaged society,179,46,134,1.575,0.765,0.5139664804469274,1.0
+v2psprlnks,Party linkages,179,46,134,1.34,0.308,0.5139664804469274,1.0
+v2clslavef,Freedom from forced labor for women,179,46,134,1.403,0.918,0.5139664804469274,1.0
+v2meharjrn,Harassment of journalists,179,46,134,1.35,0.482,0.5139664804469274,1.0
+v2caviol,Political violence,174,130,45,-1.507,-0.6495,0.5172413793103449,1.0
+v2regsupgroups_12,v2regsupgroups_12,176,46,134,0.429,0.2,0.5227272727272727,1.0
+v2xdd_i_or,Obligatory referendum index,179,47,135,0.2,0.127,0.5251396648044693,1.0
+v2csstruc_1,v2csstruc_1,179,47,143,0.4,0.2,0.5251396648044693,1.0
+v2exremhsp,HOS removal by legislature in practice,179,132,48,-1.255,-0.588,0.5363128491620112,1.0
+v2clfmove,Freedom of foreign movement,179,48,133,1.951,1.116,0.5363128491620112,1.0
+v2regoppgroups_10,v2regoppgroups_10,176,48,131,0.429,0.25,0.5454545454545454,1.0
+v2clslavem,Freedom from forced labor for men,179,50,130,1.522,1.048,0.5586592178770949,1.0
+v2pepwrgen,Power distributed by gender,179,50,130,1.694,1.075,0.5586592178770949,1.0
+v2smgovdom,Government dissemination of false information domestic ,179,50,130,0.962,-0.122,0.5586592178770949,1.0
+v2elsnlfc_5,v2elsnlfc_5,135,135,38,0.0,0.5,0.562962962962963,1.0
+v2jureform,Judicial reform,179,52,128,0.304,-0.039,0.5810055865921788,1.0
+v2smgovab,Government dissemination of false information abroad ,179,52,128,1.149,0.616,0.5810055865921788,1.0
+v2csprtcpt,CSO participatory environment,179,128,52,0.41,0.993,0.5810055865921788,1.0
+v2csrlgcon,Religious organization consultation,179,128,52,-0.101,0.471,0.5810055865921788,1.0
+v2regsupgroups_2,v2regsupgroups_2,176,52,132,0.857,0.667,0.5909090909090909,1.0
+v2x_gender,Women political empowerment index,179,53,127,0.844,0.77,0.5921787709497207,1.0
+v2elmulpar,Elections multiparty,162,48,117,1.393,1.175,0.5925925925925926,1.0
+v2smorgtypes_1,v2smorgtypes_1,179,54,139,0.8,0.6,0.6033519553072626,1.0
+v2smhargr_7,v2smhargr_7,179,54,139,0.2,0.0,0.6033519553072626,1.0
+v2xcl_disc,Freedom of discussion,179,55,125,0.876,0.771,0.6145251396648045,1.0
+v2smgovsmalt,Government social media alternatives ,179,56,124,1.205,0.833,0.6256983240223464,1.0
+v2cltort,Freedom from torture,179,56,124,1.708,0.971,0.6256983240223464,1.0
+v2exctlhg_5,v2exctlhg_5,117,117,37,0.0,0.333,0.6324786324786325,1.0
+v2elpeace,Election other electoral violence,162,52,111,1.127,0.473,0.6419753086419753,1.0
+v2elpaidig,Election paid interest group media,162,52,111,1.466,0.778,0.6419753086419753,1.0
+v2elprescumul,Presidential elections cumulative,179,179,58,0.0,8.0,0.6480446927374302,1.0
+v2regoppgroups_3,v2regoppgroups_3,176,176,58,0.0,0.2,0.6590909090909091,1.0
+v2regoppgroups_13,v2regoppgroups_13,176,176,58,0.0,0.236,0.6590909090909091,1.0
+v2cscnsult,CSO consultation,179,59,121,1.202,0.702,0.659217877094972,1.0
+v2smgovfilcap,Government Internet filtering capacity ,179,59,121,1.003,0.502,0.659217877094972,1.0
+v2psoppaut,Opposition parties autonomy,172,57,116,1.918,1.3605,0.6627906976744186,1.0
+v2exrmhgnp_5,v2exrmhgnp_5,117,117,39,0.0,0.25,0.6666666666666666,1.0
+v2pepwrort,Power distributed by sexual orientation,179,60,120,0.903,0.122,0.6703910614525139,1.0
+v2casoe_1,v2casoe_1,179,60,179,1.0,0.8,0.6703910614525139,1.0
+v2juncind,Lower court independence,179,60,120,1.207,0.723,0.6703910614525139,1.0
+v2ddthrepl,Plebiscites credible threat,179,179,60,0.0,0.1,0.6703910614525139,1.0
+v2exagehog,HOG age,116,80,39,1961.0,1966.0,0.6724137931034483,1.0
+v2smgovshutcap,Government Internet shut down capacity ,179,119,61,-0.66,0.102,0.6815642458100558,1.0
+v2jureview,Judicial review,179,61,119,1.486,0.969,0.6815642458100558,1.0
+v2mecenefibin,Internet binary,178,119,61,0.95,0.963,0.6853932584269663,1.0
+v2xdd_i_pl,Plebiscite index,179,179,62,0.0,0.188,0.6927374301675978,1.0
+v2ddlexpl,Plebiscites permitted,179,179,62,0.0,2.0,0.6927374301675978,1.0
+v2dlunivl,Means-tested v. universalistic policy,179,63,117,1.162,0.862,0.7039106145251397,1.0
+v2xca_academ,Academic Freedom Index,179,63,118,0.76,0.609,0.7039106145251397,1.0
+v2catrauni,Engagement in independent trade unions ,175,62,114,0.686,0.413,0.7085714285714285,1.0
+v2cademmob,Mobilization for democracy,175,114,62,-0.836,-0.338,0.7085714285714285,1.0
+v2exctlhg_0,v2exctlhg_0,117,42,82,0.25,0.111,0.717948717948718,1.0
+v2smfordom,Foreign governments dissemination of false information ,179,114,66,-0.41,0.144,0.7374301675977654,1.0
+v2smcamp,Party/candidate use of social media in campaigns ,179,66,114,1.351,0.869,0.7374301675977654,1.0
+v2smorgelitact,Elites’ use of social media to organize offline action ,179,114,66,-0.076,0.503,0.7374301675977654,1.0
+v2smorgavgact,Average people’s use of social media to organize offline action ,179,114,66,0.07,0.649,0.7374301675977654,1.0
+v2exctlhs_7,v2exctlhs_7,179,114,66,0.125,0.2,0.7374301675977654,1.0
+v2elrgstry,Election voter registry,162,60,103,1.463,1.0825,0.7407407407407407,1.0
+v2castate,Engagement in state-administered mass organizations,175,111,65,-1.111,-0.49,0.7428571428571429,1.0
+v2exctlhs_2,v2exctlhs_2,179,67,114,0.375,0.25,0.7486033519553073,1.0
+v2elpubfin,Public campaign finance,179,67,113,1.083,0.265,0.7486033519553073,1.0
+v2regsupgroups_3,v2regsupgroups_3,176,66,114,0.714,0.6,0.75,1.0
+v2svinlaut,International autonomy,179,112,68,1.015,1.241,0.7597765363128491,1.0
+v2regpower,Most powerful group in affecting regime duration and change,176,171,67,2.0,5.0,0.7613636363636364,1.0
+v2x_partip,Participatory component index,179,69,114,0.563,0.531,0.770949720670391,1.0
+v2meslfcen,Media self-censorship,179,69,111,0.81,0.415,0.770949720670391,1.0
+v2juhcind,High court independence,179,69,111,0.95,0.457,0.770949720670391,1.0
+v2dlcommon,Common good,179,69,111,1.053,0.733,0.770949720670391,1.0
+v2cldiscw,Freedom of discussion for women,179,69,111,1.346,0.943,0.770949720670391,1.0
+v2cainsaut,Institutional autonomy ,175,108,68,-0.184,0.464,0.7771428571428571,1.0
+v2smorgtypes_0,v2smorgtypes_0,179,117,70,0.6,0.714,0.7821229050279329,1.0
+v2strenarm,Remuneration in the Armed Forces,179,70,110,1.235,0.79,0.7821229050279329,1.0
+v2elsnlfc_13,v2elsnlfc_13,135,135,53,0.0,0.333,0.7851851851851852,1.0
+v2strenadm,Bureaucratic remuneration,179,109,71,0.904,1.101,0.7932960893854749,1.0
+v2smregcap,Government capacity to regulate online content ,179,109,71,0.251,0.515,0.7932960893854749,1.0
+v2ex_hosw,Relative power of the HOS,179,179,72,0.0,1.0,0.8044692737430168,1.0
+v2ex_hogw,Relative power of the HOG,179,72,179,1.0,0.0,0.8044692737430168,1.0
+v2capolit,Engagement in independent political associations ,175,71,105,0.923,0.678,0.8114285714285714,1.0
+v2exctlhs_0,v2exctlhs_0,179,73,122,0.5,0.375,0.8156424581005587,1.0
+v2exrmhgnp_0,v2exrmhgnp_0,117,48,77,0.25,0.167,0.8205128205128205,1.0
+v2lgwarlaw,Legislature declares war by law ,168,168,69,0.0,1.0,0.8214285714285714,1.0
+v2xex_elecreg,Executive electoral regime index,179,179,74,0.0,1.0,0.8268156424581006,1.0
+v2exrmhsol_4,v2exrmhsol_4,179,179,74,0.0,0.2,0.8268156424581006,1.0
+v2smhargr_9,v2smhargr_9,179,74,126,0.2,0.0,0.8268156424581006,1.0
+v2smorgtypes_2,v2smorgtypes_2,179,74,179,1.0,0.8,0.8268156424581006,1.0
+v2xdd_dd,Direct popular vote index,179,118,75,0.02,0.033,0.8379888268156425,1.0
+v2smlawpr,Defamation protection ,179,105,75,0.365,0.716,0.8379888268156425,1.0
+v2exrmhsol_0,v2exrmhsol_0,179,75,123,0.5,0.333,0.8379888268156425,1.0
+v2csrlgrep,Religious organization repression,179,75,105,1.551,1.142,0.8379888268156425,1.0
+v2regoppgroups_6,v2regoppgroups_6,176,176,74,0.0,0.1835,0.8409090909090909,1.0
+v2regsupgroups_10,v2regsupgroups_10,176,74,107,0.429,0.333,0.8409090909090909,1.0
+v2x_ex_military,Military dimension index,179,179,76,0.0,0.1,0.8491620111731844,1.0
+v2elprescons,Presidential elections consecutive,179,179,76,0.0,4.0,0.8491620111731844,1.0
+v2lgbicam,Legislature bicameral,179,76,179,2.0,1.0,0.8491620111731844,1.0
+v2regsupgroups_9,v2regsupgroups_9,176,75,107,0.286,0.25,0.8522727272727273,1.0
+v2regsupgroups_4,v2regsupgroups_4,176,75,106,0.571,0.5,0.8522727272727273,1.0
+v2mebias,Media bias,179,77,104,1.134,0.939,0.8603351955307262,1.0
+v2smhargr_8,v2smhargr_8,179,119,77,0.2,0.25,0.8603351955307262,1.0
+v2regsupgroups_8,v2regsupgroups_8,176,76,103,0.286,0.25,0.8636363636363636,1.0
+v2x_divparctrl,Divided party control index,179,78,102,0.164,-0.222,0.8715083798882681,1.0
+v2pscohesv,Legislative party cohesion,179,102,78,0.846,1.001,0.8715083798882681,1.0
+v2exctlhg_8,v2exctlhg_8,117,117,51,0.0,0.2,0.8717948717948718,1.0
+v2elsnlfc_0,v2elsnlfc_0,135,59,135,1.0,0.75,0.8740740740740741,1.0
+v2csgender,CSO women's participation,179,79,101,1.564,1.421,0.88268156424581,1.0
+v2x_genpp,Women political participation index,179,101,79,0.912,0.933,0.88268156424581,1.0
+v2exrmhsol_7,v2exrmhsol_7,179,99,81,0.125,0.167,0.9050279329608939,1.0
+v2xdd_toc,Top-Down component of direct popular vote index,179,115,81,0.05,0.073,0.9050279329608939,1.0
+v2svstterr,State authority over territory,174,79,99,96.25,95.30000000000001,0.9080459770114943,1.0
+v2regsupgroups_6,v2regsupgroups_6,176,176,80,0.0,0.167,0.9090909090909091,1.0
+v2ex_elechos,HOS directly elected,179,179,82,0.0,1.0,0.9162011173184358,1.0
+v2smhargr_10,v2smhargr_10,179,179,82,0.0,0.167,0.9162011173184358,1.0
+v2ex_legconhog,HOG appointed by legislature,179,83,179,1.0,0.0,0.9273743016759777,1.0
+v2smhargr_5,v2smhargr_5,179,179,83,0.0,0.167,0.9273743016759777,1.0
+v2regoppgroups_5,v2regoppgroups_5,176,176,82,0.0,0.167,0.9318181818181818,1.0
+v2smhargr_1,v2smhargr_1,179,110,84,0.6,0.667,0.9385474860335196,1.0
+v2regsupgroupssize,Regime support groups size,176,94,83,1.036,1.1205,0.9431818181818182,1.0
+v2regimpgroup,Regime most important support group,176,170,83,2.0,3.0,0.9431818181818182,1.0
+v2regproreg,Strongest pro-regime preferences,176,167,83,2.0,3.0,0.9431818181818182,1.0
+v2regoppgroupsact_9,v2regoppgroupsact_9,176,94,83,0.143,0.167,0.9431818181818182,1.0
+v2cafexch,Freedom of academic exchange and dissemination  ,175,93,83,0.305,0.365,0.9485714285714286,1.0
+v2pscnslnl,Candidate selection-national/local,179,95,85,0.361,0.406,0.9497206703910615,1.0
+v2x_gencs,Women civil society participation index,179,95,85,0.715,0.734,0.9497206703910615,1.0
+v2regantireg,Strongest anti-regime preferences,176,84,113,9.0,7.0,0.9545454545454546,1.0
+v2smforads,Foreign governments ads ,179,94,86,-0.093,0.024,0.9608938547486033,1.0
+v2smorgtypes_4,v2smorgtypes_4,179,179,86,0.0,0.143,0.9608938547486033,1.0
+v2regoppgroupsact_10,v2regoppgroupsact_10,176,98,85,0.143,0.167,0.9659090909090909,1.0
+v2lgqugen,Lower chamber gender quota,175,175,85,0.0,1.0,0.9714285714285714,1.0
+v2x_cspart,Civil society participation index,179,94,87,0.683,0.694,0.9720670391061452,1.0
+v2exagehos,HOS age,178,87,101,1960.0,1959.0,0.9775280898876404,1.0
+v2elsrgel,Regional government elected,139,68,139,5.0,2.0,0.9784172661870504,1.0
+v2exrmhgnp_8,v2exrmhgnp_8,117,117,58,0.0,0.143,0.9914529914529915,1.0
+v2exrmhsol_1,v2exrmhsol_1,179,92,89,0.125,0.143,0.994413407821229,1.0
+v2xel_elecparl,Legislative or constituent assembly election,179,179,140,0.0,0.0,1.0,1.0
+v2smhargr_3,v2smhargr_3,179,92,106,0.6,0.6,1.0,1.0
+v2xex_elecleg,Legislature directly elected,179,133,179,1.0,1.0,1.0,1.0
+v2smhargr_2,v2smhargr_2,179,97,95,0.4,0.4,1.0,1.0
+v2x_ex_direlect,Direct election dimension index,179,179,106,0.0,0.0,1.0,1.0
+v2caprotac,Constitutional protection for academic freedom,174,100,174,1.0,1.0,1.0,1.0
+v2x_elecreg,Electoral regime index,179,159,179,1.0,1.0,1.0,1.0
+v2smorgtypes_6,v2smorgtypes_6,179,179,118,0.0,0.0,1.0,1.0
+v2smorgtypes_7,v2smorgtypes_7,179,179,141,0.0,0.0,1.0,1.0
+v2casoe_5,v2casoe_5,179,179,156,0.0,0.0,1.0,1.0
+v2smorgtypes_5,v2smorgtypes_5,179,179,120,0.0,0.0,1.0,1.0
+v2xdd_cic,Citizen-initiated component of direct popular vote index,179,179,138,0.0,0.0,1.0,1.0
+v2x_legabort,Legislative or constituent assembly election aborted,179,179,178,0.0,0.0,1.0,1.0
+v2casoe_4,v2casoe_4,179,179,144,0.0,0.0,1.0,1.0
+v2x_hosabort,Presidential election aborted,179,179,178,0.0,0.0,1.0,1.0
+v2xdd_i_rf,Popular referendum index,179,179,152,0.0,0.0,1.0,1.0
+v2xdd_i_ci,Popular initiative index,179,179,142,0.0,0.0,1.0,1.0
+v2casoe_2,v2casoe_2,179,179,151,0.0,0.0,1.0,1.0
+v2cauni,Existence of universities ,179,179,179,1.0,1.0,1.0,1.0
+v2casoe_3,v2casoe_3,179,179,167,0.0,0.0,1.0,1.0
+v2x_hosinter,Chief executive no longer elected,179,179,177,0.0,0.0,1.0,1.0
+v2x_ex_hereditary,Hereditary dimension index,179,179,163,0.0,0.0,1.0,1.0
+v2xel_elecpres,Presidential election,179,179,159,0.0,0.0,1.0,1.0
+v2xlg_leginter,Legislature closed down or aborted,179,179,179,0.0,0.0,1.0,1.0
+v2caacadfree,International legal commitment to academic freedom under ICESCR,175,164,175,3.0,3.0,1.0,1.0
+v2casoe_6,v2casoe_6,179,179,125,0.0,0.0,1.0,1.0
+v2smhargr_4,v2smhargr_4,179,179,143,0.0,0.0,1.0,1.0
+v2xlg_elecreg,Legislative electoral regime index,179,158,179,1.0,1.0,1.0,1.0
+v2regoppgroupsact_11,v2regoppgroupsact_11,176,176,111,0.0,0.0,1.0,1.0
+v2csstruc_3,v2csstruc_3,179,179,124,0.0,0.0,1.0,1.0
+v2elsnmrfc_8,v2elsnmrfc_8,135,135,92,0.0,0.0,1.0,1.0
+v2elsnmrfc_9,v2elsnmrfc_9,135,135,101,0.0,0.0,1.0,1.0
+v2elsnmrfc_10,v2elsnmrfc_10,135,135,130,0.0,0.0,1.0,1.0
+v2elsnmrfc_11,v2elsnmrfc_11,135,135,132,0.0,0.0,1.0,1.0
+v2elsnmrfc_12,v2elsnmrfc_12,135,135,124,0.0,0.0,1.0,1.0
+v2elsnmrfc_13,v2elsnmrfc_13,135,135,125,0.0,0.0,1.0,1.0
+v2elsnmrfc_14,v2elsnmrfc_14,135,135,127,0.0,0.0,1.0,1.0
+v2elsnmrfc_15,v2elsnmrfc_15,135,135,97,0.0,0.0,1.0,1.0
+v2elsnmrfc_16,v2elsnmrfc_16,135,135,94,0.0,0.0,1.0,1.0
+v2elsnmrfc_17,v2elsnmrfc_17,135,135,127,0.0,0.0,1.0,1.0
+v2elsnmrfc_18,v2elsnmrfc_18,135,135,130,0.0,0.0,1.0,1.0
+v2elsnmrfc_19,v2elsnmrfc_19,135,135,130,0.0,0.0,1.0,1.0
+v2elsnmrfc_20,v2elsnmrfc_20,135,135,123,0.0,0.0,1.0,1.0
+v2ddlexci,Initiatives permitted,179,179,142,0.0,0.0,1.0,1.0
+v2elsnmrfc_7,v2elsnmrfc_7,135,135,86,0.0,0.0,1.0,1.0
+v2ddthreci,Popular initiative credible threat,179,179,141,0.0,0.0,1.0,1.0
+v2ddthrerf,Popular referendum credible threat,179,179,152,0.0,0.0,1.0,1.0
+v2ddpartor,Obligatory referendum participation threshold,107,107,88,0.0,0.0,1.0,1.0
+v2ddappor,Obligatory referendum approval threshold,106,106,88,0.0,0.0,1.0,1.0
+v2ddadmor,Obligatory referendum administrative threshold,105,105,102,0.0,0.0,1.0,1.0
+v2ddspmor,Obligatory referendum super majority,105,105,95,0.0,0.0,1.0,1.0
+v2ddthreor,Obligatory referendum credible threat,179,111,135,0.1,0.1,1.0,1.0
+v2ddyrci,Occurrence of citizen-initiatives this year,179,179,178,0.0,0.0,1.0,1.0
+v2ddyrrf,Occurrence of referendum this year,179,179,176,0.0,0.0,1.0,1.0
+v2ddyror,Occurrence of obligatory referendum this year,179,179,176,0.0,0.0,1.0,1.0
+v2ddyrpl,Occurrence of plebiscite this year,179,179,177,0.0,0.0,1.0,1.0
+v2ddyrall,Number of popular votes this year,179,179,172,0.0,0.0,1.0,1.0
+v2exhoshog,HOS = HOG,179,179,117,0.0,0.0,1.0,1.0
+v2exfemhos,HOS female,179,179,161,0.0,0.0,1.0,1.0
+v2exdeathos,HOS year of death,179,179,179,99.0,99.0,1.0,1.0
+v2ddlexrf,Referendums permitted,179,179,152,0.0,0.0,1.0,1.0
+v2elsnmrfc_6,v2elsnmrfc_6,135,135,84,0.0,0.0,1.0,1.0
+v2elsnmrfc_5,v2elsnmrfc_5,135,135,92,0.0,0.0,1.0,1.0
+v2elsnmrfc_2,v2elsnmrfc_2,135,135,108,0.0,0.0,1.0,1.0
+v2x_suffr,Share of population with suffrage,179,174,179,1.0,1.0,1.0,1.0
+v2x_elecoff,Elected officials index,179,127,179,1.0,1.0,1.0,1.0
+v2elcomvot,Compulsory voting,178,178,154,0.0,0.0,1.0,1.0
+v2elsuffrage,Percentage of population with suffrage,179,174,179,100.0,100.0,1.0,1.0
+v2asuffrage,Suffrage,179,154,179,100.0,100.0,1.0,1.0
+v2fsuffrage,Female suffrage,179,156,179,100.0,100.0,1.0,1.0
+v2msuffrage,Male suffrage,179,156,179,100.0,100.0,1.0,1.0
+v2elrstrct,"Candidate restriction by ethnicity, race, religion, or language",176,148,176,1.0,1.0,1.0,1.0
+v2elrsthos,"HOS restriction by ethnicity, race, religion, or language",179,154,179,1.0,1.0,1.0,1.0
+v2elrsthog,"HOG restriction by ethnicity, race, religion, or language",118,114,118,1.0,1.0,1.0,1.0
+v2elreggov,Regional government exists   ,179,139,179,1.0,1.0,1.0,1.0
+v2ellocgov,Local government exists ,179,173,179,1.0,1.0,1.0,1.0
+v2ellocelc,Local government elected ,173,132,173,5.0,5.0,1.0,1.0
+v2elsnlfc_1,v2elsnlfc_1,135,135,75,0.0,0.0,1.0,1.0
+v2elsnlfc_3,v2elsnlfc_3,135,135,108,0.0,0.0,1.0,1.0
+v2elsnlfc_4,v2elsnlfc_4,135,135,99,0.0,0.0,1.0,1.0
+v2elsnlfc_6,v2elsnlfc_6,135,135,75,0.0,0.0,1.0,1.0
+v2elsnmrfc_0,v2elsnmrfc_0,135,135,96,0.0,0.0,1.0,1.0
+v2elsnlfc_20,v2elsnlfc_20,135,135,130,0.0,0.0,1.0,1.0
+v2elsnlfc_19,v2elsnlfc_19,135,135,126,0.0,0.0,1.0,1.0
+v2elsnlfc_18,v2elsnlfc_18,135,135,130,0.0,0.0,1.0,1.0
+v2elsnlfc_17,v2elsnlfc_17,135,135,124,0.0,0.0,1.0,1.0
+v2elsnlfc_16,v2elsnlfc_16,135,135,87,0.0,0.0,1.0,1.0
+v2exctlhs_1,v2exctlhs_1,179,179,129,0.0,0.0,1.0,1.0
+v2elsnlfc_15,v2elsnlfc_15,135,135,80,0.0,0.0,1.0,1.0
+v2elsnlfc_12,v2elsnlfc_12,135,135,79,0.0,0.0,1.0,1.0
+v2elsnlfc_11,v2elsnlfc_11,135,135,76,0.0,0.0,1.0,1.0
+v2elsnlfc_10,v2elsnlfc_10,135,135,77,0.0,0.0,1.0,1.0
+v2elsnlfc_9,v2elsnlfc_9,135,135,71,0.0,0.0,1.0,1.0
+v2elsnlfc_8,v2elsnlfc_8,135,135,88,0.0,0.0,1.0,1.0
+v2elsnlfc_7,v2elsnlfc_7,135,135,76,0.0,0.0,1.0,1.0
+v2elsnlfc_14,v2elsnlfc_14,135,135,90,0.0,0.0,1.0,1.0
+v2exctlhs_3,v2exctlhs_3,179,179,158,0.0,0.0,1.0,1.0
+v2exctlhs_4,v2exctlhs_4,179,179,109,0.0,0.0,1.0,1.0
+v2exctlhs_5,v2exctlhs_5,179,179,148,0.0,0.0,1.0,1.0
+v2regendtypems_12,v2regendtypems_12,177,177,177,0.0,0.0,1.0,1.0
+v2regsupgroups_0,v2regsupgroups_0,176,176,102,0.0,0.0,1.0,1.0
+v2regsupgroups_7,v2regsupgroups_7,176,176,92,0.0,0.0,1.0,1.0
+v2regsupgroups_13,v2regsupgroups_13,176,176,91,0.0,0.0,1.0,1.0
+v2regendtypems_13,v2regendtypems_13,177,176,177,1.0,1.0,1.0,1.0
+v2regoppgroupsact_0,v2regoppgroupsact_0,176,176,142,0.0,0.0,1.0,1.0
+v2regoppgroupsact_1,v2regoppgroupsact_1,176,176,148,0.0,0.0,1.0,1.0
+v2regoppgroupsact_2,v2regoppgroupsact_2,176,176,104,0.0,0.0,1.0,1.0
+v2regoppgroupsact_3,v2regoppgroupsact_3,176,176,115,0.0,0.0,1.0,1.0
+v2regoppgroupsact_4,v2regoppgroupsact_4,176,176,151,0.0,0.0,1.0,1.0
+v2regoppgroupsact_5,v2regoppgroupsact_5,176,176,142,0.0,0.0,1.0,1.0
+v2regoppgroupsact_6,v2regoppgroupsact_6,176,176,91,0.0,0.0,1.0,1.0
+v2regoppgroupsact_7,v2regoppgroupsact_7,176,176,106,0.0,0.0,1.0,1.0
+v2regoppgroupsact_8,v2regoppgroupsact_8,176,176,119,0.0,0.0,1.0,1.0
+v2smorgtypes_8,v2smorgtypes_8,179,179,160,0.0,0.0,1.0,1.0
+v2regoppgroupsact_12,v2regoppgroupsact_12,176,176,119,0.0,0.0,1.0,1.0
+v2regoppgroupsact_13,v2regoppgroupsact_13,176,176,121,0.0,0.0,1.0,1.0
+v2csstruc_2,v2csstruc_2,179,91,101,0.6,0.6,1.0,1.0
+v2csstruc_0,v2csstruc_0,179,179,135,0.0,0.0,1.0,1.0
+v2svindep,Independent states,179,174,179,1.0,1.0,1.0,1.0
+v2lginello,Percentage of indirectly elected legislators lower chamber,168,168,159,0.0,0.0,1.0,1.0
+v2lgello,Lower chamber elected,168,135,168,100.0,100.0,1.0,1.0
+v2lgintblo,Lower chamber introduces bills ,168,121,168,1.0,1.0,1.0,1.0
+v2regendtypems_11,v2regendtypems_11,177,177,177,0.0,0.0,1.0,1.0
+v2ex_legconhos,HOS appointed by legislature,179,179,127,0.0,0.0,1.0,1.0
+v2regoppgroups_11,v2regoppgroups_11,176,176,98,0.0,0.0,1.0,1.0
+v2regoppgroups_8,v2regoppgroups_8,176,176,90,0.0,0.0,1.0,1.0
+v2regoppgroups_7,v2regoppgroups_7,176,176,98,0.0,0.0,1.0,1.0
+v2regoppgroups_4,v2regoppgroups_4,176,176,111,0.0,0.0,1.0,1.0
+v2regoppgroups_1,v2regoppgroups_1,176,176,125,0.0,0.0,1.0,1.0
+v2regoppgroups_0,v2regoppgroups_0,176,176,114,0.0,0.0,1.0,1.0
+v2lgtreaty,Legislature approval of treaties by law ,168,132,168,1.0,1.0,1.0,1.0
+v2casoe_0,v2casoe_0,179,179,152,0.0,0.0,1.0,1.0
+v2regendtypems_10,v2regendtypems_10,177,177,177,0.0,0.0,1.0,1.0
+v2regendtypems_8,v2regendtypems_8,177,177,177,0.0,0.0,1.0,1.0
+v2exctlhs_6,v2exctlhs_6,179,179,152,0.0,0.0,1.0,1.0
+v2exrmhsol_3,v2exrmhsol_3,179,179,164,0.0,0.0,1.0,1.0
+v2exrmhsol_5,v2exrmhsol_5,179,179,163,0.0,0.0,1.0,1.0
+v2exrmhsol_6,v2exrmhsol_6,179,179,160,0.0,0.0,1.0,1.0
+v2ex_elechog,HOG directly elected,119,119,118,0.0,0.0,1.0,1.0
+v2exfxtmhg,HOG term length by law,179,91,99,4.0,4.0,1.0,1.0
+v2ex_hosconhog,HOG appointed by HOS,119,90,119,1.0,1.0,1.0,1.0
+v2expathhg,HOG appointment in practice  ,118,113,95,6.0,6.0,1.0,1.0
+v2exdeathog,HOG year of death,118,118,118,99.0,99.0,1.0,1.0
+v2exctlhg_1,v2exctlhg_1,117,117,87,0.0,0.0,1.0,1.0
+v2exctlhg_3,v2exctlhg_3,117,117,108,0.0,0.0,1.0,1.0
+v2exctlhg_4,v2exctlhg_4,117,117,79,0.0,0.0,1.0,1.0
+v2exctlhg_6,v2exctlhg_6,117,117,99,0.0,0.0,1.0,1.0
+v2exctlhg_7,v2exctlhg_7,117,117,105,0.0,0.0,1.0,1.0
+v2exrmhgnp_1,v2exrmhgnp_1,117,117,71,0.0,0.0,1.0,1.0
+v2exrmhgnp_3,v2exrmhgnp_3,117,117,103,0.0,0.0,1.0,1.0
+v2exrmhgnp_4,v2exrmhgnp_4,117,117,70,0.0,0.0,1.0,1.0
+v2regendtypems_7,v2regendtypems_7,177,177,177,0.0,0.0,1.0,1.0
+v2regendtypems_6,v2regendtypems_6,177,177,177,0.0,0.0,1.0,1.0
+v2regendtypems_5,v2regendtypems_5,177,177,177,0.0,0.0,1.0,1.0
+v2regendtypems_4,v2regendtypems_4,177,177,177,0.0,0.0,1.0,1.0
+v2regendtypems_3,v2regendtypems_3,177,177,177,0.0,0.0,1.0,1.0
+v2regendtypems_2,v2regendtypems_2,177,177,177,0.0,0.0,1.0,1.0
+v2regendtypems_9,v2regendtypems_9,177,177,176,0.0,0.0,1.0,1.0
+v2regendtypems_1,v2regendtypems_1,177,177,177,0.0,0.0,1.0,1.0
+v2regopploc,Regime opposition location,176,139,176,4.0,4.0,1.0,1.0
+v2regsuploc,Regime support location,176,145,176,4.0,4.0,1.0,1.0
+v2regint,Regime interregnum,177,176,177,1.0,1.0,1.0,1.0
+v2regendtype,Regime end type ,177,176,177,13.0,13.0,1.0,1.0
+v2exrmhgnp_7,v2exrmhgnp_7,117,117,107,0.0,0.0,1.0,1.0
+v2exrmhgnp_6,v2exrmhgnp_6,117,117,105,0.0,0.0,1.0,1.0
+v2regendtypems_0,v2regendtypems_0,177,177,176,0.0,0.0,1.0,1.0
+v2smorgtypes_9,v2smorgtypes_9,179,179,121,0.0,0.0,1.0,1.0

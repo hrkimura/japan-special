@@ -1,0 +1,103 @@
+dplace-dataset-ea-main: 変数=91, 社会=939
+[EA] score: 単位の数=939, 日本の順位=48, p=0.051, 日本=1.507, 中央値=1.238
+    Ec7: 順位=515
+    Ed7: 順位=101
+[EA] score_loo: 単位の数=939, 日本の順位=38, p=0.040, 日本=1.561, 中央値=1.264
+    Ec7: 順位=525
+    Ed7: 順位=93
+  日本の値が珍しい変数:
+    Sex differences: metal working = EA044-7  頻度=0.002
+    Population size = 80000000  頻度=0.003
+    Age or occupational specialization: metal working = EA055-4  頻度=0.003
+    Subsistence economy: agriculture = EA005-9  頻度=0.017
+    Cousin marriages permitted: subtypes = EA024-2  頻度=0.022
+    Cousin marriages permitted = EA023-13  頻度=0.022
+    Settlement patterns = EA030-8  頻度=0.038
+    Jurisdictional hierarchy beyond local community = EA033-5  頻度=0.041
+    Transactions at marriage: prevailing type = EA006-4  頻度=0.050
+    Age or occupational specialization: pottery making = EA058-4  頻度=0.057
+dplace-dataset-sccs-main: 変数=754, 社会=183
+[SCCS] score: 単位の数=183, 日本の順位=66, p=0.361, 日本=1.364, 中央値=1.319
+    SCCS118: 順位=164
+[SCCS] score_loo: 単位の数=183, 日本の順位=57, p=0.311, 日本=1.451, 中央値=1.382
+    SCCS118: 順位=164
+  日本の値が珍しい変数:
+    Number of pages related to child training practices = 57  頻度=0.006
+    Sex differences: metal working [Note, identical to EA044] = SCCS248-7  頻度=0.006
+    Proportion of book devoted to child training = 0.117  頻度=0.006
+    Number of pages in the book = 488  頻度=0.006
+    Sex differences: pottery making [Note, identical to EA047] = SCCS251-7  頻度=0.006
+    Age or occupational specialization: pottery making [Note, identical to = SCCS257-4  頻度=0.006
+    Sex of Parental Educators: Late Girls = SCCS420-2  頻度=0.006
+    Self-restraint: Late Girl = SCCS329-7  頻度=0.008
+    Sex Ratio (Males/Females*10) = 9.63  頻度=0.008
+    Theories of Infection = SCCS645-4  頻度=0.008
+[Grambank] score: 単位の数=1475, 日本の順位=484, p=0.328, 日本=0.543, 中央値=0.513
+    kore1280: 順位=864
+    ainu1240: 順位=417
+[Grambank] score_loo: 単位の数=1475, 日本の順位=477, p=0.323, 日本=0.546, 中央値=0.515
+    kore1280: 順位=833
+    ainu1240: 順位=393
+  日本の値が珍しい変数:
+    Is there a male/female distinction in 1st person independent pronouns? = 1  頻度=0.040
+    Is there a male/female distinction in 2nd person independent pronouns? = 1  頻度=0.078
+    Is there a politeness distinction in 2nd person forms? = 1  頻度=0.080
+    Is there a postposed complementizer in complements of verbs of thinkin = 1  頻度=0.110
+    Is there an interrogative verb for content interrogatives (who?, what? = 1  頻度=0.147
+    Can predicative possession be expressed with an S-like possessum and a = 1  頻度=0.152
+    Can predicative possession be expressed with an S-like possessum and a = 1  頻度=0.162
+    Are there numeral classifiers? = 1  頻度=0.181
+    Do core adjectives (defined semantically as property concepts; value,  = 1  頻度=0.202
+    Is there an associative plural marker for nouns? = 1  頻度=0.209
+--- 頑健性: 連続変数を除く
+dplace-dataset-ea-main: 変数=90, 社会=939
+[EA 連続変数なし] score: 単位の数=939, 日本の順位=51, p=0.054, 日本=1.457, 中央値=1.196
+    Ec7: 順位=581
+    Ed7: 順位=110
+[EA 連続変数なし] score_loo: 単位の数=939, 日本の順位=51, p=0.054, 日本=1.501, 中央値=1.217
+    Ec7: 順位=625
+    Ed7: 順位=109
+  日本の値が珍しい変数:
+    Sex differences: metal working = EA044-7  頻度=0.002
+    Age or occupational specialization: metal working = EA055-4  頻度=0.003
+    Subsistence economy: agriculture = EA005-9  頻度=0.017
+    Cousin marriages permitted: subtypes = EA024-2  頻度=0.022
+    Cousin marriages permitted = EA023-13  頻度=0.022
+    Settlement patterns = EA030-8  頻度=0.038
+    Jurisdictional hierarchy beyond local community = EA033-5  頻度=0.041
+    Transactions at marriage: prevailing type = EA006-4  頻度=0.050
+    Age or occupational specialization: pottery making = EA058-4  頻度=0.057
+    Sex differences: pottery making = EA047-7  頻度=0.057
+dplace-dataset-sccs-main: 変数=708, 社会=182
+[SCCS 連続変数なし] score: 単位の数=182, 日本の順位=38, p=0.209, 日本=1.291, 中央値=1.211
+    SCCS118: 順位=139
+[SCCS 連続変数なし] score_loo: 単位の数=182, 日本の順位=29, p=0.159, 日本=1.346, 中央値=1.254
+    SCCS118: 順位=142
+  日本の値が珍しい変数:
+    Sex differences: metal working [Note, identical to EA044] = SCCS248-7  頻度=0.006
+    Sex differences: pottery making [Note, identical to EA047] = SCCS251-7  頻度=0.006
+    Sex of Parental Educators: Late Girls = SCCS420-2  頻度=0.006
+    Age or occupational specialization: pottery making [Note, identical to = SCCS257-4  頻度=0.006
+    Self-restraint: Late Girl = SCCS329-7  頻度=0.008
+    Theories of Infection = SCCS645-4  頻度=0.008
+    Sex of Parental Educators: Early Girls = SCCS418-2  頻度=0.009
+    Sex of Principal Non-parental Educators: Late Boys = SCCS423-5  頻度=0.015
+    Age or occupational specialization: metal working [Note, identical to  = SCCS254-4  頻度=0.017
+    Industry: Early Girl = SCCS315-1  頻度=0.018
+--- 探索的: 国家(EA033が3段階以上)だけで比べる
+dplace-dataset-ea-main: 変数=90, 社会=109
+[EA 国家のみ] score: 単位の数=109, 日本の順位=64, p=0.587, 日本=1.000, 中央値=1.037
+[EA 国家のみ] score_loo: 単位の数=109, 日本の順位=35, p=0.321, 日本=1.219, 中央値=1.131
+  日本の値が珍しい変数:
+    Sex differences: metal working = EA044-7  頻度=0.040
+    Age or occupational specialization: metal working = EA055-4  頻度=0.042
+    Subsistence economy: agriculture = EA005-9  頻度=0.045
+    Transactions at marriage: prevailing type = EA006-4  頻度=0.051
+    Cousin marriages permitted = EA023-13  頻度=0.075
+    Cousin marriages permitted: subtypes = EA024-2  頻度=0.075
+    Community marriage organization = EA015-4  頻度=0.082
+    House construction: shape of roof = EA082-9  頻度=0.087
+    Caste differentiation: primary = EA068-2  頻度=0.116
+    Domestic organization = EA008-6  頻度=0.118
+  国家のみで珍しい上位10: Negri Sembilan, Suku, Bashkir, Messiria Humr, Fon, Udmurt, Oyo Yoruba, Fur, Punjabi, Karelians
+Holm補正(score): {'I1 EA': 0.153, 'I2 SCCS': 0.656, 'I3 Grambank': 0.656}

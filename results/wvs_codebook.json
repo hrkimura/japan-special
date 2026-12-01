@@ -1,0 +1,4332 @@
+{
+"version": {
+"label": "Version of Data File",
+"cats": {}
+},
+"doi": {
+"label": "Digital Object Identifier",
+"cats": {}
+},
+"A_YEAR": {
+"label": "Year of survey",
+"cats": {
+"2017": "2017"
+}
+},
+"B_COUNTRY": {
+"label": "ISO 3166-1 numeric country code",
+"cats": {
+"840": "United States"
+}
+},
+"B_COUNTRY_ALPHA": {
+"label": "ISO 3166-1 alpha-3 country code",
+"cats": {}
+},
+"C_COW_NUM": {
+"label": "CoW country code numeric",
+"cats": {
+"2": "United States of America"
+}
+},
+"C_COW_ALPHA": {
+"label": "CoW country code alpha",
+"cats": {}
+},
+"D_INTERVIEW": {
+"label": "Interview ID",
+"cats": {}
+},
+"J_INTDATE": {
+"label": "Date of interview",
+"cats": {}
+},
+"FW_START": {
+"label": "Year/month of start-fieldwork",
+"cats": {}
+},
+"FW_END": {
+"label": "Year/month of end-fieldwork",
+"cats": {}
+},
+"K_TIME_START": {
+"label": "Start time of the interview [HH.MM]",
+"cats": {}
+},
+"K_TIME_END": {
+"label": "End time of the interview [HH.MM]",
+"cats": {}
+},
+"K_DURATION": {
+"label": "Total length of interview [minutes]",
+"cats": {}
+},
+"Q_MODE": {
+"label": "Mode of data collection",
+"cats": {
+"3": "Computer-Assisted Web Interviewing (CAWI)",
+"5": "Computer-Assisted Telephone Interviewing (CATI)"
+}
+},
+"N_REGION_ISO": {
+"label": "Region ISO 3166-2",
+"cats": {
+"840001": "US-AL Alabama",
+"840003": "US-AZ Arizona",
+"840004": "US-AR Arkansas",
+"840005": "US-CA California",
+"840006": "US-CO Colorado",
+"840007": "US-CT Connecticut",
+"840008": "US-DE Delaware",
+"840009": "US-FL Florida",
+"840010": "US-GA Georgia",
+"840011": "US-HI Hawaii",
+"840012": "US-ID Idaho",
+"840013": "US-IL Illinois",
+"840014": "US-IN Indiana",
+"840015": "US-IA Iowa",
+"840016": "US-KS Kansas",
+"840017": "US-KY Kentucky",
+"840018": "US-LA Louisiana",
+"840019": "US-ME Maine",
+"840020": "US-MD Maryland",
+"840021": "US-MA Massachusetts",
+"840022": "US-MI Michigan",
+"840023": "US-MN Minnesota",
+"840024": "US-MS Mississippi",
+"840025": "US-MO Missouri",
+"840026": "US-MT Montana",
+"840027": "US-NE Nebraska",
+"840028": "US-NV Nevada",
+"840029": "US-NH New Hampshire",
+"840030": "US-NJ New Jersey",
+"840031": "US-NM New Mexico",
+"840032": "US-NY New York",
+"840033": "US-NC North Carolina",
+"840034": "US-ND North Dakota",
+"840035": "US-OH Ohio",
+"840036": "US-OK Oklahoma",
+"840037": "US-OR Oregon",
+"840038": "US-PA Pennsylvania",
+"840039": "US-RI Rhode Island",
+"840040": "US-SC South Carolina",
+"840041": "US-SD South Dakota",
+"840042": "US-TN Tennessee",
+"840043": "US-TX Texas",
+"840044": "US-UT Utah",
+"840045": "US-VT Vermont",
+"840046": "US-VA Virginia",
+"840047": "US-WA Washington",
+"840048": "US-WV West Virginia",
+"840049": "US-WI Wisconsin",
+"840050": "US-WY Wyoming",
+"840051": "US-DC District of Columbia"
+}
+},
+"N_REGION_WVS": {
+"label": "Region country specific",
+"cats": {
+"840201": "US: AL Alabama",
+"840202": "US: AR Arkansas",
+"840203": "US: AZ Arizona",
+"840204": "US: CA California",
+"840205": "US: CO Colorado",
+"840206": "US: CT Connecticut",
+"840207": "US: DC District of Columbia",
+"840208": "US: DE Delaware",
+"840209": "US: FL Florida",
+"840210": "US: GA Georgia",
+"840211": "US: HI Hawaii",
+"840212": "US: IA Iowa",
+"840213": "US: ID Idaho",
+"840214": "US: IL Illinois",
+"840215": "US: IN Indiana",
+"840216": "US: KS Kansas",
+"840217": "US: KY Kentucky",
+"840218": "US: LA Louisiana",
+"840219": "US: MA Massachusetts",
+"840220": "US: MD Maryland",
+"840221": "US: ME Maine",
+"840222": "US: MI Michigan",
+"840223": "US: MN Minnesota",
+"840224": "US: MO Missouri",
+"840225": "US: MS Mississippi",
+"840226": "US: MT Montana",
+"840227": "US: NC North Carolina",
+"840228": "US: ND North Dakota",
+"840229": "US: NE Nebraska",
+"840230": "US: NH New Hampshire",
+"840231": "US: NJ New Jersey",
+"840232": "US: NM New Mexico",
+"840233": "US: NV Nevada",
+"840234": "US: NY New York",
+"840235": "US: OH Ohio",
+"840236": "US: OK Oklahoma",
+"840237": "US: OR Oregon",
+"840238": "US: PA Pennsylvania",
+"840239": "US: RI Rhode Island",
+"840240": "US: SC South Carolina",
+"840241": "US: SD South Dakota",
+"840242": "US: TN Tennessee",
+"840243": "US: TX Texas",
+"840244": "US: UT Utah",
+"840245": "US: VA Virginia",
+"840246": "US: VT Vermont",
+"840247": "US: WA Washington",
+"840248": "US: WI Wisconsin",
+"840249": "US: WV West Virginia",
+"840250": "US: WY Wyoming"
+}
+},
+"N_TOWN": {
+"label": "Settlement name",
+"cats": {}
+},
+"G_TOWNSIZE": {
+"label": "Settlement size_8 groups",
+"cats": {
+"-5": "No answer; Missing;US:Suburbs",
+"5": "20,000-50,000",
+"6": "50,000-100,000",
+"7": "100,000-500,000",
+"8": "500,000 and more"
+}
+},
+"G_TOWNSIZE2": {
+"label": "Settlement size_5 groups",
+"cats": {
+"-5": "No answer; Missing",
+"3": "20000-100000",
+"4": "100000-500000",
+"5": "500000 and more"
+}
+},
+"H_SETTLEMENT": {
+"label": "Settlement type",
+"cats": {
+"3": "District center",
+"4": "Another city, town (not a regional or district center){Another city, town}",
+"5": "Village"
+}
+},
+"H_URBRURAL": {
+"label": "Urban-Rural",
+"cats": {
+"1": "Urban",
+"2": "Rural"
+}
+},
+"O1_LONGITUDE": {
+"label": "Geographical Coordinates - Longitude",
+"cats": {}
+},
+"O2_LATITUDE": {
+"label": "Geographical Coordinates - Latitude",
+"cats": {}
+},
+"S_INTLANGUAGE": {
+"label": "Language in which interview was conducted",
+"cats": {
+"1240": "English",
+"1270": "Spanish; Castilian"
+}
+},
+"LNGE_ISO": {
+"label": "Language in which interview was conducted  (ISO 639-1 Alpha 2 digit)",
+"cats": {}
+},
+"E_RESPINT": {
+"label": "Respondent interested during the interview",
+"cats": {
+"-2": "No answer",
+"1": "Respondent was very interested",
+"2": "Respondent was somewhat interested",
+"3": "Respondent was not interested"
+}
+},
+"F_INTPRIVACY": {
+"label": "Interview privacy",
+"cats": {
+"-2": "No answer",
+"1": "There were no other people around who could follow the interview{No other}",
+"2": "There were other people around who could follow the interview{Other people}"
+}
+},
+"W_WEIGHT": {
+"label": "Weight",
+"cats": {}
+},
+"S018": {
+"label": "Equilibration weight-1000",
+"cats": {}
+},
+"PWGHT": {
+"label": "Population size weight",
+"cats": {}
+},
+"Q1": {
+"label": "Important in life: Family",
+"cats": {
+"-2": "No answer",
+"1": "Very important",
+"2": "Rather important",
+"3": "Not very important",
+"4": "Not at all important"
+}
+},
+"Q2": {
+"label": "Important in life: Friends",
+"cats": {
+"-2": "No answer",
+"1": "Very important",
+"2": "Rather important",
+"3": "Not very important",
+"4": "Not at all important"
+}
+},
+"Q3": {
+"label": "Important in life: Leisure time",
+"cats": {
+"-2": "No answer",
+"1": "Very important",
+"2": "Rather important",
+"3": "Not very important",
+"4": "Not at all important"
+}
+},
+"Q4": {
+"label": "Important in life: Politics",
+"cats": {
+"-2": "No answer",
+"1": "Very important",
+"2": "Rather important",
+"3": "Not very important",
+"4": "Not at all important"
+}
+},
+"Q5": {
+"label": "Important in life: Work",
+"cats": {
+"-2": "No answer",
+"1": "Very important",
+"2": "Rather important",
+"3": "Not very important",
+"4": "Not at all important"
+}
+},
+"Q6": {
+"label": "Important in life: Religion",
+"cats": {
+"-2": "No answer",
+"1": "Very important",
+"2": "Rather important",
+"3": "Not very important",
+"4": "Not at all important"
+}
+},
+"Q7": {
+"label": "Important child qualities: good manners",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q8": {
+"label": "Important child qualities: independence",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q9": {
+"label": "Important child qualities: hard work",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q10": {
+"label": "Important child qualities: feeling of responsibility",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q11": {
+"label": "Important child qualities: imagination",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q12": {
+"label": "Important child qualities: tolerance and respect for other people",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q13": {
+"label": "Important child qualities: thrift saving money and things",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q14": {
+"label": "Important child qualities: determination perseverance",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q15": {
+"label": "Important child qualities: religious faith",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q16": {
+"label": "Important child qualities: unselfishness",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q17": {
+"label": "Important child qualities: obedience",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Important",
+"2": "Not mentioned"
+}
+},
+"Q18": {
+"label": "Neighbors: Drug addicts",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q19": {
+"label": "Neighbors: People of a different race",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q20": {
+"label": "Neighbors: People who have AIDS",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q21": {
+"label": "Neighbors: Immigrants/foreign workers",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q22": {
+"label": "Neighbors: Homosexuals",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q23": {
+"label": "Neighbors: People of a different religion",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q24": {
+"label": "Neighbors: Heavy drinkers",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q25": {
+"label": "Neighbors: Unmarried couples living together",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q26": {
+"label": "Neighbors: People who speak a different language",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Mentioned",
+"2": "Not mentioned"
+}
+},
+"Q27": {
+"label": "One of main goals in life has been to make my parents proud",
+"cats": {
+"-2": "No answer",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q28": {
+"label": "Pre-school child suffers with working mother",
+"cats": {
+"-2": "No answer",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q29": {
+"label": "Men make better political leaders than women do",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q30": {
+"label": "University is more important for a boy than for a girl",
+"cats": {
+"-2": "No answer",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q31": {
+"label": "Men make better business executives than women do",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q32": {
+"label": "Being a housewife just as fulfilling",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q33": {
+"label": "Jobs scarce: Men should have more right to a job than women",
+"cats": {
+"-2": "No answer",
+"2": "Agree",
+"3": "Neither agree nor disagree",
+"4": "Disagree"
+}
+},
+"Q33_3": {
+"label": "Jobs scarce: Men should have more right to a job than women (3-point scale)",
+"cats": {
+"-2": "No answer",
+"1": "Agree",
+"2": "Disagree",
+"3": "Neither agree nor disagree"
+}
+},
+"Q34": {
+"label": "Jobs scarce: Employers should give priority to (nation) people than immigrants",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"2": "Agree",
+"3": "Neither agree nor disagree",
+"4": "Disagree"
+}
+},
+"Q34_3": {
+"label": "Jobs scarce: Employers should give priority to (nation) people than immigrants (",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Agree",
+"2": "Disagree",
+"3": "Neither agree nor disagree"
+}
+},
+"Q35": {
+"label": "Problem if women have more income than husband",
+"cats": {
+"-2": "No answer",
+"2": "Agree",
+"3": "Neither agree nor disagree",
+"4": "Disagree"
+}
+},
+"Q35_3": {
+"label": "Problem if women have more income than husband (3-point scale)",
+"cats": {
+"-2": "No answer",
+"1": "Agree",
+"2": "Disagree",
+"3": "Neither agree nor disagree"
+}
+},
+"Q36": {
+"label": "Homosexual couples are as good parents as other couples",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Neither agree nor disagree",
+"4": "Disagree",
+"5": "Disagree strongly"
+}
+},
+"Q37": {
+"label": "Duty towards society to have children",
+"cats": {
+"-2": "No answer",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Neither agree nor disagree",
+"4": "Disagree",
+"5": "Disagree strongly"
+}
+},
+"Q38": {
+"label": "It is children duty to take care of ill parent",
+"cats": {
+"-2": "No answer",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Neither agree nor disagree",
+"4": "Disagree",
+"5": "Disagree strongly"
+}
+},
+"Q39": {
+"label": "People who don't work turn lazy",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Strongly agree",
+"2": "Agree",
+"3": "Neither agree or disagree",
+"4": "Disagree",
+"5": "Strongly disagree"
+}
+},
+"Q40": {
+"label": "Work is a duty towards society",
+"cats": {
+"-2": "No answer",
+"1": "Strongly agree",
+"2": "Agree",
+"3": "Neither agree or disagree",
+"4": "Disagree",
+"5": "Strongly disagree"
+}
+},
+"Q41": {
+"label": "Work should  always come first even if it means less spare time",
+"cats": {
+"-2": "No answer",
+"1": "Agree strongly",
+"2": "Agree",
+"3": "Neither agree nor disagree",
+"4": "Disagree",
+"5": "Disagree strongly"
+}
+},
+"Q42": {
+"label": "Basic kinds of attitudes concerning society",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "The entire way our society is organized must be radically changed by revolutionary action",
+"2": "Our society must be gradually improved by reforms",
+"3": "Our present society must be valiantly defended against all subversive forces"
+}
+},
+"Q43": {
+"label": "Future changes: Less importance placed on work",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Good thing",
+"2": "Don't mind",
+"3": "Bad thing"
+}
+},
+"Q44": {
+"label": "Future changes: More emphasis on technology",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Good thing",
+"2": "Don't mind",
+"3": "Bad thing"
+}
+},
+"Q45": {
+"label": "Future changes: Greater respect for authority",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Good thing",
+"2": "Don't mind",
+"3": "Bad thing"
+}
+},
+"Q46": {
+"label": "Feeling of happiness",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very happy",
+"2": "Quite happy",
+"3": "Not very happy",
+"4": "Not at all happy"
+}
+},
+"Q47": {
+"label": "State of health (subjective)",
+"cats": {
+"-2": "No answer",
+"1": "Very good",
+"2": "Good",
+"3": "Fair",
+"4": "Poor",
+"5": "Very poor"
+}
+},
+"Q48": {
+"label": "How much freedom of choice and control",
+"cats": {
+"-2": "No answer",
+"1": "None at all",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "A great deal"
+}
+},
+"Q49": {
+"label": "Satisfaction with your life",
+"cats": {
+"-2": "No answer",
+"1": "Completely dissatisfied",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely satisfied"
+}
+},
+"Q50": {
+"label": "Satisfaction with financial situation of household",
+"cats": {
+"-2": "No answer",
+"1": "Dissatisfied",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Satisfied"
+}
+},
+"Q51": {
+"label": "Frequency you/family (last 12 month): Gone without enough food to eat",
+"cats": {
+"-2": "No answer",
+"1": "Often",
+"2": "Sometimes",
+"3": "Rarely",
+"4": "Never"
+}
+},
+"Q52": {
+"label": "Frequency you/family (last 12 month): Felt unsafe from crime in your own home",
+"cats": {
+"-2": "No answer",
+"1": "Often",
+"2": "Sometimes",
+"3": "Rarely",
+"4": "Never"
+}
+},
+"Q53": {
+"label": "Frequency you/family (last 12 month): Gone without needed medicine or treatment",
+"cats": {
+"-2": "No answer",
+"1": "Often",
+"2": "Sometimes",
+"3": "Rarely",
+"4": "Never"
+}
+},
+"Q54": {
+"label": "Frequency you/family (last 12 month): Gone without a cash income",
+"cats": {
+"-2": "No answer",
+"1": "Often",
+"2": "Sometimes",
+"3": "Rarely",
+"4": "Never"
+}
+},
+"Q55": {
+"label": "In the last 12 month, how often have you or your family: Gone without a safe she",
+"cats": {
+"-2": "No answer",
+"1": "Often",
+"2": "Sometimes",
+"3": "Rarely",
+"4": "Never"
+}
+},
+"Q56": {
+"label": "Standard of living comparing with your parents",
+"cats": {
+"-2": "No answer",
+"1": "Better off",
+"2": "Worse off",
+"3": "Or about the same"
+}
+},
+"Q57": {
+"label": "Most people can be trusted",
+"cats": {
+"-2": "No answer",
+"1": "Most people can be trusted",
+"2": "Need to be very careful"
+}
+},
+"Q58": {
+"label": "Trust: Your family",
+"cats": {
+"-2": "No answer",
+"1": "Trust completely",
+"2": "Trust somewhat",
+"3": "Do not trust very much",
+"4": "Do not trust at all"
+}
+},
+"Q59": {
+"label": "Trust: Your neighborhood",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Trust completely",
+"2": "Trust somewhat",
+"3": "Do not trust very much",
+"4": "Do not trust at all"
+}
+},
+"Q60": {
+"label": "Trust: People you know personally",
+"cats": {
+"-2": "No answer",
+"1": "Trust completely",
+"2": "Trust somewhat",
+"3": "Do not trust very much",
+"4": "Do not trust at all"
+}
+},
+"Q61": {
+"label": "Trust: People you meet for the first time",
+"cats": {
+"-2": "No answer",
+"1": "Trust completely",
+"2": "Trust somewhat",
+"3": "Do not trust very much",
+"4": "Do not trust at all"
+}
+},
+"Q62": {
+"label": "Trust: People of another religion",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Trust completely",
+"2": "Trust somewhat",
+"3": "Do not trust very much",
+"4": "Do not trust at all"
+}
+},
+"Q63": {
+"label": "Trust: People of another nationality",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Trust completely",
+"2": "Trust somewhat",
+"3": "Do not trust very much",
+"4": "Do not trust at all"
+}
+},
+"Q64": {
+"label": "Confidence: Churches",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q65": {
+"label": "Confidence: Armed Forces",
+"cats": {
+"-2": "No answer",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q66": {
+"label": "Confidence: The Press",
+"cats": {
+"-2": "No answer",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q67": {
+"label": "Confidence: Television",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q68": {
+"label": "Confidence: Labor Unions",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q69": {
+"label": "Confidence: The Police",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q70": {
+"label": "Confidence: Justice System/Courts",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q71": {
+"label": "Confidence: The Government",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q72": {
+"label": "Confidence: The Political Parties",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q73": {
+"label": "Confidence: Parliament",
+"cats": {
+"-2": "No answer",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q74": {
+"label": "Confidence: The Civil Services",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q75": {
+"label": "Confidence: Universities",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q76": {
+"label": "Confidence: Elections",
+"cats": {
+"-2": "No answer",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q77": {
+"label": "Confidence: Major Companies",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q78": {
+"label": "Confidence: Banks",
+"cats": {
+"-2": "No answer",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q79": {
+"label": "Confidence: The Environmental Protection Movement",
+"cats": {
+"-2": "No answer",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q80": {
+"label": "Confidence: The Women's Movement",
+"cats": {
+"-2": "No answer",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q81": {
+"label": "Confidence: Charitable or humanitarian organizations",
+"cats": {
+"-2": "No answer",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q82": {
+"label": "Confidence: Major regional organization (combined from country-specific)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q82_NAFTA": {
+"label": "Confidence: The North American Free Trade Agreement (NAFTA)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q83": {
+"label": "Confidence: The United Nations (UN)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q84": {
+"label": "Confidence: International Monetary Found (IMF)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q85": {
+"label": "Confidence: International Criminal Court (ICC)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q86": {
+"label": "Confidence: North Atlantic Treaty Organization (NATO)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q87": {
+"label": "Confidence: The World Bank (WB)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q88": {
+"label": "Confidence: The World Health Organization (WHO)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q89": {
+"label": "Confidence: The World Trade Organization (WTO)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A great deal",
+"2": "Quite a lot",
+"3": "Not very much",
+"4": "None at all"
+}
+},
+"Q90": {
+"label": "International organizations: being effective vs being democratic",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Being effective",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Being democratic"
+}
+},
+"Q91": {
+"label": "Countries with the permanent seats on the UN Security Council",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "France",
+"2": "China",
+"3": "India"
+}
+},
+"Q92": {
+"label": "Where are the headquarters of the International Monetary Fund (IMF) located?",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Washington DC",
+"2": "London",
+"3": "Geneva"
+}
+},
+"Q93": {
+"label": "Which of the following problems does the organization Amnesty International deal",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Climate change",
+"2": "Human rights",
+"3": "Destruction of historic monuments"
+}
+},
+"Q94": {
+"label": "Active/Inactive membership: church or religious org",
+"cats": {
+"-2": "No answer",
+"0": "Don't belong",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q95": {
+"label": "Active/Inactive membership: sport or recreational org",
+"cats": {
+"-2": "No answer",
+"0": "Don't belong",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q96": {
+"label": "Active/Inactive membership: art, music, educational org",
+"cats": {
+"-2": "No answer",
+"0": "Don't belong",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q97": {
+"label": "Active/Inactive membership: labor union",
+"cats": {
+"-2": "No answer",
+"0": "Not a member",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q98": {
+"label": "Active/Inactive membership: political party",
+"cats": {
+"-2": "No answer",
+"0": "Not a member",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q99": {
+"label": "Active/Inactive membership: environmental organization",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Don't belong",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q100": {
+"label": "Active/Inactive membership: professional organization",
+"cats": {
+"-2": "No answer",
+"0": "Not a member",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q101": {
+"label": "Active/Inactive membership: charitable/humanitarian organization",
+"cats": {
+"-2": "No answer",
+"0": "Not a member",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q102": {
+"label": "Active/Inactive membership: consumer organization",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Don't belong",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q103": {
+"label": "Active/Inactive membership: self-help group, mutual aid group",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Don't belong",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q104": {
+"label": "Active/Inactive membership: women's group",
+"cats": {
+"-2": "No answer",
+"0": "Don't belong",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q105": {
+"label": "Active/Inactive membership: other organization",
+"cats": {
+"-2": "No answer",
+"0": "Don't belong",
+"1": "Inactive member",
+"2": "Active member"
+}
+},
+"Q106": {
+"label": "Incomes should be made more equal vs There should be greater incentives for indi",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Incomes should be made more equal",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "There should be greater incentives for individual effort"
+}
+},
+"Q107": {
+"label": "Private vs state ownership of business",
+"cats": {
+"-2": "No answer",
+"-1": "Don't -9:-2",
+"1": "Private ownership of business should be increased{1}",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Government ownership of business should be increased{10}"
+}
+},
+"Q108": {
+"label": "Government's vs individual's responsibility",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "The government should take more responsibility to ensure that everyone is provided for{1}",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "People should take more responsibility to provide for themselves{10}"
+}
+},
+"Q109": {
+"label": "Competition good or harmful",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Competition is good{1}",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Competition is harmful{10}"
+}
+},
+"Q110": {
+"label": "Success: hard work vs luck",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "In the long run, hard work usually brings a better life{1}",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Hard work doesn't generally bring success - it's more a matter of luck and connections{10}"
+}
+},
+"Q111": {
+"label": "Protecting environment vs. Economic growth",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Protecting environment",
+"2": "Economy growth and creating jobs",
+"3": "Other answer"
+}
+},
+"Q112": {
+"label": "Perceptions of corruption in the country",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "1 There is no corruption in my country",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "10 There is abundant corruption in my country"
+}
+},
+"Q113": {
+"label": "Involved in corruption: State authorities",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "None of them",
+"2": "Few of them",
+"3": "Most of them",
+"4": "All of them"
+}
+},
+"Q114": {
+"label": "Involved in corruption: Business executives",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "None of them",
+"2": "Few of them",
+"3": "Most of them",
+"4": "All of them"
+}
+},
+"Q115": {
+"label": "Involved in corruption: Local authorities",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "None of them",
+"2": "Few of them",
+"3": "Most of them",
+"4": "All of them"
+}
+},
+"Q116": {
+"label": "Involved in corruption: Civil service providers",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "None of them",
+"2": "Few of them",
+"3": "Most of them",
+"4": "All of them"
+}
+},
+"Q117": {
+"label": "Involved in corruption: Journalists and media",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "None of them",
+"2": "Few of them",
+"3": "Most of them",
+"4": "All of them"
+}
+},
+"Q118": {
+"label": "Frequency ordinary people pay a bribe, give a gift or do a favor to local offici",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Never",
+"2": "Rarely",
+"3": "Frequently",
+"4": "Always"
+}
+},
+"Q119": {
+"label": "Degree of agreement: On the whole, women are less corrupt than men",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Hard to say",
+"1": "Strongly agree",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q120": {
+"label": "Risk to be held accountable for giving or receiving a bribe",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "No risk at all",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Very high risk"
+}
+},
+"Q121": {
+"label": "Impact of immigrants on the development of the country",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Rather bad",
+"2": "Quite bad",
+"3": "Neither good, nor bad",
+"4": "Quite good",
+"5": "Very good"
+}
+},
+"Q122": {
+"label": "Immigration in your country: Fills useful jobs in the workforce",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Disagree",
+"1": "Hard to say",
+"2": "Agree"
+}
+},
+"Q123": {
+"label": "Immigration in your country: Strengthens cultural diversity",
+"cats": {
+"-2": "No answer",
+"0": "Disagree",
+"1": "Hard to say",
+"2": "Agree"
+}
+},
+"Q124": {
+"label": "Immigration in your country: Increases the crime rate",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Disagree",
+"1": "Hard to say",
+"2": "Agree"
+}
+},
+"Q125": {
+"label": "Immigration in your country: Gives asylum to political refugees",
+"cats": {
+"-2": "No answer",
+"0": "Disagree",
+"1": "Hard to say",
+"2": "Agree"
+}
+},
+"Q126": {
+"label": "Immigration in your country: Increases the risks of terrorism",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Disagree",
+"1": "Hard to say",
+"2": "Agree"
+}
+},
+"Q127": {
+"label": "Immigration in your country: Helps poor people establish new lives",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Disagree",
+"1": "Hard to say",
+"2": "Agree"
+}
+},
+"Q128": {
+"label": "Immigration in your country: Increases unemployment",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Disagree",
+"1": "Hard to say",
+"2": "Agree"
+}
+},
+"Q129": {
+"label": "Immigration in your country: Leads to social conflict",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Disagree",
+"1": "Hard to say",
+"2": "Agree"
+}
+},
+"Q130": {
+"label": "Immigration policy preference",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Let anyone come who wants to",
+"2": "Let people come as long as there are jobs available",
+"3": "Place strict limits on the number of foreigners who can come here",
+"4": "Prohibit people coming here from other countries"
+}
+},
+"Q131": {
+"label": "Secure in neighborhood",
+"cats": {
+"-2": "No answer",
+"1": "Very Secure",
+"2": "Quite secure",
+"3": "Not very secure",
+"4": "Not at all secure"
+}
+},
+"Q132": {
+"label": "Frequency in your neighborhood: Robberies",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very Frequently",
+"2": "Quite frequently",
+"3": "Not frequently",
+"4": "Not at all frequently"
+}
+},
+"Q133": {
+"label": "Frequency in your neighborhood: Alcohol consumed in the streets",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very Frequently",
+"2": "Quite frequently",
+"3": "Not frequently",
+"4": "Not at all frequently"
+}
+},
+"Q134": {
+"label": "Frequency in your neighborhood: Police or military interfere with people's priva",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very Frequently",
+"2": "Quite frequently",
+"3": "Not frequently",
+"4": "Not at all frequently"
+}
+},
+"Q135": {
+"label": "Frequency in your neighborhood: Racist behavior",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very Frequently",
+"2": "Quite frequently",
+"3": "Not frequently",
+"4": "Not at all frequently"
+}
+},
+"Q136": {
+"label": "Frequency in your neighborhood: Drug sale in streets",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very Frequently",
+"2": "Quite frequently",
+"3": "Not frequently",
+"4": "Not at all frequently"
+}
+},
+"Q137": {
+"label": "Frequency in your neighborhood: Street violence and fights",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very Frequently",
+"2": "Quite frequently",
+"3": "Not frequently",
+"4": "Not at all frequently"
+}
+},
+"Q138": {
+"label": "Frequency in your neighborhood: Sexual harassment",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very Frequently",
+"2": "Quite frequently",
+"3": "Not frequently",
+"4": "Not at all frequently"
+}
+},
+"Q139": {
+"label": "Things done for reasons of security: Didn't carry much money",
+"cats": {
+"-2": "No answer",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q140": {
+"label": "Things done for reasons of security: Preferred not to go out at night",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q141": {
+"label": "Things done for reasons of security: Carried a knife, gun or other weapon",
+"cats": {
+"-2": "No answer",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q142": {
+"label": "Worries: Losing my job or not finding a job",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very much",
+"2": "A great deal",
+"3": "Not much",
+"4": "Not at all"
+}
+},
+"Q143": {
+"label": "Worries: Not being able to give one's children a good education",
+"cats": {
+"-2": "No answer",
+"1": "Very much",
+"2": "A great deal",
+"3": "Not much",
+"4": "Not at all"
+}
+},
+"Q144": {
+"label": "Respondent was victim of a crime during the past year",
+"cats": {
+"-2": "No answer",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q145": {
+"label": "Respondent's family was victim of a crime during last year",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q146": {
+"label": "Worries: A war involving my country",
+"cats": {
+"-2": "No answer",
+"1": "Very much",
+"2": "A good deal",
+"3": "Not much",
+"4": "Not at all"
+}
+},
+"Q147": {
+"label": "Worries: A terrorist attack",
+"cats": {
+"-2": "No answer",
+"1": "Very much",
+"2": "A great deal",
+"3": "Not much",
+"4": "Not at all"
+}
+},
+"Q148": {
+"label": "Worries: A civil war",
+"cats": {
+"-2": "No answer",
+"1": "Very much",
+"2": "A great deal",
+"3": "Not much",
+"4": "Not at all"
+}
+},
+"Q149": {
+"label": "Freedom and Equality - Which more important",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Freedom",
+"2": "Equality"
+}
+},
+"Q150": {
+"label": "Freedom and security - Which more important",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Freedom",
+"2": "Security"
+}
+},
+"Q151": {
+"label": "Willingness to fight for country",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q152": {
+"label": "Aims of country: first choice",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A high level of economic growth{High level economic growth}",
+"2": "Making sure this country has strong defence forces{Strong defence forces}",
+"3": "Seeing that people have more say about how  are done at their jobs and in their communities{People more say}"
+}
+},
+"Q153": {
+"label": "Aims of country: second choice",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A high level of economic growth{High level economic growth}",
+"2": "Making sure this country has strong defence forces{Strong defence forces}",
+"3": "Seeing that people have more say about how  are done at their jobs and in their communities{People more say}"
+}
+},
+"Q154": {
+"label": "Aims of respondent: first choice",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Maintaining order in the nation",
+"2": "Giving people more say in important government decisions",
+"3": "Fighting rising prices",
+"4": "Protecting freedom of speech"
+}
+},
+"Q155": {
+"label": "Aims of respondent: second choice",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Maintaining order in the nation",
+"2": "Giving people more say in important government decisions",
+"3": "Fighting rising prices",
+"4": "Protecting freedom of speech"
+}
+},
+"Q156": {
+"label": "Most important: first choice",
+"cats": {
+"-2": "No answer",
+"1": "A stable economy",
+"2": "Progress toward a less impersonal and more humane society",
+"3": "Progress toward a society in which Ideas count more than money",
+"4": "The fight against crime"
+}
+},
+"Q157": {
+"label": "Most important: second choice",
+"cats": {
+"-2": "No answer",
+"1": "A stable economy",
+"2": "Progress toward a less impersonal and more humane  society",
+"3": "Progress toward a society in which Ideas count more than money",
+"4": "The fight against crime"
+}
+},
+"Q158": {
+"label": "Science and technology are making our lives healthier, easier, and more comforta",
+"cats": {
+"-2": "No answer",
+"1": "Completely disagree",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely agree"
+}
+},
+"Q159": {
+"label": "Because of science and technology, there will be more opportunities for the next",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Completely disagree",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely agree"
+}
+},
+"Q160": {
+"label": "We depend too much on science and not enough on faith",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Completely disagree",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely agree"
+}
+},
+"Q161": {
+"label": "One of the bad effects of science is that it breaks down people's ideas of right",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Completely disagree",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely agree"
+}
+},
+"Q162": {
+"label": "It is not important for me to know about science in my daily life",
+"cats": {
+"-2": "No answer",
+"1": "Completely disagree",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely agree"
+}
+},
+"Q163": {
+"label": "The world is better off, or worse off, because of science and technology",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "A lot worse off",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "A lot better off"
+}
+},
+"Q164": {
+"label": "Importance of God",
+"cats": {
+"-2": "No answer",
+"1": "Not at all important",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Very important"
+}
+},
+"Q165": {
+"label": "Believe in: God",
+"cats": {
+"-2": "No answer",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q166": {
+"label": "Believe in: life after death",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q167": {
+"label": "Believe in: hell",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q168": {
+"label": "Believe in: heaven",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q169": {
+"label": "Whenever science and religion conflict,  religion is always right",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Strongly agree",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q170": {
+"label": "The only acceptable religion  is my religion",
+"cats": {
+"-2": "No answer",
+"1": "Strongly agree",
+"2": "Agree",
+"3": "Disagree",
+"4": "Strongly disagree"
+}
+},
+"Q171": {
+"label": "How often do you attend religious services",
+"cats": {
+"-2": "No answer",
+"1": "More than once a week",
+"2": "Once a week",
+"3": "Once a month",
+"4": "Only on special holy days",
+"5": "Once a year",
+"6": "Less often",
+"7": "Never, practically never"
+}
+},
+"Q172": {
+"label": "How often do you pray",
+"cats": {
+"-2": "No answer",
+"1": "Several times a day",
+"2": "Once a day",
+"3": "Several times each week",
+"4": "Only when attending religious services",
+"5": "Only on special holy days",
+"6": "Once a year",
+"7": "Less often",
+"8": "Never, practically never"
+}
+},
+"Q173": {
+"label": "Religious person",
+"cats": {
+"-2": "No answer",
+"1": "A religious person",
+"2": "Not a religious person",
+"3": "An atheist"
+}
+},
+"Q174": {
+"label": "Meaning of religion: To follow religious norms and ceremonies vs To do good to o",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Follow religious norms and ceremonies",
+"2": "Do good to other people"
+}
+},
+"Q175": {
+"label": "Meaning of religion: To make sense of life after death vs To make sense of life",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Make sense of life after death",
+"2": "Make sense of life in this world"
+}
+},
+"Q176": {
+"label": "Degree of agreement: Nowadays one often has trouble deciding which moral rules a",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Completely agree",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely disagree"
+}
+},
+"Q177": {
+"label": "Justifiable: Claiming government benefits to which you are not entitled",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q178": {
+"label": "Justifiable: Avoiding a fare on public transport",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q179": {
+"label": "Justifiable: Stealing property",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q180": {
+"label": "Justifiable: Cheating on taxes",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q181": {
+"label": "Justifiable: Someone accepting a bribe in the course of their duties",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q182": {
+"label": "Justifiable: Homosexuality",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q183": {
+"label": "Justifiable: Prostitution",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q184": {
+"label": "Justifiable: Abortion",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q185": {
+"label": "Justifiable: Divorce",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q186": {
+"label": "Justifiable: Sex before marriage",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q187": {
+"label": "Justifiable: Suicide",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q188": {
+"label": "Justifiable: Euthanasia",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q189": {
+"label": "Justifiable: For a man to beat his wife",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q190": {
+"label": "Justifiable: Parents beating children",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q191": {
+"label": "Justifiable: Violence against other people",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q192": {
+"label": "Justifiable: Terrorism as a political, ideological or religious mean",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q193": {
+"label": "Justifiable: Having casual sex",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q194": {
+"label": "Justifiable: Political violence",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q195": {
+"label": "Justifiable: Death penalty",
+"cats": {
+"-2": "No answer",
+"1": "Never justifiable",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Always justifiable"
+}
+},
+"Q196": {
+"label": "Government has the right: Keep people under video surveillance in public areas",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Definitely should have the right",
+"2": "Probably should have the right",
+"3": "Probably should not have the right",
+"4": "Definitely should not have the right"
+}
+},
+"Q197": {
+"label": "Government has the right: Monitor all e-mails and any other information exchange",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Definitely should have the right",
+"2": "Probably should have the right",
+"3": "Probably should not have the right",
+"4": "Definitely should not have the right"
+}
+},
+"Q198": {
+"label": "Government has the right: Collect information about anyone living in [COUNTRY] w",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Definitely should have the right",
+"2": "Probably should have the right",
+"3": "Probably should not have the right",
+"4": "Definitely should not have the right"
+}
+},
+"Q199": {
+"label": "Interest in politics",
+"cats": {
+"-2": "No answer",
+"1": "Very interested",
+"2": "Somewhat interested",
+"3": "Not very interested",
+"4": "Not at all interested"
+}
+},
+"Q200": {
+"label": "How often discusses political matters with friends",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Frequently",
+"2": "Occasionally",
+"3": "Never"
+}
+},
+"Q201": {
+"label": "Information source: Daily newspaper",
+"cats": {
+"-2": "No answer",
+"1": "Daily",
+"2": "Weekly",
+"3": "Monthly",
+"4": "Less than monthly",
+"5": "Never"
+}
+},
+"Q202": {
+"label": "Information source: TV news",
+"cats": {
+"-2": "No answer",
+"1": "Daily",
+"2": "Weekly",
+"3": "Monthly",
+"4": "Less than monthly",
+"5": "Never"
+}
+},
+"Q203": {
+"label": "Information source: Radio news",
+"cats": {
+"-2": "No answer",
+"1": "Daily",
+"2": "Weekly",
+"3": "Monthly",
+"4": "Less than monthly",
+"5": "Never"
+}
+},
+"Q204": {
+"label": "Information source: Mobile phone",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Daily",
+"2": "Weekly",
+"3": "Monthly",
+"4": "Less than monthly",
+"5": "Never"
+}
+},
+"Q205": {
+"label": "Information source: Email",
+"cats": {
+"-2": "No answer",
+"1": "Daily",
+"2": "Weekly",
+"3": "Monthly",
+"4": "Less than monthly",
+"5": "Never"
+}
+},
+"Q206": {
+"label": "Information source: Internet",
+"cats": {
+"-2": "No answer",
+"1": "Daily",
+"2": "Weekly",
+"3": "Monthly",
+"4": "Less than monthly",
+"5": "Never"
+}
+},
+"Q207": {
+"label": "Information source: Social media (Facebook, Twitter, etc.)",
+"cats": {
+"-2": "No answer",
+"1": "Daily",
+"2": "Weekly",
+"3": "Monthly",
+"4": "Less than monthly",
+"5": "Never"
+}
+},
+"Q208": {
+"label": "Information source: Talk with friends or colleagues",
+"cats": {
+"-2": "No answer",
+"1": "Daily",
+"2": "Weekly",
+"3": "Monthly",
+"4": "Less than monthly",
+"5": "Never"
+}
+},
+"Q209": {
+"label": "Political action: Signing a petition",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q210": {
+"label": "Political action: Joining in boycotts",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q211": {
+"label": "Political action: Attending lawful/peaceful demonstrations",
+"cats": {
+"-2": "No answer",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q212": {
+"label": "Political action: Joining unofficial strikes",
+"cats": {
+"-2": "No answer",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q213": {
+"label": "Social activism: Donating to a group or campaign",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q214": {
+"label": "Social activism: Contacting a government official",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q216": {
+"label": "Social activism: Encouraging others to vote",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q217": {
+"label": "Political actions online: Searching information about politics and political eve",
+"cats": {
+"-2": "No answer",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q218": {
+"label": "Political actions online: Signing an electronic petition",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q219": {
+"label": "Political actions online: Encouraging other people to take any form of political",
+"cats": {
+"-2": "No answer",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q220": {
+"label": "Political actions online: Organizing political activities, events, protests",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Have done",
+"2": "Might do",
+"3": "Would never do"
+}
+},
+"Q221": {
+"label": "Vote in elections: local level",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Always",
+"2": "Usually",
+"3": "Never",
+"4": "Not allowed to vote"
+}
+},
+"Q222": {
+"label": "Vote in elections: national level",
+"cats": {
+"-2": "No answer",
+"1": "Always",
+"2": "Usually",
+"3": "Never",
+"4": "Not allowed to vote"
+}
+},
+"Q223": {
+"label": "Which party would you vote for if there were a national election tomorrow",
+"cats": {
+"-2": "No answer",
+"-1": "Dont know",
+"5": "Other",
+"840001": "USA: Republican Party",
+"840002": "USA: Democratic Party",
+"840004": "USA: Libertarian",
+"840006": "USA: Green Party of the United States"
+}
+},
+"Q223_ABREV": {
+"label": "Party preference Abbreviation",
+"cats": {
+"-2": "No answer",
+"-1": "Dont know",
+"840001": "USA: GOP",
+"840002": "USA: D",
+"840004": "USA: LP",
+"840006": "USA: GPUS"
+}
+},
+"Q223_LOCAL": {
+"label": "Party preference Local name",
+"cats": {
+"840001": "USA: Republican Party",
+"840002": "USA: Democratic Party",
+"840004": "USA: Libertarian Party",
+"840006": "USA: Green Party of the United States"
+}
+},
+"Q224": {
+"label": "How often in country's elections: Votes are counted fairly",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q225": {
+"label": "How often in country's elections: Opposition candidates are prevented from runni",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q226": {
+"label": "How often in country's elections: TV news favors the governing party",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q227": {
+"label": "How often in country's elections: Voters are bribed",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q228": {
+"label": "How often in country's elections: Journalists provide fair coverage of elections",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q229": {
+"label": "How often in country's elections: Election officials are fair",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q230": {
+"label": "How often in country's elections: Rich people buy elections",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q231": {
+"label": "How often in country's elections: Voters are threatened with  violence at the po",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q232": {
+"label": "How often in country's elections: Voters are offered a genuine choice in the ele",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q233": {
+"label": "How often in country's elections: Women have equal opportunities to run the offi",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very often",
+"2": "Fairly often",
+"3": "Not often",
+"4": "Not at all often"
+}
+},
+"Q234": {
+"label": "Some people think that having honest elections makes a lot of difference in thei",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very important",
+"2": "Rather important",
+"3": "Not very important",
+"4": "Not at all important"
+}
+},
+"Q235": {
+"label": "Political system: Having a strong leader who does not have to bother with parlia",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very good",
+"2": "Fairly good",
+"3": "Fairly Bad",
+"4": "Very bad"
+}
+},
+"Q236": {
+"label": "Political system: Having experts, not government, make decisions according to wh",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very good",
+"2": "Fairly good",
+"3": "Fairly bad",
+"4": "Very bad"
+}
+},
+"Q237": {
+"label": "Political system: Having the army rule",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very good",
+"2": "Fairly good",
+"3": "Fairly bad",
+"4": "Very bad"
+}
+},
+"Q238": {
+"label": "Political system: Having a democratic political system",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very good",
+"2": "Fairly good",
+"3": "Fairly bad",
+"4": "Very bad"
+}
+},
+"Q239": {
+"label": "Political system: Having a system governed by religious law in which there are n",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very good",
+"2": "Fairly good",
+"3": "Bad",
+"4": "Very bad"
+}
+},
+"Q240": {
+"label": "Left-right political scale",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Left",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Right"
+}
+},
+"Q241": {
+"label": "Democracy: Governments tax the rich and subsidize the poor",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q242": {
+"label": "Democracy: Religious authorities interpret the laws",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q243": {
+"label": "Democracy: People choose their leaders in free elections",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q244": {
+"label": "Democracy: People receive state aid for unemployment",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q245": {
+"label": "Democracy: The army takes over when government is incompetent",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q246": {
+"label": "Democracy: Civil rights protect people's liberty against oppression",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q247": {
+"label": "Democracy: The state makes people's incomes equal",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q248": {
+"label": "Democracy: People obey their rulers",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q249": {
+"label": "Democracy: Women have the same rights as men",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an essential characteristic of democracy",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "An essential characteristic of democracy"
+}
+},
+"Q250": {
+"label": "Importance of democracy",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not at all important",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Absolutely important"
+}
+},
+"Q251": {
+"label": "How democratically is this country being governed today",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not at all democratic",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely democratic"
+}
+},
+"Q252": {
+"label": "Satisfaction with the political system performance",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not satisfied at all",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6",
+"7": "7",
+"8": "8",
+"9": "9",
+"10": "Completely satisfied"
+}
+},
+"Q253": {
+"label": "Respect for individual human rights nowadays",
+"cats": {
+"-2": "No answer",
+"1": "A great deal of respect",
+"2": "Fairly much  respect",
+"3": "Not much respect",
+"4": "No respect at all"
+}
+},
+"Q254": {
+"label": "National pride",
+"cats": {
+"-2": "No answer",
+"1": "Very proud",
+"2": "Quite proud",
+"3": "Not very proud",
+"4": "Not at all proud",
+"5": "I am not [nationality]"
+}
+},
+"Q255": {
+"label": "Feel close to your village, town or city",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very close",
+"2": "Close",
+"3": "Not very close",
+"4": "Not close at all"
+}
+},
+"Q256": {
+"label": "Feel close to your district, region",
+"cats": {
+"-2": "No answer",
+"1": "Very close",
+"2": "Close",
+"3": "Not very close",
+"4": "Not close at all"
+}
+},
+"Q257": {
+"label": "Feel close to your country",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very close",
+"2": "Close",
+"3": "Not very close",
+"4": "Not close at all"
+}
+},
+"Q258": {
+"label": "Feel close to your continent",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very close",
+"2": "Close",
+"3": "Not very close",
+"4": "Not close at all"
+}
+},
+"Q259": {
+"label": "Feel close to the world",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Very close",
+"2": "Close",
+"3": "Not very close",
+"4": "Not close at all"
+}
+},
+"Q260": {
+"label": "Sex",
+"cats": {
+"1": "Male",
+"2": "Female"
+}
+},
+"Q261": {
+"label": "Year of birth",
+"cats": {}
+},
+"Q262": {
+"label": "Age",
+"cats": {}
+},
+"X003R": {
+"label": "Age recoded (6 intervals)",
+"cats": {
+"1": "16-24",
+"2": "25-34",
+"3": "35-44",
+"4": "45-54",
+"5": "55-64",
+"6": "65 and more years"
+}
+},
+"X003R2": {
+"label": "Age recoded (3 intervals)",
+"cats": {
+"1": "16-29 years",
+"2": "30-49 years",
+"3": "50 and more years"
+}
+},
+"Q263": {
+"label": "Respondent immigrant",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "I am born in this country",
+"2": "I am an immigrant to this country (born outside this country)"
+}
+},
+"Q264": {
+"label": "Mother immigrant",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an immigrant",
+"2": "Immigrant"
+}
+},
+"Q265": {
+"label": "Father immigrant",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Not an immigrant",
+"2": "Immigrant"
+}
+},
+"Q266": {
+"label": "Country of birth: Respondent",
+"cats": {
+"-2": "No answer",
+"12": "Algeria",
+"16": "American Samoa",
+"32": "Argentina",
+"36": "Australia",
+"50": "Bangladesh",
+"51": "Armenia",
+"76": "Brazil",
+"100": "Bulgaria",
+"112": "Belarus",
+"116": "Cambodia",
+"124": "Canada",
+"152": "Chile",
+"156": "China",
+"158": "Taiwan ROC",
+"170": "Colombia",
+"188": "Costa Rica",
+"192": "Cuba",
+"203": "Czechia",
+"212": "Dominica",
+"214": "Dominican Rep.",
+"218": "Ecuador",
+"222": "El Salvador",
+"246": "Finland",
+"250": "France",
+"275": "Palestine",
+"276": "Germany",
+"288": "Ghana",
+"300": "Greece",
+"316": "Guam",
+"320": "Guatemala",
+"328": "Guyana",
+"344": "Hong Kong SAR",
+"356": "India",
+"360": "Indonesia",
+"364": "Iran",
+"368": "Iraq",
+"372": "Ireland",
+"380": "Italy",
+"384": "Cote d'Ivoire",
+"388": "Jamaica",
+"392": "Japan",
+"404": "Kenya",
+"410": "South Korea",
+"417": "Kyrgyzstan",
+"428": "Latvia",
+"430": "Liberia",
+"440": "Lithuania",
+"454": "Malawi",
+"484": "Mexico",
+"498": "Moldova",
+"528": "Netherlands",
+"558": "Nicaragua",
+"586": "Pakistan",
+"604": "Peru",
+"608": "Philippines",
+"616": "Poland",
+"630": "Puerto Rico",
+"643": "Russia",
+"703": "Slovakia",
+"704": "Vietnam",
+"710": "South Africa",
+"724": "Spain",
+"752": "Sweden",
+"764": "Thailand",
+"780": "Trinidad and Tobago",
+"792": "Turkey",
+"804": "Ukraine",
+"818": "Egypt",
+"826": "United Kingdom",
+"840": "United States",
+"858": "Uruguay",
+"862": "Venezuela"
+}
+},
+"Q267": {
+"label": "Country of birth: Mother of the respondent",
+"cats": {
+"-2": "No answer",
+"16": "American Samoa",
+"24": "Angola",
+"31": "Azerbaijan",
+"32": "Argentina",
+"40": "Austria",
+"44": "Bahamas",
+"50": "Bangladesh",
+"51": "Armenia",
+"68": "Bolivia",
+"76": "Brazil",
+"92": "Virgin Islands (British)",
+"100": "Bulgaria",
+"108": "Burundi",
+"112": "Belarus",
+"116": "Cambodia",
+"124": "Canada",
+"148": "Chad",
+"152": "Chile",
+"156": "China",
+"158": "Taiwan ROC",
+"170": "Colombia",
+"184": "Cook Islands",
+"188": "Costa Rica",
+"191": "Croatia",
+"192": "Cuba",
+"203": "Czechia",
+"214": "Dominican Rep.",
+"218": "Ecuador",
+"222": "El Salvador",
+"246": "Finland",
+"250": "France",
+"275": "Palestine",
+"276": "Germany",
+"288": "Ghana",
+"300": "Greece",
+"316": "Guam",
+"320": "Guatemala",
+"328": "Guyana",
+"332": "Haiti",
+"340": "Honduras",
+"344": "Hong Kong SAR",
+"356": "India",
+"360": "Indonesia",
+"364": "Iran",
+"368": "Iraq",
+"372": "Ireland",
+"376": "Israel",
+"380": "Italy",
+"384": "Cote d'Ivoire",
+"388": "Jamaica",
+"392": "Japan",
+"404": "Kenya",
+"408": "North Korea",
+"410": "South Korea",
+"422": "Lebanon",
+"428": "Latvia",
+"430": "Liberia",
+"440": "Lithuania",
+"480": "Mauritius",
+"484": "Mexico",
+"528": "Netherlands",
+"558": "Nicaragua",
+"586": "Pakistan",
+"591": "Panama",
+"604": "Peru",
+"608": "Philippines",
+"616": "Poland",
+"620": "Portugal",
+"630": "Puerto Rico",
+"643": "Russia",
+"660": "Anguilla",
+"703": "Slovakia",
+"704": "Vietnam",
+"710": "South Africa",
+"724": "Spain",
+"752": "Sweden",
+"756": "Switzerland",
+"764": "Thailand",
+"780": "Trinidad and Tobago",
+"792": "Turkey",
+"804": "Ukraine",
+"807": "North Macedonia",
+"818": "Egypt",
+"826": "United Kingdom",
+"840": "United States",
+"858": "Uruguay",
+"862": "Venezuela"
+}
+},
+"Q268": {
+"label": "Country of birth: Father of the respondent",
+"cats": {
+"-2": "No answer",
+"16": "American Samoa",
+"20": "Andorra",
+"28": "Antigua",
+"31": "Azerbaijan",
+"32": "Argentina",
+"36": "Australia",
+"40": "Austria",
+"44": "Bahamas",
+"50": "Bangladesh",
+"51": "Armenia",
+"52": "Barbados",
+"68": "Bolivia",
+"76": "Brazil",
+"100": "Bulgaria",
+"112": "Belarus",
+"116": "Cambodia",
+"124": "Canada",
+"152": "Chile",
+"156": "China",
+"158": "Taiwan ROC",
+"170": "Colombia",
+"188": "Costa Rica",
+"192": "Cuba",
+"203": "Czechia",
+"214": "Dominican Rep.",
+"218": "Ecuador",
+"222": "El Salvador",
+"238": "Falkland Islands (Malvinas)",
+"246": "Finland",
+"250": "France",
+"275": "Palestine",
+"276": "Germany",
+"288": "Ghana",
+"300": "Greece",
+"316": "Guam",
+"320": "Guatemala",
+"328": "Guyana",
+"332": "Haiti",
+"340": "Honduras",
+"344": "Hong Kong SAR",
+"348": "Hungary",
+"356": "India",
+"360": "Indonesia",
+"364": "Iran",
+"368": "Iraq",
+"372": "Ireland",
+"376": "Israel",
+"380": "Italy",
+"384": "Cote d'Ivoire",
+"388": "Jamaica",
+"392": "Japan",
+"404": "Kenya",
+"408": "North Korea",
+"410": "South Korea",
+"428": "Latvia",
+"430": "Liberia",
+"440": "Lithuania",
+"484": "Mexico",
+"498": "Moldova",
+"528": "Netherlands",
+"533": "Aruba",
+"558": "Nicaragua",
+"578": "Norway",
+"586": "Pakistan",
+"604": "Peru",
+"608": "Philippines",
+"616": "Poland",
+"620": "Portugal",
+"630": "Puerto Rico",
+"642": "Romania",
+"643": "Russia",
+"703": "Slovakia",
+"704": "Vietnam",
+"710": "South Africa",
+"724": "Spain",
+"756": "Switzerland",
+"780": "Trinidad and Tobago",
+"784": "United Arab Emirates",
+"788": "Tunisia",
+"792": "Turkey",
+"804": "Ukraine",
+"818": "Egypt",
+"826": "United Kingdom",
+"840": "United States",
+"858": "Uruguay",
+"862": "Venezuela"
+}
+},
+"Q269": {
+"label": "Respondent citizen",
+"cats": {
+"-2": "No answer",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q270": {
+"label": "Number of people in household",
+"cats": {
+"1": "1",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "5",
+"6": "6"
+}
+},
+"Q271": {
+"label": "Do you live with your parents",
+"cats": {
+"-2": "No answer",
+"1": "No",
+"2": "Yes, own parent(s)",
+"3": "Yes, parent(s) in law",
+"4": "Yes, both own parent(s) and parent(s) in law"
+}
+},
+"Q272": {
+"label": "Language at home",
+"cats": {
+"-2": "No answer",
+"1240": "English",
+"1270": "Spanish; Castilian",
+"2020": "Japanese",
+"2870": "Standard Chinese; Mandarin; Putonghua; Guoyu",
+"4470": "Vietnamese",
+"9000": "Other"
+}
+},
+"Q273": {
+"label": "Marital status",
+"cats": {
+"1": "Married",
+"2": "Living together as married",
+"3": "Divorced",
+"4": "Separated",
+"5": "Widowed",
+"6": "Single"
+}
+},
+"Q274": {
+"label": "How many children do you have",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "No children",
+"1": "1 child",
+"2": "2 children",
+"3": "3 children",
+"4": "4 children",
+"5": "5 children",
+"6": "6 children"
+}
+},
+"Q275": {
+"label": "Highest educational level: Respondent [ISCED 2011]",
+"cats": {
+"-2": "No answer{NA}",
+"-1": "Don't know{DK}",
+"0": "Early childhood education (ISCED 0) / no education{ISCED 0}",
+"2": "Lower secondary education (ISCED 2){ISCED 2}",
+"3": "Upper secondary education (ISCED 3){ISCED 3}",
+"4": "Post-secondary non-tertiary education (ISCED 4){ISCED 4}",
+"5": "Short-cycle tertiary education (ISCED 5){ISCED 5}",
+"6": "Bachelor or equivalent (ISCED 6){ISCED 6}",
+"7": "Master or equivalent (ISCED 7){ISCED 7}",
+"8": "Doctoral or equivalent (ISCED 8){ISCED 8}"
+}
+},
+"Q275A": {
+"label": "Highest educational level: Respondent (country specific)",
+"cats": {
+"-2": "No answer",
+"-1": "Dont know",
+"840001": "US: Less than high school/Early childhood education and kindergarten",
+"840002": "US: Some high school, no diploma/ Elementary or middle school",
+"840003": "US: Graduated from high school - Diploma or equivalent (GED)",
+"840004": "US: Some college or non-degree programs",
+"840005": "US: Associate degree (AA, AS)",
+"840006": "US: Baccalaureate degree",
+"840007": "US: Master's degree",
+"840008": "US: Professional degree (MD, DDS, LLB, JD) / Vocational or certificate programs",
+"840009": "US: Doctorate or professional degree"
+}
+},
+"Q275R": {
+"label": "Highest educational level: Respondent (recoded into 3 groups)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Lower",
+"2": "Middle",
+"3": "Higher"
+}
+},
+"Q276": {
+"label": "Highest educational level: Respondent's Spouse [ISCED 2011]",
+"cats": {
+"-3": "Not applicable; No spouse/partner",
+"-2": "No answer{NA}",
+"-1": "Don't know{DK}",
+"0": "Early childhood education (ISCED 0) / no education{ISCED 0}",
+"2": "Lower secondary education (ISCED 2){ISCED 2}",
+"3": "Upper secondary education (ISCED 3){ISCED 3}",
+"4": "Post-secondary non-tertiary education (ISCED 4){ISCED 4}",
+"5": "Short-cycle tertiary education (ISCED 5){ISCED 5}",
+"6": "Bachelor or equivalent (ISCED 6){ISCED 6}",
+"7": "Master or equivalent (ISCED 7){ISCED 7}",
+"8": "Doctoral or equivalent (ISCED 8){ISCED 8}"
+}
+},
+"Q276A": {
+"label": "Highest educational level: Respondent's Spouse (country specific)",
+"cats": {
+"-3": "Not applicable",
+"-2": "No answer",
+"-1": "Dont know",
+"840001": "US: Less than high school/Early childhood education and kindergarten",
+"840002": "US: Some high school, no diploma/ Elementary or middle school",
+"840003": "US: Graduated from high school - Diploma or equivalent (GED)",
+"840004": "US: Some college or non-degree programs",
+"840005": "US: Associate degree (AA, AS)",
+"840006": "US: Baccalaureate degree",
+"840007": "US: Master's degree",
+"840008": "US: Professional degree (MD, DDS, LLB, JD) / Vocational or certificate programs",
+"840009": "US: Doctorate or professional degree"
+}
+},
+"Q276R": {
+"label": "Highest educational level: Respondent's Spouse (recoded into 3 groups)",
+"cats": {
+"-3": "INAP; No spouse",
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Lower",
+"2": "Middle",
+"3": "Higher"
+}
+},
+"Q277": {
+"label": "Highest educational level: Respondent's Mother [ISCED 2011]",
+"cats": {
+"-2": "No answer{NA}",
+"-1": "Don't know{DK}",
+"0": "Early childhood education (ISCED 0) / no education{ISCED 0}",
+"2": "Lower secondary education (ISCED 2){ISCED 2}",
+"3": "Upper secondary education (ISCED 3){ISCED 3}",
+"4": "Post-secondary non-tertiary education (ISCED 4){ISCED 4}",
+"5": "Short-cycle tertiary education (ISCED 5){ISCED 5}",
+"6": "Bachelor or equivalent (ISCED 6){ISCED 6}",
+"7": "Master or equivalent (ISCED 7){ISCED 7}",
+"8": "Doctoral or equivalent (ISCED 8){ISCED 8}"
+}
+},
+"Q277A": {
+"label": "Highest educational level: Respondent's Mother (country specific)",
+"cats": {
+"-2": "No answer",
+"-1": "Dont know",
+"840001": "US: Less than high school/Early childhood education and kindergarten",
+"840002": "US: Some high school, no diploma/ Elementary or middle school",
+"840003": "US: Graduated from high school - Diploma or equivalent (GED)",
+"840004": "US: Some college or non-degree programs",
+"840005": "US: Associate degree (AA, AS)",
+"840006": "US: Baccalaureate degree",
+"840007": "US: Master's degree",
+"840008": "US: Professional degree (MD, DDS, LLB, JD) / Vocational or certificate programs",
+"840009": "US: Doctorate or professional degree"
+}
+},
+"Q277R": {
+"label": "Highest educational level: Respondent's Mother (recoded into 3 groups)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Lower",
+"2": "Middle",
+"3": "Higher"
+}
+},
+"Q278": {
+"label": "Highest educational level: Respondent's Father [ISCED 2011]",
+"cats": {
+"-2": "No answer{NA}",
+"-1": "Don't know{DK}",
+"0": "Early childhood education (ISCED 0) / no education{ISCED 0}",
+"2": "Lower secondary education (ISCED 2){ISCED 2}",
+"3": "Upper secondary education (ISCED 3){ISCED 3}",
+"4": "Post-secondary non-tertiary education (ISCED 4){ISCED 4}",
+"5": "Short-cycle tertiary education (ISCED 5){ISCED 5}",
+"6": "Bachelor or equivalent (ISCED 6){ISCED 6}",
+"7": "Master or equivalent (ISCED 7){ISCED 7}",
+"8": "Doctoral or equivalent (ISCED 8){ISCED 8}"
+}
+},
+"Q278A": {
+"label": "Highest educational level: Respondent's Father (country specific)",
+"cats": {
+"-2": "No answer",
+"-1": "Dont know",
+"840001": "US: Less than high school/Early childhood education and kindergarten",
+"840002": "US: Some high school, no diploma/ Elementary or middle school",
+"840003": "US: Graduated from high school - Diploma or equivalent (GED)",
+"840004": "US: Some college or non-degree programs",
+"840005": "US: Associate degree (AA, AS)",
+"840006": "US: Baccalaureate degree",
+"840007": "US: Master's degree",
+"840008": "US: Professional degree (MD, DDS, LLB, JD) / Vocational or certificate programs",
+"840009": "US: Doctorate or professional degree"
+}
+},
+"Q278R": {
+"label": "Highest educational level: Respondent's Father (recoded into 3 groups)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Lower",
+"2": "Middle",
+"3": "Higher"
+}
+},
+"Q279": {
+"label": "Employment status",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Full time (30 hours a week or more)",
+"2": "Part time (less than 30 hours a week)",
+"3": "Self employed",
+"4": "Retired/pensioned",
+"5": "Homemaker not otherwise employed",
+"6": "Student",
+"7": "Unemployed",
+"8": "Other"
+}
+},
+"Q280": {
+"label": "Employment status - Respondent's Spouse",
+"cats": {
+"-3": "Not applicable; No spouse/partner",
+"-2": "No answer",
+"1": "Full time (30 hours a week or more)",
+"2": "Part time (less than 30 hours a week)",
+"3": "Self employed",
+"4": "Retired/pensioned",
+"5": "Homemaker not otherwise employed",
+"6": "Student",
+"7": "Unemployed",
+"8": "Other"
+}
+},
+"Q281": {
+"label": "Respondent - Occupational group",
+"cats": {
+"-3": "INAP; Filter of not currently active",
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Never had a job",
+"1": "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse){Professional and technical}",
+"2": "Higher administrative (for example: banker, executive in big business, high government official, union official){Higher administrative }",
+"3": "Clerical (for example: secretary, clerk, office manager, civil servant, bookkeeper{Clerical }",
+"4": "Sales (for example: sales manager, shop owner, shop assistant, insurance agent, buyer){Sales }",
+"5": "Service (for example: restaurant owner, police officer, waitress, barber, caretaker){Service }",
+"6": "Skilled worker (for example: foreman, motor mechanic, printer, seamstress, tool and die maker, electrician){Skilled worker }",
+"7": "Semi-skilled worker (for example: bricklayer, bus driver, cannery worker, carpenter, sheet metal worker, baker){Semi-skilled worker}",
+"8": "Unskilled worker (for example: labourer, porter, unskilled factory worker, cleaner){Unskilled worker}",
+"9": "Farm worker (for example: farm labourer, tractor driver){Farm worker }",
+"10": "Farm owner, farm manager{Farm owner/manager}",
+"11": "JP,KG,TJ: Other{Other}"
+}
+},
+"Q282": {
+"label": "Respondent's Spouse - Occupational group",
+"cats": {
+"-3": "Not applicable",
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Never had a job",
+"1": "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse){Professional and technical}",
+"2": "Higher administrative (for example: banker, executive in big business, high government official, union official){Higher administrative }",
+"3": "Clerical (for example: secretary, clerk, office manager, civil servant, bookkeeper{Clerical }",
+"4": "Sales (for example: sales manager, shop owner, shop assistant, insurance agent, buyer){Sales }",
+"5": "Service (for example: restaurant owner, police officer, waitress, barber, caretaker){Service }",
+"6": "Skilled worker (for example: foreman, motor mechanic, printer, seamstress, tool and die maker, electrician){Skilled worker }",
+"7": "Semi-skilled worker (for example: bricklayer, bus driver, cannery worker, carpenter, sheet metal worker, baker){Semi-skilled worker}",
+"8": "Unskilled worker (for example: labourer, porter, unskilled factory worker, cleaner){Unskilled worker}",
+"9": "Farm worker (for example: farm labourer, tractor driver){Farm worker }",
+"10": "Farm owner, farm manager{Farm owner/manager}"
+}
+},
+"Q283": {
+"label": "Respondent's Father - Occupational group (when respondent was 14 years old)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"0": "Never had a job",
+"1": "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse){Professional and technical}",
+"2": "Higher administrative (for example: banker, executive in big business, high government official, union official){Higher administrative }",
+"3": "Clerical (for example: secretary, clerk, office manager, civil servant, bookkeeper{Clerical }",
+"4": "Sales (for example: sales manager, shop owner, shop assistant, insurance agent, buyer){Sales }",
+"5": "Service (for example: restaurant owner, police officer, waitress, barber, caretaker){Service }",
+"6": "Skilled worker (for example: foreman, motor mechanic, printer, seamstress, tool and die maker, electrician){Skilled worker }",
+"7": "Semi-skilled worker (for example: bricklayer, bus driver, cannery worker, carpenter, sheet metal worker, baker){Semi-skilled worker}",
+"8": "Unskilled worker (for example: labourer, porter, unskilled factory worker, cleaner){Unskilled worker}",
+"9": "Farm worker (for example: farm labourer, tractor driver){Farm worker }",
+"10": "Farm owner, farm manager{Farm owner/manager}"
+}
+},
+"Q284": {
+"label": "Sector of employment",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Government or public institution",
+"2": "Private business or industry",
+"3": "Private non-profit organization"
+}
+},
+"Q285": {
+"label": "Are you the chief wage earner in your house",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Yes",
+"2": "No"
+}
+},
+"Q286": {
+"label": "Family savings during past year",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Save money",
+"2": "Just get by",
+"3": "Spent some savings",
+"4": "Spent savings and borrowed money"
+}
+},
+"Q287": {
+"label": "Social class (subjective)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Upper class",
+"2": "Upper middle class",
+"3": "Lower middle class",
+"4": "Working class",
+"5": "Lower class"
+}
+},
+"Q288": {
+"label": "Scale of incomes",
+"cats": {
+"-2": "No answer{NA}",
+"-1": "Don't know{DK}",
+"1": "Lower step{1}",
+"2": "Second step{2}",
+"3": "Third step{3}",
+"4": "Fourth step{4}",
+"5": "Fifth step{5}",
+"6": "Sixth step{6}",
+"7": "Seventh step{7}",
+"8": "Eight  step{8}",
+"9": "Nineth step{9}",
+"10": "Tenth step{10}"
+}
+},
+"Q288R": {
+"label": "Income level (Recoded)",
+"cats": {
+"-2": "No answer",
+"-1": "Don't know",
+"1": "Low",
+"2": "Medium",
+"3": "High"
+}
+},
+"Q289": {
+"label": "Religious denominations - major groups",
+"cats": {
+"-2": "No answer/refused{NA}",
+"0": "Do not belong to a denomination{No religion}",
+"1": "Catholic (Roman/Greek/etc)",
+"2": "Protestant",
+"3": "Orthodox (Russian/Greek/etc.){Orthodox}",
+"4": "Jew",
+"5": "Muslim",
+"6": "Hindu",
+"7": "Buddhist",
+"8": "Other Christian (Jehova withness...){Other Christian}",
+"9": "Other"
+}
+},
+"Q289CS9": {
+"label": "Religious denomination - detailed list",
+"cats": {
+"-2": "No answer",
+"10100000": "Roman Catholic; Latin Church;",
+"10203050": "Greek Byzantine Catholic Church",
+"20000000": "Protestant; nfd",
+"20200000": "Lutheran; nfd",
+"20302000": "Presbyterianism",
+"20400000": "Anglican; nfd",
+"20401280": "Episcopal Church (United States)",
+"20507160": "Mennonite Brethren Churches",
+"20600000": "Baptist; nfd",
+"20688000": "Spiritual Baptists",
+"20700000": "Methodist; nfd",
+"20805020": "Seventh-day Adventist Church",
+"20900000": "Quaker; nfd",
+"21200000": "Pentecostal and Charismatic; nfd",
+"21261000": "International Pentecostal Church of Christ",
+"21285030": "Born Again Movement",
+"21400000": "Evangelical; nfd",
+"30000000": "Orthodox ; nfd",
+"40000000": "Judaism",
+"50000000": "Islam; nfd",
+"50500060": "Bahai Faith",
+"60000000": "Hindu",
+"70000000": "Buddhist",
+"80000000": "Other Christian; nfd",
+"80212000": "Unitarian and Universalism",
+"80213121": "The Church of Jesus Christ of Latter-day Saints",
+"80213300": "Bible Students and splinter groups",
+"80213304": "Jehovah's Witnesses",
+"80400045": "Lutheranism",
+"80601200": "Gnostic Christianity",
+"90000000": "Other; nfd",
+"90101000": "Taoism (Han Chinese)",
+"90201040": "Igbo",
+"90201115": "Wicca-Pagan Witchcraft",
+"90400000": "Sikhism",
+"90800000": "Neo-paganism",
+"100000020": "Non-religious",
+"100000040": "Atheist"
+}
+},
+"Q290": {
+"label": "Ethnic group",
+"cats": {
+"840001": "US: White, non-Hispanic",
+"840002": "US: Black, Non-Hispanic",
+"840003": "US: Other, Non-Hispanic",
+"840004": "US: Hispanic",
+"840005": "US: Two plus, non-Hispanic"
+}
+},
+"Y001": {
+"label": "Post-Materialist index 12-item",
+"cats": {
+"-2": "No answer",
+"0": "Materialist",
+"1": "1",
+"2": "2",
+"3": "3",
+"4": "4",
+"5": "Postmaterialist"
+}
+},
+"Y002": {
+"label": "Post-Materialist index 4-item",
+"cats": {
+"-5": "Other missing; Multiple answers Mail (EVS) {other missing}",
+"1": "Materialist",
+"2": "Mixed",
+"3": "Postmaterialist"
+}
+},
+"Y003": {
+"label": "Autonomy Index",
+"cats": {
+"-5": "Missing",
+"-2": "Obedience/Religious Faith",
+"-1": "-1",
+"0": "0",
+"1": "1",
+"2": "Determination, perseverance/Independence"
+}
+},
+"SACSECVAL": {
+"label": "SACSECVAL.- Welzel Overall Secular Values",
+"cats": {}
+},
+"SACSECVALB": {
+"label": "Overall Secular Values Short version",
+"cats": {}
+},
+"RESEMAVAL": {
+"label": "RESEMAVAL.- Welzel emancipative values",
+"cats": {}
+},
+"RESEMAVALB": {
+"label": "Emancipative values Short version",
+"cats": {}
+},
+"I_AUTHORITY": {
+"label": "AUTHORITY - Welzel defiance - 1: Inverse respect for authority",
+"cats": {}
+},
+"I_NATIONALISM": {
+"label": "NATIONALISM - Welzel defiance - 2: Inverse national pride",
+"cats": {}
+},
+"I_DEVOUT": {
+"label": "DEVOUT- Welzel defiance - 3: Inverse devoutness",
+"cats": {}
+},
+"DEFIANCE": {
+"label": "DEFIANCE.- Welzel defiance sub-index",
+"cats": {}
+},
+"I_RELIGIMP": {
+"label": "RELIGIMP - Welzel disbelief- 1: Inverse importance of religion",
+"cats": {}
+},
+"I_RELIGBEL": {
+"label": "RELIGBEL - Welzel disbelief- 2: Inverse religious person",
+"cats": {}
+},
+"I_RELIGPRAC": {
+"label": "RELIGPRAC - Welzel disbelief- 3: Inverse religious practice",
+"cats": {}
+},
+"DISBELIEF": {
+"label": "DISBELIEF.- Welzel disbelief sub-index",
+"cats": {}
+},
+"I_NORM1": {
+"label": "NORM1 - Welzel relativism- 1: Inverse norm conform1",
+"cats": {}
+},
+"I_NORM2": {
+"label": "NORM2 - Welzel relativism- 2: Inverse norm conform2",
+"cats": {}
+},
+"I_NORM3": {
+"label": "NORM3 - Welzel relativism- 3: Inverse norm conform3",
+"cats": {}
+},
+"RELATIVISM": {
+"label": "RELATIVISM.- Welzel relativism",
+"cats": {}
+},
+"I_TRUSTARMY": {
+"label": "TRUSTARMY- Welzel skepticism- 1: Inverse trust in army",
+"cats": {}
+},
+"I_TRUSTPOLICE": {
+"label": "TRUSTPOLICE- Welzel skepticism- 2: Inverse trust in police",
+"cats": {}
+},
+"I_TRUSTCOURTS": {
+"label": "TRUSTCOURTS- Welzel skepticism- 3: Inverse trust in courts",
+"cats": {}
+},
+"SCEPTICISM": {
+"label": "SCEPTICISM.- Welzel skepticism index",
+"cats": {}
+},
+"I_INDEP": {
+"label": "INDEP- Welzel autonomy-1: Independence as kid quality",
+"cats": {}
+},
+"I_IMAGIN": {
+"label": "IMAGIN- Welzel autonomy-2: Imagination as kid quality",
+"cats": {}
+},
+"I_NONOBED": {
+"label": "Emancipative Values-1: Obedience not kid quality",
+"cats": {}
+},
+"AUTONOMY": {
+"label": "AUTONOMY.- Wezel Autonomy sub index",
+"cats": {}
+},
+"I_WOMJOB": {
+"label": "WOMJOB- Welzel equality-1: Gender equality: job",
+"cats": {}
+},
+"I_WOMPOL": {
+"label": "WOMPOL- Welzel equality-2: Gender equality: politics",
+"cats": {}
+},
+"I_WOMEDU": {
+"label": "WOMEDU- Welzel equality-3: Gender equality: education",
+"cats": {}
+},
+"EQUALITY": {
+"label": "Emancipative Values-2: Equality sub-index",
+"cats": {}
+},
+"I_HOMOLIB": {
+"label": "HOMOLIB- Welzel choice-1: Homosexuality acceptance",
+"cats": {}
+},
+"I_ABORTLIB": {
+"label": "ABORTLIB- Welzel choice-2: Abortion acceptable",
+"cats": {}
+},
+"I_DIVORLIB": {
+"label": "DIVORLIB- Welzel choice-3: Divorce acceptable",
+"cats": {}
+},
+"CHOICE": {
+"label": "CHOICE.- Welzel choice sub-index",
+"cats": {}
+},
+"I_VOICE1": {
+"label": "VOICE1- Welzel voice-1",
+"cats": {}
+},
+"I_VOICE2": {
+"label": "VOICE2- Welzel voice-2",
+"cats": {}
+},
+"I_VOI2_00": {
+"label": "VOI2_00- Welzel voice-3 (auxiliary)",
+"cats": {}
+},
+"VOICE": {
+"label": "VOICE.- Welzel voice sub-index",
+"cats": {}
+},
+"SECVALWGT": {
+"label": "Weight for overall secular values",
+"cats": {}
+},
+"WEIGHT1A": {
+"label": "Overall Secular Values-1: Weight1a",
+"cats": {}
+},
+"WEIGHT1B": {
+"label": "Emancipative Values-1: Weight1b",
+"cats": {}
+},
+"WEIGHT2A": {
+"label": "Overall Secular Values-2: Weight2a",
+"cats": {}
+},
+"WEIGHT2B": {
+"label": "Emancipative Values-2: Weight2b",
+"cats": {}
+},
+"WEIGHT3A": {
+"label": "Overall Secular Values-3: Weight",
+"cats": {}
+},
+"WEIGHT3B": {
+"label": "Emancipative Values-3: Weight3b",
+"cats": {}
+},
+"WEIGHT4A": {
+"label": "Overall Secular Values-4: Weight 4a",
+"cats": {}
+},
+"WEIGHT4B": {
+"label": "Emancipative Values-4: Weight 4b",
+"cats": {}
+},
+"RESEMAVALBWGT": {
+"label": "Weight for Emancipative values",
+"cats": {}
+},
+"RESEMAVALWGT": {
+"label": "Weight for Emancipative values",
+"cats": {}
+},
+"SECVALBWGT": {
+"label": "Weight for overall secular values Short Version",
+"cats": {}
+},
+"Y001_1": {
+"label": "Materialist/postmaterialist 12-item index: Component 1",
+"cats": {
+"-2": "-2",
+"0": "0",
+"1": "1"
+}
+},
+"Y001_2": {
+"label": "Materialist/postmaterialist 12-item index: Component 2",
+"cats": {
+"-2": "-2",
+"0": "0",
+"1": "1"
+}
+},
+"Y001_3": {
+"label": "Materialist/postmaterialist 12-item index: Component 3",
+"cats": {
+"-2": "-2",
+"0": "0",
+"1": "1"
+}
+},
+"Y001_4": {
+"label": "Materialist/postmaterialist 12-item index: Component 4",
+"cats": {
+"-2": "-2",
+"0": "0",
+"1": "1"
+}
+},
+"Y001_5": {
+"label": "Materialist/postmaterialist 12-item index: Component 5",
+"cats": {
+"-2": "-2",
+"0": "0",
+"1": "1"
+}
+}
+}

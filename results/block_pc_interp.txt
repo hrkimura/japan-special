@@ -1,0 +1,48 @@
+  日本の欠損: 25 / 1025
+==== 層A
+-- WDI: 第1主成分の寄与率 0.35、1人あたりGDP(対数)との相関 -0.95、日本の得点 -1.45(順位 144/155)
+   正: Population ages 0-14 (% of total population)(+0.94) / Population ages 0-14, male (% of male population)(+0.94) / Population ages 10-14, male (% of male population)(+0.94) / Population ages 05-09, male (% of male population)(+0.94) / Population ages 10-14, female (% of female population)(+0.93) / Population ages 0-14, female (% of female population)(+0.93)
+   負: Human capital index plus (HCI+): overall score, total (scale(-0.94) / Human capital index plus (HCI+): education pillar score, tot(-0.94) / Life expectancy at birth, female (years)(-0.93) / Human capital index plus (HCI+): education pillar score, fem(-0.93) / Life expectancy at birth, total (years)(-0.92) / Human capital index plus (HCI+): overall score, male (scale (-0.92)
+   得点の低い国: CHE, NOR, IRL, NLD, DNK  高い国: CAF, TCD, NER, AFG, COD
+-- V-Dem: 第1主成分の寄与率 0.32、1人あたりGDP(対数)との相関 +0.53、日本の得点 +1.35(順位 18/155)
+   正: Accountability index(+0.97) / Liberal democracy index(+0.97) / Electoral democracy index(+0.96) / Liberal component index(+0.96) / Participatory democracy index(+0.95) / Egalitarian democracy index(+0.95)
+   負: Neopatrimonial Rule Index(-0.93) / Presidentialism Index(-0.93) / Political corruption index(-0.76) / Public sector corruption index(-0.75) / Regime corruption(-0.75) / Executive corruption index(-0.75)
+   得点の低い国: AFG, NIC, MMR, SSD, TKM  高い国: DNK, SWE, NOR, CHE, DEU
+-- FAO: 第1主成分の寄与率 0.22、1人あたりGDP(対数)との相関 +0.83、日本の得点 +0.10(順位 70/155)
+   正: Meat(+0.84) / Milk - Excluding Butter(+0.80) / Nuts and products(+0.75) / Treenuts(+0.75) / Apples and products(+0.74) / Pigmeat(+0.74)
+   負: Rice and products(-0.47) / Pulses(-0.36) / Cereals - Excluding Beer(-0.35) / Pulses, Other and products(-0.30) / Starchy Roots(-0.29) / Beverages, Fermented(-0.29)
+   得点の低い国: NER, COD, NGA, BFA, MDG  高い国: IRL, PRT, HRV, GRC, DNK
+-- 体格: 第1主成分の寄与率 0.63、1人あたりGDP(対数)との相関 -0.74、日本の得点 +1.18(順位 27/155)
+   正: under_Men(+0.89) / under_Women(+0.87) / obese_Women(-0.64) / height_Girls(-0.66) / height_Boys(-0.76) / obese_Men(-0.89)
+   負: obese_Men(-0.89) / height_Boys(-0.76) / height_Girls(-0.66) / obese_Women(-0.64) / under_Women(+0.87) / under_Men(+0.89)
+   得点の低い国: USA, HRV, NZL, EGY, KWT  高い国: TLS, ETH, MDG, BDI, NER
+-- 地形: 第1主成分の寄与率 0.43、1人あたりGDP(対数)との相関 +0.05、日本の得点 +0.75(順位 32/155)
+   正: rugged(+0.99) / rugged_slope(+0.98) / rugged_lsd(+0.98) / rugged_pc(+0.98) / rugged_popw(+0.79) / soil(+0.26)
+   負: tropical(-0.27) / desert(-0.25) / dist_coast(-0.11) / near_coast(+0.15) / abs_lat(+0.22) / soil(+0.26)
+   得点の低い国: MRT, SGP, NER, CAF, TKM  高い国: LSO, TJK, NPL, CHE, LBN
+  日本の欠損: 29 / 1883
+==== 層B
+-- WDI: 第1主成分の寄与率 0.29、1人あたりGDP(対数)との相関 +0.95、日本の得点 +1.50(順位 5/60)
+   正: Human capital index plus (HCI+): overall score, total (scale(+0.94) / Human capital index plus (HCI+): education pillar score, tot(+0.91) / Fixed broadband subscriptions (per 100 people)(+0.89) / Human capital index plus (HCI+): overall score, male (scale (+0.89) / Population ages 65-69, male (% of male population)(+0.89) / Human capital index plus (HCI+): overall score, female (scal(+0.89)
+   負: Population ages 10-14, male (% of male population)(-0.91) / Population ages 15-19, male (% of male population)(-0.91) / Population ages 10-14, female (% of female population)(-0.91) / Population ages 0-14, male (% of male population)(-0.91) / Population ages 0-14 (% of total population)(-0.90) / Population ages 0-14, female (% of female population)(-0.90)
+   得点の低い国: ETH, NGA, ZWE, PAK, KEN  高い国: NLD, DEU, SGP, AUS, JPN
+-- V-Dem: 第1主成分の寄与率 0.32、1人あたりGDP(対数)との相関 +0.63、日本の得点 +1.39(順位 7/60)
+   正: Accountability index(+0.97) / Civil liberties index(+0.97) / Liberal democracy index(+0.96) / Electoral democracy index(+0.96) / Liberal component index(+0.95) / Electoral Integrity Index(+0.95)
+   負: Neopatrimonial Rule Index(-0.93) / Presidentialism Index(-0.92) / Political corruption index(-0.81) / Public sector corruption index(-0.80) / Regime corruption(-0.78) / Executive corruption index(-0.77)
+   得点の低い国: NIC, MMR, TJK, CHN, VEN  高い国: DEU, AUS, NLD, NZL, CZE
+-- FAO: 第1主成分の寄与率 0.16、1人あたりGDP(対数)との相関 +0.74、日本の得点 -0.23(順位 34/60)
+   正: Meat(+0.80) / Alcoholic Beverages(+0.76) / Beer(+0.73) / Milk - Excluding Butter(+0.71) / Animal fats(+0.70) / Cocoa Beans and products(+0.69)
+   負: Cereals - Excluding Beer(-0.60) / Rice and products(-0.59) / Spices(-0.48) / Pulses, Other and products(-0.45) / Pimento(-0.42) / Pulses(-0.38)
+   得点の低い国: MMR, BGD, ETH, NGA, IND  高い国: GRC, CZE, DEU, USA, NLD
+-- 体格: 第1主成分の寄与率 0.62、1人あたりGDP(対数)との相関 -0.52、日本の得点 +1.59(順位 8/60)
+   正: under_Men(+0.90) / under_Women(+0.87) / height_Girls(-0.61) / height_Boys(-0.69) / obese_Women(-0.73) / obese_Men(-0.89)
+   負: obese_Men(-0.89) / obese_Women(-0.73) / height_Boys(-0.69) / height_Girls(-0.61) / under_Women(+0.87) / under_Men(+0.90)
+   得点の低い国: USA, EGY, NZL, CHL, AUS  高い国: ETH, MMR, BGD, IND, VNM
+-- 地形: 第1主成分の寄与率 0.42、1人あたりGDP(対数)との相関 -0.14、日本の得点 +0.73(順位 12/60)
+   正: rugged(+0.98) / rugged_slope(+0.98) / rugged_pc(+0.98) / rugged_lsd(+0.98) / rugged_popw(+0.71) / soil(+0.22)
+   負: tropical(-0.33) / desert(-0.28) / dist_coast(+0.01) / abs_lat(+0.20) / near_coast(+0.22) / soil(+0.22)
+   得点の低い国: SGP, LBY, BRA, AUS, BGD  高い国: TJK, LBN, KGZ, GRC, HKG
+-- WVS: 第1主成分の寄与率 0.21、1人あたりGDP(対数)との相関 -0.84、日本の得点 -1.54(順位 54/60)
+   正: Q27=1 One of main goals in life has been to make my parents (+0.91) / Q164:mean Importance of God(+0.86) / Q209=3 Political action: Signing a petition(+0.84) / Q5=1 Important in life: Work(+0.84) / Q6=1 Important in life: Religion(+0.83) / Q41=1 Work should  always come first even if it means less s(+0.81)
+   負: Q27=3 One of main goals in life has been to make my parents (-0.90) / Q188:mean Justifiable: Euthanasia(-0.90) / Q184:mean Justifiable: Abortion(-0.89) / Q169=4 Whenever science and religion conflict,  religion is (-0.87) / Q6=4 Important in life: Religion(-0.84) / Q186:mean Justifiable: Sex before marriage(-0.83)
+   得点の低い国: NLD, NZL, CAN, DEU, GBR  高い国: PAK, IRQ, JOR, LBY, EGY

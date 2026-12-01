@@ -1,0 +1,61 @@
+データ,指標,説明,割合,日本の向き
+WVS第7波,Q45=3,Future changes: Greater respect for authority: Bad thing,0.021014121910788604,高い
+WVS第7波,Q119=3,"Degree of agreement: On the whole, women are less corrupt than men: Disagree",0.019117900439545425,低い
+WVS第7波,Q111=3,Protecting environment vs. Economic growth: Other answer,0.018242906644188314,高い
+WVS第7波,Q64=4,Confidence: Churches: None at all,0.014470629832261155,高い
+WVS第7波,Q119=0,"Degree of agreement: On the whole, women are less corrupt than men: Hard to say",0.014052217686308748,高い
+WVS第7波,Q33=3,Jobs scarce: Men should have more right to a job than women: Neither agree nor disagree,0.013552800453311673,高い
+WVS第7波,Q64=2,Confidence: Churches: Quite a lot,0.013231680729783769,低い
+WVS第7波,Q127=1,Immigration in your country: Helps poor people establish new lives: Hard to say,0.012832969668850613,高い
+WVS第7波,Q128=1,Immigration in your country: Increases unemployment: Hard to say,0.010955833012025339,高い
+WVS第7波,Q129=1,Immigration in your country: Leads to social conflict: Hard to say,0.010825767742551317,高い
+WVS第7波,Q52=3,Frequency you/family (last 12 month): Felt unsafe from crime in your own home: Rarely,0.009665966094719342,高い
+WVS第7波,Q259=2,Feel close to the world: Close,0.009516354822213274,低い
+WVS第7波,Q202=2,Information source: TV news: Weekly,0.009512372149064157,低い
+WVS第7波,Q125=1,Immigration in your country: Gives asylum to political refugees: Hard to say,0.009417039730145266,高い
+WVS第7波,Q35=3,Problem if women have more income than husband: Neither agree nor disagree,0.008949703139644329,高い
+ISSP 2021,v48=5,Q23a How often: drink 4 or more alcoholic drinks on same day v48=5,0.02988344661724396,高い
+ISSP 2021,v43=4,Q19 If seriously ill: get or not get best treatment available in [country] v43=4,0.02582741385166674,高い
+ISSP 2021,v7=4,Q5 Pay higher taxes to improve health care system v7=4,0.02430934825811716,高い
+ISSP 2021,v38=5,Q17a Past 12 months: visit a doctor v38=5,0.01982094518155581,高い
+ISSP 2021,v43=1,Q19 If seriously ill: get or not get best treatment available in [country] v43=1,0.017797685823186006,低い
+ISSP 2021,v13=2,Q7d Access to health care easier or harder: for citizens than for non-citizens o v13=2,0.016910693766430875,高い
+ISSP 2021,v49=1,Q23b How often: physical activity for at least 20 minutes v49=1,0.016742955416107354,高い
+ISSP 2021,v32=5,Q15b Immunity by getting ill better than having a vaccination v32=5,0.016662815462291293,高い
+ISSP 2021,v2=3,Q2 Confidence in health care system in [country] v2=3,0.0160313089764334,高い
+ISSP 2021,v20=5,Q10b Doctors: medical skills are not as good as they should be v20=5,0.015639368012904185,高い
+ISSP 2021,v25=5,"Q12c Past 12 months, frequency of internet usage to look for: information on vac v25=5",0.014938457472989542,高い
+ISSP 2021,v14=5,Q8a Causes of health problems: health damaging behaviour v14=5,0.014911591271263454,高い
+ISSP 2021,v13=4,Q7d Access to health care easier or harder: for citizens than for non-citizens o v13=4,0.01417492145162534,低い
+ISSP 2021,v38=2,Q17a Past 12 months: visit a doctor v38=2,0.014071179942623167,低い
+ISSP 2021,v30=4,Q14c Not easy to distinguish between reliable and unreliable health information  v30=4,0.014022138111022087,低い
+ISSP 2022,v45=5,Q19 Sharing of household work between partners v45=5,0.06902267627485194,高い
+ISSP 2022,v5=1,Q1e Being housewife is as fulfilling as working for pay v5=1,0.052457029271374356,高い
+ISSP 2022,v12=5,Q4b Children increase social standing in society v12=5,0.03116319507326114,高い
+ISSP 2022,v22=4,"Q7c Mother, father: who should play with child, and take part in leisure activit v22=4",0.03079029748874639,高い
+ISSP 2022,v11=4,Q4a Children interfere too much with parents' freedom v11=4,0.028745840752208884,低い
+ISSP 2022,v38=2,Q17 Sharing of income between partners v38=2,0.028123597828553722,高い
+ISSP 2022,v38=3,Q17 Sharing of income between partners v38=3,0.0266529338145731,低い
+ISSP 2022,v15=5,Q5a Single mother can raise child as well v15=5,0.025810187047187846,高い
+ISSP 2022,v51,Q22a Obligation to host sibling for some months v51,0.021127167467212583,高い
+ISSP 2022,v54,Q24 Rely more on close relatives or close friends v54,0.020548988838732372,低い
+ISSP 2022,v27=2,Q9 Paid leave: how to divide between parents v27=2,0.01870808447078565,高い
+ISSP 2022,v53,Q23 Obligation to provide temporary financial support for grandchild v53,0.018102082581006085,高い
+ISSP 2022,v47=3,Q20b Difficult to fulfill family responsibilities v47=3,0.016605357441347026,低い
+ISSP 2022,v32=4,Q13 Elderly people: provider of domestic help v32=4,0.016225717705274787,高い
+ISSP 2022,v38=1,Q17 Sharing of income between partners v38=1,0.016213244694388115,高い
+統合A,FAO:Soyabeans,FAO:Soyabeans,0.10511231141007306,高い
+統合A,体格:under_Women,体格:under_Women,0.09330206529723595,高い
+統合A,WDI:FS.AST.CGOV.GD.ZS,WDI:FS.AST.CGOV.GD.ZS,0.031128880441842335,高い
+統合A,地形:tropical,地形:tropical,0.026813474141828827,低い
+統合A,体格:height_Girls,体格:height_Girls,0.024438294060856142,低い
+統合A,"FAO:Beverages, Alcoholic","FAO:Beverages, Alcoholic",0.023476076041289182,高い
+統合A,"FAO:Fruits, other","FAO:Fruits, other",0.016562196840857097,低い
+統合A,FAO:Wine,FAO:Wine,0.015458243545285686,低い
+統合A,FAO:Fruits - Excluding Wine,FAO:Fruits - Excluding Wine,0.013248598707789926,低い
+統合A,FAO:Eggs,FAO:Eggs,0.012344457987198614,高い
+統合A,体格:under_Men,体格:under_Men,0.012291286935103141,低い
+統合A,FAO:Coffee and products,FAO:Coffee and products,0.011531994651660289,低い
+統合A,FAO:Crustaceans,FAO:Crustaceans,0.01113295234961302,高い
+統合A,FAO:Animal fats,FAO:Animal fats,0.011130644620492446,低い
+統合A,地形:rugged_popw,地形:rugged_popw,0.009714152703402618,低い

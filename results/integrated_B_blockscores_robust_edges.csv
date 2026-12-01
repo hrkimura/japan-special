@@ -1,0 +1,6 @@
+cause,effect,p_min,p_max
+体格,WDI,0.492,0.524
+WVS,WDI,0.766,0.804
+WVS,V-Dem,0.713,0.728
+体格,FAO,0.959,0.973
+WVS,FAO,0.719,0.752

@@ -1,0 +1,49 @@
+Big Five: 国数 74  日本の回答者 1417
+火山: 国に割り当てられなかった名前 ['Antarctica', 'Undersea Features', 'administered by Russia', 'claimed by Vanuatu']
+地震: 6992件のうち国に割り当て 4421件
+熱帯低気圧: 嵐 4044個のうち国の近くを通った組 3810
+                   dataset            indicator    N      JPN   median  rank_top  rank_bottom top     p  q_BY
+                 PISA 2022          mathematics   77  535.579  440.099         4           74 SGP 0.104   1.0
+                 PISA 2022              reading   77  515.855  438.441         3           75 SGP 0.078   1.0
+                 PISA 2022              science   77  546.634  446.967         2           76 SGP 0.052   1.0
+                  Hofstede                  pdi   39   54.000   57.000        24           17 PAN 0.872   1.0
+                  Hofstede                  idv   39   46.000   54.000        24           17 USA 0.872   1.0
+                  Hofstede                  mas   39   95.000   50.000         1           39 JPN 0.051   1.0
+                  Hofstede                  uai   39   92.000   76.000         7           34 BEN 0.359   1.0
+                  Hofstede               ltowvs   51   88.000   46.000         2           50 KOR 0.078   1.0
+                  Hofstede                  ivr   52   42.000   47.000        32           21 VEN 0.808   1.0
+             OECD生活時間(分/日)              Leisure   35  269.000  293.543        24           12 NOR 0.686   1.0
+             OECD生活時間(分/日)                Other   35   37.000   13.425         4           32 IRL 0.229   1.0
+             OECD生活時間(分/日)   Paid work or study   35  368.000  267.961         1           35 JPN 0.057   1.0
+             OECD生活時間(分/日)        Personal care   35  640.000  664.045        30            6 FRA 0.343   1.0
+             OECD生活時間(分/日)          Unpaid work   35  125.000  194.528        35            1 MEX 0.057   1.0
+       CoW 国家間戦争 1816-2007             参加した戦争の数  217    9.000    0.000         8          210 220 0.074   1.0
+       CoW 国家間戦争 1816-2007 国家として存在した100年あたりの参加数  217    5.960    0.000        14          204 816 0.129   1.0
+  Coupé et al. 2019 (17言語)           発話速度(音節/秒)   17    8.035    7.046         1           17 JPN 0.118   1.0
+  Coupé et al. 2019 (17言語)         情報密度(bit/音節)   17    5.030    5.560        16            2 VIE 0.235   1.0
+  Coupé et al. 2019 (17言語)         情報伝達率(bit/秒)   17   40.415   39.132         6           12 FRA 0.706   1.0
+                   PHOIBLE                 音素の数 2098   21.000   32.750      1919          244 nmn 0.233   1.0
+           Unicode CLDR 49          主要な文字集合の文字数  251 2311.000   33.000         3          249  ko 0.024   1.0
+           Unicode CLDR 49      文字集合に含まれる文字体系の数  251    3.000    1.000         1          251  ja 0.008   1.0
+    Big Five (IPIP, オンライン)                  EXT   74   -0.601   -1.173        18           57  NL 0.486   1.0
+    Big Five (IPIP, オンライン)                  EST   74    0.426    1.335        59           16  GR 0.432   1.0
+    Big Five (IPIP, オンライン)                  AGR   74    6.145    6.422        43           32  KE 0.865   1.0
+    Big Five (IPIP, オンライン)                  CSN   74    2.320    2.511        45           30  KE 0.811   1.0
+    Big Five (IPIP, オンライン)                  OPN   74    8.684    9.534        56           19  CH 0.514   1.0
+          地形 (Nunn & Puga)               rugged  234    2.132    0.962        52          183 GIB 0.444   1.0
+          地形 (Nunn & Puga)          rugged_popw  234    0.463    0.576       139           96 AND 0.821   1.0
+          地形 (Nunn & Puga)         rugged_slope  234    6.275    2.690        48          187 GIB 0.410   1.0
+          地形 (Nunn & Puga)           rugged_lsd  234    0.604    0.283        54          181 MCO 0.462   1.0
+          地形 (Nunn & Puga)            rugged_pc  234   37.173   11.771        48          187 GIB 0.410   1.0
+          地形 (Nunn & Puga)                 soil  225   42.879   34.264        98          128 AIA 0.871   1.0
+          地形 (Nunn & Puga)               desert  234    0.000    0.000       234          188 ARE 1.000   1.0
+          地形 (Nunn & Puga)             tropical  234    0.006   24.304       130          105 ABW 0.897   1.0
+          地形 (Nunn & Puga)           dist_coast  234    0.032    0.100       150           85 KAZ 0.726   1.0
+          地形 (Nunn & Puga)           near_coast  234   97.737   55.374        89          146 ABW 0.761   1.0
+          地形 (Nunn & Puga)              abs_lat  234   37.540   20.197        63          172 SJM 0.538   1.0
+          火山 (Smithsonian)      陸地1万km²あたりの火山の数  216    3.182    0.000        13          204 TON 0.120   1.0
+地震 (USGS, M6以上, 1975-2024)      陸地1万km²あたりの地震の数  216    7.627    0.000        16          201 MNP 0.148   1.0
+熱帯低気圧 (IBTrACS, 1980-2024)       陸地1万km²あたりの嵐の数  216    9.492    0.000        43          174 BMU 0.398   1.0
+                自然環境 (WDI)            降水量(mm/年)  182 1668.000 1031.000        48          135 COL 0.527   1.0
+                自然環境 (WDI)             森林の割合(%)  214   68.341   32.433        20          195 FSM 0.187   1.0
+BYでq<0.05: 0 / 43

@@ -1,0 +1,62 @@
+==== 層A: WDI・V-Dem・FAO・体格・地形
+  日本の欠損: 25 / 1025
+  国=155, 指標=1011, ブロック別: {'WDI': 503, 'V-Dem': 418, 'FAO': 73, '地形': 11, '体格': 6}
+  M1 PCA SD: 日本の順位=10/155, p=0.065  上位: LSO, QAT, TJK, ARE, SAU, NPL
+  M2 PCA OD: 日本の順位=92/155, p=0.594  上位: MNG, HKG, PNG, NER, LKA, BFA
+  M3 LOF: 日本の順位=25/155, p=0.161  上位: MNG, PNG, HKG, CHE, NER, SWZ
+  M4 カーネルPCA 再構成誤差: 日本の順位=81/155, p=0.523  上位: MNG, HKG, PNG, NER, CHE, CHN
+  LiNGAM 順序: 体格 → FAO → WDI → 地形 → V-Dem
+    FAO → WDI: -0.75
+    体格 → WDI: +0.17
+    WDI → V-Dem: -0.63
+    体格 → FAO: -0.76
+  ブートストラップで出現確率0.5以上の辺: FAO→WDI(0.67), 体格→WDI(0.75), WDI→V-Dem(0.74), 体格→FAO(0.89)
+  日本の外生的な誤差(z): {'WDI': np.float64(-3.63), 'V-Dem': np.float64(0.58), 'FAO': np.float64(-1.54), '体格': np.float64(1.19), '地形': np.float64(0.76)}
+  日本のブロック得点(第1主成分、符号は任意): {'WDI': -1.45, 'V-Dem': 1.35, 'FAO': 0.1, '体格': 1.18, '地形': 0.75}
+  各ブロック得点と1人あたりGDP(対数)の相関: {'WDI': -0.95, 'V-Dem': 0.53, 'FAO': 0.83, '体格': -0.74, '地形': 0.05}
+  M5 LiNGAM: 日本の順位=4/155, p=0.026  上位: LSO, SGP, CAF, JPN, CHE, TLS
+  日本のOD²のブロック別の割合: {'FAO': 0.412, 'V-Dem': 0.16, 'WDI': 0.229, '体格': 0.135, '地形': 0.064}
+  日本のOD²への寄与が大きい指標: FAO:Soyabeans, 体格:under_Women, WDI:FS.AST.CGOV.GD.ZS, 地形:tropical, 体格:height_Girls, FAO:Beverages, Alcoholic, FAO:Fruits, other, FAO:Wine
+  因子1: 日本の順位(上から)=1/155  負荷量上位: WDI:SP.POP.65UP.MA.ZS(+0.93); WDI:SP.POP.65UP.TO.ZS(+0.92); WDI:SP.POP.7074.MA.5Y(+0.92); WDI:SP.POP.65UP.FE.ZS(+0.91); WDI:SP.POP.DPND.OL(+0.91)
+  因子2: 日本の順位(上から)=79/155  負荷量上位: V-Dem:v2x_diagacc(-0.80); V-Dem:v2x_freexp_altinf(-0.79); V-Dem:v2mebias(-0.79); V-Dem:v2xme_altinf(-0.78); V-Dem:v2x_freexp(-0.78)
+  因子3: 日本の順位(上から)=97/155  負荷量上位: WDI:SP.POP.GROW(+0.60); V-Dem:v2x_clpriv(-0.59); V-Dem:v2cldmovew(-0.58); V-Dem:v2x_frassoc_thick(-0.57); V-Dem:v2psbars(-0.57)
+  因子4: 日本の順位(上から)=8/155  負荷量上位: WDI:SP.POP.1564.FE.ZS(-0.73); WDI:SP.POP.3034.FE.5Y(-0.72); WDI:SP.POP.1564.TO.ZS(-0.72); WDI:SP.POP.3539.FE.5Y(-0.71); WDI:SP.POP.DPND(+0.71)
+  因子5: 日本の順位(上から)=54/155  負荷量上位: WDI:SL.EMP.TOTL.SP.ZS(-0.90); WDI:SL.TLF.CACT.ZS(-0.89); WDI:SL.TLF.CACT.NE.ZS(-0.83); WDI:SL.EMP.TOTL.SP.NE.ZS(-0.82); WDI:SL.TLF.ACTI.ZS(-0.80)
+==== 層B: +WVS第7波
+  日本の欠損: 29 / 1883
+  国=60, 指標=1860, ブロック別: {'WVS': 773, 'WDI': 560, 'V-Dem': 423, 'FAO': 87, '地形': 11, '体格': 6}
+  M1 PCA SD: 日本の順位=7/60, p=0.117  上位: TJK, NLD, MMR, VNM, LBN, BGD
+  M2 PCA OD: 日本の順位=21/60, p=0.350  上位: MNG, KOR, LBY, ETH, HKG, TJK
+  M3 LOF: 日本の順位=4/60, p=0.067  上位: KOR, MNG, HKG, JPN, CHN, TJK
+  M4 カーネルPCA 再構成誤差: 日本の順位=18/60, p=0.300  上位: MNG, KOR, LBY, ETH, HKG, TJK
+  LiNGAM 順序: 体格 → WVS → WDI → FAO → 地形 → V-Dem
+    体格 → WDI: -0.21
+    WVS → WDI: -0.83
+    FAO → V-Dem: +0.24
+    WVS → V-Dem: -0.49
+    体格 → FAO: -0.57
+    WVS → FAO: -0.53
+    体格 → WVS: +0.35
+  ブートストラップで出現確率0.5以上の辺: WVS→WDI(0.81), WVS→V-Dem(0.72), 体格→FAO(0.96), WVS→FAO(0.78)
+  日本の外生的な誤差(z): {'WDI': np.float64(1.73), 'V-Dem': np.float64(1.08), 'FAO': np.float64(-0.36), '体格': np.float64(1.65), '地形': np.float64(0.75), 'WVS': np.float64(-2.49)}
+  日本のブロック得点(第1主成分、符号は任意): {'WDI': 1.5, 'V-Dem': 1.39, 'FAO': -0.23, '体格': 1.59, '地形': 0.73, 'WVS': -1.54}
+  各ブロック得点と1人あたりGDP(対数)の相関: {'WDI': 0.95, 'V-Dem': 0.63, 'FAO': 0.74, '体格': -0.52, '地形': -0.14, 'WVS': -0.84}
+  M5 LiNGAM: 日本の順位=4/60, p=0.067  上位: ETH, TJK, GRC, JPN, NZL, LBN
+  日本のOD²のブロック別の割合: {'FAO': 0.267, 'V-Dem': 0.12, 'WDI': 0.135, 'WVS': 0.314, '体格': 0.13, '地形': 0.033}
+  日本のOD²への寄与が大きい指標: 体格:under_Women, FAO:Fish, Body Oil, FAO:Soyabeans, 地形:tropical, WDI:FS.AST.CGOV.GD.ZS, 体格:height_Girls, FAO:Fruits, other, FAO:Beverages, Alcoholic
+  因子1: 日本の順位(上から)=10/60  負荷量上位: WDI:SL.EMP.SELF.FE.ZS(-0.90); WDI:SL.EMP.WORK.FE.ZS(+0.90); WDI:SL.EMP.VULN.FE.ZS(-0.89); WDI:SL.EMP.VULN.ZS(-0.89); WDI:SL.EMP.WORK.ZS(+0.89)
+  因子2: 日本の順位(上から)=51/60  負荷量上位: V-Dem:v2x_diagacc(-0.87); V-Dem:v2x_freexp_altinf(-0.86); V-Dem:v2x_electoral_integrity(-0.86); V-Dem:v2xme_altinf(-0.85); V-Dem:v2merange(-0.85)
+  因子3: 日本の順位(上から)=5/60  負荷量上位: WVS:Q74=2(+0.88); WVS:Q76=2(+0.87); WVS:Q85=2(+0.87); WVS:Q68=2(+0.86); WVS:Q83=2(+0.85)
+  因子4: 日本の順位(上から)=25/60  負荷量上位: WVS:Q33=1(-0.81); WVS:Q29=3(+0.77); WVS:Q170=3(+0.74); WVS:Q29=1(-0.74); WVS:Q31=3(+0.74)
+  因子5: 日本の順位(上から)=35/60  負荷量上位: WVS:Q216=1(-0.74); WDI:SL.TLF.ACTI.1524.NE.ZS(-0.70); WVS:Q154=4(-0.69); WDI:SL.EMP.1524.SP.NE.ZS(-0.67); WDI:SL.TLF.ACTI.1524.ZS(-0.67)
+Holm補正(10検定):
+  A M1 PCA SD: p=0.065  Holm=0.581
+  A M2 PCA OD: p=0.594  Holm=1.000
+  A M3 LOF: p=0.161  Holm=0.806
+  A M4 カーネルPCA 再構成誤差: p=0.523  Holm=1.000
+  A M5 LiNGAM: p=0.026  Holm=0.258
+  B M1 PCA SD: p=0.117  Holm=0.700
+  B M2 PCA OD: p=0.350  Holm=1.000
+  B M3 LOF: p=0.067  Holm=0.581
+  B M4 カーネルPCA 再構成誤差: p=0.300  Holm=1.000
+  B M5 LiNGAM: p=0.067  Holm=0.581

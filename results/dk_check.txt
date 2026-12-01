@@ -1,0 +1,16 @@
+ISSP 2021 健康と医療: 「選べない」のある質問 67、日本 5.3% 5/30位、中央値 3.6%、上位: SR 8.0, DK 5.9, AT 5.6, PL 5.5, JP 5.3
+ISSP 2022 家族と性役割: 「選べない」のある質問 62、日本 8.3% 1/32位、中央値 3.6%、上位: JP 8.3, DE 6.5, DK 6.5, US 6.4, FI 5.8
+WVS7: 日本の「分からない」が66か国中で最も高い質問 49/259
+日本の「分からない」が他国の中央値より最も高い質問:
+  Q174 Meaning of religion: To follow religious norms and cere: 日本 43%、他国の中央値 1%
+  Q93 Which of the following problems does the organization A: 日本 64%、他国の中央値 24%
+  Q170 The only acceptable religion  is my religion: 日本 38%、他国の中央値 1%
+  Q63 Trust: People of another nationality: 日本 38%、他国の中央値 1%
+  Q62 Trust: People of another religion: 日本 38%、他国の中央値 1%
+  Q151 Willingness to fight for country: 日本 38%、他国の中央値 2%
+  Q175 Meaning of religion: To make sense of life after death : 日本 37%、他国の中央値 1%
+  Q167 Believe in: hell: 日本 35%、他国の中央値 0%
+  Q168 Believe in: heaven: 日本 34%、他国の中央値 0%
+  Q87 Confidence: The World Bank (WB): 日本 46%、他国の中央値 13%
+  Q166 Believe in: life after death: 日本 33%、他国の中央値 1%
+  Q85 Confidence: International Criminal Court (ICC): 日本 44%、他国の中央値 13%

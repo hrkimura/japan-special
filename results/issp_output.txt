@@ -1,0 +1,81 @@
+== ISSP 2021 健康と医療: 質問=70, 指標=278, 国=30
+  K1 record: 日本の順位=2/30, p=0.067, 日本=0.169, 上位5: TW:0.286, JP:0.169, CN:0.140, IN:0.133, RU:0.125
+  K2 tail: 日本の順位=2/30, p=0.067, 日本=0.367, 上位5: TW:0.421, JP:0.367, IN:0.342, CN:0.331, RU:0.331
+  K3 平均G_ST: 日本の順位=5/30, 上位5: TW, CN, RU, IN, JP
+  K4 国内SDの平均順位(小さいほど同質): 日本の順位=8/30, 最も同質な5: CN, CH, TW, NO, FR
+  日本が単独1位/最下位の指標:
+    v2=3 Q2 Confidence in health care system in [country]  1位  JP=0.629
+    v3=3 Q3 Fairness: health care  1位  JP=0.296
+    v5=3 Q4b Government should provide only limited health care services  1位  JP=0.321
+    v6=3 Q4c Health care system in [country] is inefficient  1位  JP=0.370
+    v7=4 Q5 Pay higher taxes to improve health care system  1位  JP=0.408
+    v9=2 Q6b Access to publicly funded health care: even if health damaging beh  最下位  JP=0.212
+    v9=5 Q6b Access to publicly funded health care: even if health damaging beh  1位  JP=0.164
+    v11=4 Q7b Access to health care easier or harder: for old than for young peo  最下位  JP=0.066
+    v11=5 Q7b Access to health care easier or harder: for old than for young peo  最下位  JP=0.011
+    v13=2 Q7d Access to health care easier or harder: for citizens than for non-  1位  JP=0.416
+    v13=4 Q7d Access to health care easier or harder: for citizens than for non-  最下位  JP=0.028
+    v13=5 Q7d Access to health care easier or harder: for citizens than for non-  最下位  JP=0.008
+    v14=5 Q8a Causes of health problems: health damaging behaviour  1位  JP=0.131
+    v15=5 Q8b Causes of health problems: environment  1位  JP=0.057
+    v16=3 Q8c Causes of health problems: genes  1位  JP=0.427
+    v17=3 Q8d Causes of health problems: poverty  1位  JP=0.384
+    v18=3 Q9 Alternative medicine: better solutions than conventional medicine  1位  JP=0.566
+    v20=3 Q10b Doctors: medical skills are not as good as they should be  1位  JP=0.368
+    v20=5 Q10b Doctors: medical skills are not as good as they should be  1位  JP=0.240
+    v24=3 Q12b Past 12 months, frequency of internet usage to look for: informat  1位  JP=0.305
+    v25=5 Q12c Past 12 months, frequency of internet usage to look for: informat  1位  JP=0.131
+    v26=4 Q13a Past 12 months, information on internet: affected my health behav  最下位  JP=0.058
+    v27=4 Q13b Past 12 months, information on internet: helped me understand doc  最下位  JP=0.051
+    v28=4 Q14a Internet useful to help people decide whether to go to the doctor  最下位  JP=0.052
+    v29=4 Q14b Internet useful to check doctor's advice  最下位  JP=0.082
+    v30=4 Q14c Not easy to distinguish between reliable and unreliable health in  最下位  JP=0.043
+    v32=2 Q15b Immunity by getting ill better than having a vaccination  最下位  JP=0.028
+    v32=5 Q15b Immunity by getting ill better than having a vaccination  1位  JP=0.729
+    v34=3 Q16b Past 4 weeks: bodily aches or pains  1位  JP=0.415
+    v35=2 Q16c Past 4 weeks: felt unhappy and depressed  1位  JP=0.393
+    v36=1 Q16d Past 4 weeks: lost confidence  最下位  JP=0.197
+    v36=2 Q16d Past 4 weeks: lost confidence  1位  JP=0.373
+    v36=3 Q16d Past 4 weeks: lost confidence  1位  JP=0.292
+    v37=1 Q16e Past 4 weeks: not overcome problems  最下位  JP=0.208
+    v37=2 Q16e Past 4 weeks: not overcome problems  1位  JP=0.399
+    v38=2 Q17a Past 12 months: visit a doctor  最下位  JP=0.183
+    v38=4 Q17a Past 12 months: visit a doctor  1位  JP=0.193
+    v38=5 Q17a Past 12 months: visit a doctor  1位  JP=0.080
+    v43=1 Q19 If seriously ill: get or not get best treatment available in [coun  最下位  JP=0.024
+    v48=2 Q23a How often: drink 4 or more alcoholic drinks on same day  最下位  JP=0.091
+    v48=5 Q23a How often: drink 4 or more alcoholic drinks on same day  1位  JP=0.065
+    v49=1 Q23b How often: physical activity for at least 20 minutes  1位  JP=0.543
+    v49=5 Q23b How often: physical activity for at least 20 minutes  最下位  JP=0.048
+    v55=2 Q27a Government rights during severe epidemics: shut down businesses a  1位  JP=0.489
+    v56=2 Q27b Government rights during severe epidemics: demand that people sta  1位  JP=0.487
+    v68=1 Q33_OPT Frequency of meeting extended family/ friends in person before  1位  JP=0.657
+    v68=4 Q33_OPT Frequency of meeting extended family/ friends in person before  最下位  JP=0.002
+== ISSP 2022 家族と性役割: 質問=72, 指標=215, 国=32
+  K1 record: 日本の順位=9/32, p=0.312, 日本=0.079, 上位5: IN:0.316, PH:0.177, TW:0.153, NO:0.098, DK:0.093
+  K2 tail: 日本の順位=16/32, p=0.500, 日本=0.195, 上位5: IN:0.484, PH:0.400, SE:0.293, TW:0.288, DK:0.259
+  K3 平均G_ST: 日本の順位=16/32, 上位5: IN, PH, SE, DK, IS
+  K4 国内SDの平均順位(小さいほど同質): 日本の順位=14/32, 最も同質な5: IS, NO, HU, NL, FI
+  日本が単独1位/最下位の指標:
+    v5=1 Q1e Being housewife is as fulfilling as working for pay  1位  JP=0.368
+    v8=2 Q2b Mother or father better suited to look after children  1位  JP=0.381
+    v11=4 Q4a Children interfere too much with parents' freedom  最下位  JP=0.095
+    v12=4 Q4b Children increase social standing in society  最下位  JP=0.075
+    v12=5 Q4b Children increase social standing in society  1位  JP=0.275
+    v13=4 Q4c Marriage if people want kids  最下位  JP=0.049
+    v15=2 Q5a Single mother can raise child as well  最下位  JP=0.228
+    v15=5 Q5a Single mother can raise child as well  1位  JP=0.107
+    v27=2 Q9 Paid leave: how to divide between parents  1位  JP=0.581
+    v38=2 Q17 Sharing of income between partners  1位  JP=0.323
+    v38=3 Q17 Sharing of income between partners  最下位  JP=0.135
+    v45=5 Q19 Sharing of household work between partners  1位  JP=0.195
+    v48=3 Q20c Too tired from household work to function in job  最下位  JP=0.130
+    v49=3 Q20d Difficult to concentrate at work  最下位  JP=0.127
+    v49=4 Q20d Difficult to concentrate at work  1位  JP=0.795
+    v51 Q22a Obligation to host sibling for some months  1位  JP=3.824
+    v54 Q24 Rely more on close relatives or close friends  最下位  JP=2.239
+K1 Holm: [0.133 0.312]
+2021: 5段階の質問=48, 真ん中の割合の平均 日本=0.324 順位=1/30, 中央値=0.275, 上位5: JP:0.324, FR:0.308, HU:0.308, NL:0.307, HR:0.303
+   日本が真ん中の割合で1位の質問: 11/48
+2022: 5段階の質問=32, 真ん中の割合の平均 日本=0.395 順位=25/32, 中央値=0.428, 上位5: FR:0.481, ES:0.480, SE:0.477, IS:0.469, US:0.466
+   日本が真ん中の割合で1位の質問: 0/32

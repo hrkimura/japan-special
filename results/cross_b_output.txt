@@ -1,0 +1,20 @@
+国 56、変数 11: wdi:F1, wdi:F3, vdem:F1, vdem:F2, fao:F3, fao:F5, wvs:F1, wvs:F3, geo:F1, geo:F2, body:size
+順序: geo:F1 → geo:F2 → wdi:F3 → wvs:F3 → vdem:F2 → body:size → wdi:F1 → fao:F5 → vdem:F1 → fao:F3 → wvs:F1
+出現確率0.5以上の辺 17本、確かな辺 1本
+  geo:F2 → fao:F3: 0.986〜0.993 係数 -0.33 (確か)
+  body:size → fao:F5: 0.732〜0.767 係数 +0.53
+  geo:F2 → body:size: 0.704〜0.743 係数 +0.49
+  geo:F2 → vdem:F2: 0.670〜0.696 係数 -0.43
+  geo:F2 → vdem:F1: 0.657〜0.717 係数 -0.36
+  geo:F2 → wdi:F3: 0.567〜0.604 係数 +0.00
+  geo:F1 → wvs:F1: 0.540〜0.595 係数 +0.00
+  vdem:F1 → vdem:F2: 0.519〜0.534 係数 +0.00
+  wdi:F1 → fao:F5: 0.504〜0.529 係数 -0.40
+  wvs:F1 → fao:F3: 0.486〜0.533 係数 +0.00
+  wvs:F3 → body:size: 0.482〜0.550 係数 -0.65
+  wdi:F1 → vdem:F2: 0.472〜0.504 係数 +0.00
+  geo:F2 → wvs:F1: 0.469〜0.506 係数 +0.00
+  body:size → fao:F3: 0.461〜0.507 係数 -0.24
+  geo:F2 → wdi:F1: 0.458〜0.509 係数 +0.00
+  vdem:F1 → wvs:F3: 0.452〜0.507 係数 +0.00
+  body:size → wvs:F3: 0.447〜0.516 係数 +0.00

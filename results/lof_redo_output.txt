@@ -1,0 +1,260 @@
+  日本の欠損: 12 / 503
+WDI 元の方法 26
+  日本の欠損: 12 / 503
+WDI kNN借用0 27
+  日本の欠損: 12 / 503
+WDI kNN借用1 26
+  日本の欠損: 12 / 503
+WDI kNN借用2 30
+  日本の欠損: 12 / 503
+WDI kNN借用3 27
+  日本の欠損: 12 / 503
+WDI kNN借用4 28
+  日本の欠損: 12 / 503
+WDI kNN借用5 25
+  日本の欠損: 12 / 503
+WDI kNN借用6 25
+  日本の欠損: 12 / 503
+WDI kNN借用7 26
+  日本の欠損: 12 / 503
+WDI kNN借用8 28
+  日本の欠損: 12 / 503
+WDI kNN借用9 28
+  日本の欠損: 12 / 503
+WDI 欠損のある変数を除く 29
+  日本の欠損: 13 / 432
+V-Dem 元の方法 158
+  日本の欠損: 13 / 432
+V-Dem kNN借用0 156
+  日本の欠損: 13 / 432
+V-Dem kNN借用1 154
+  日本の欠損: 13 / 432
+V-Dem kNN借用2 159
+  日本の欠損: 13 / 432
+V-Dem kNN借用3 154
+  日本の欠損: 13 / 432
+V-Dem kNN借用4 155
+  日本の欠損: 13 / 432
+V-Dem kNN借用5 157
+  日本の欠損: 13 / 432
+V-Dem kNN借用6 158
+  日本の欠損: 13 / 432
+V-Dem kNN借用7 159
+  日本の欠損: 13 / 432
+V-Dem kNN借用8 156
+  日本の欠損: 13 / 432
+V-Dem kNN借用9 157
+  日本の欠損: 13 / 432
+V-Dem 欠損のある変数を除く 150
+  日本の欠損: 0 / 73
+FAO 元の方法 34
+  日本の欠損: 0 / 73
+FAO kNN借用0 34
+  日本の欠損: 0 / 73
+FAO kNN借用1 34
+  日本の欠損: 0 / 73
+FAO kNN借用2 34
+  日本の欠損: 0 / 73
+FAO kNN借用3 34
+  日本の欠損: 0 / 73
+FAO kNN借用4 34
+  日本の欠損: 0 / 73
+FAO kNN借用5 34
+  日本の欠損: 0 / 73
+FAO kNN借用6 34
+  日本の欠損: 0 / 73
+FAO kNN借用7 34
+  日本の欠損: 0 / 73
+FAO kNN借用8 34
+  日本の欠損: 0 / 73
+FAO kNN借用9 34
+  日本の欠損: 0 / 73
+FAO 欠損のある変数を除く 63
+WVS第7波 元の方法 3
+WVS第7波 kNN借用0 3
+WVS第7波 kNN借用1 3
+WVS第7波 kNN借用2 3
+WVS第7波 kNN借用3 3
+WVS第7波 kNN借用4 3
+WVS第7波 kNN借用5 3
+WVS第7波 kNN借用6 3
+WVS第7波 kNN借用7 3
+WVS第7波 kNN借用8 3
+WVS第7波 kNN借用9 3
+WVS第7波 欠損のある変数を除く 1
+ISSP 2021 元の方法 1
+ISSP 2021 kNN借用0 1
+ISSP 2021 kNN借用1 1
+ISSP 2021 kNN借用2 1
+ISSP 2021 kNN借用3 1
+ISSP 2021 kNN借用4 1
+ISSP 2021 kNN借用5 1
+ISSP 2021 kNN借用6 1
+ISSP 2021 kNN借用7 1
+ISSP 2021 kNN借用8 1
+ISSP 2021 kNN借用9 1
+ISSP 2021 欠損のある変数を除く 1
+ISSP 2022 元の方法 3
+ISSP 2022 kNN借用0 3
+ISSP 2022 kNN借用1 3
+ISSP 2022 kNN借用2 3
+ISSP 2022 kNN借用3 3
+ISSP 2022 kNN借用4 3
+ISSP 2022 kNN借用5 3
+ISSP 2022 kNN借用6 3
+ISSP 2022 kNN借用7 3
+ISSP 2022 kNN借用8 3
+ISSP 2022 kNN借用9 3
+ISSP 2022 欠損のある変数を除く 3
+  日本の欠損: 25 / 1025
+統合A 元の方法 25
+  日本の欠損: 25 / 1025
+統合A kNN借用0 30
+  日本の欠損: 25 / 1025
+統合A kNN借用1 27
+  日本の欠損: 25 / 1025
+統合A kNN借用2 26
+  日本の欠損: 25 / 1025
+統合A kNN借用3 26
+  日本の欠損: 25 / 1025
+統合A kNN借用4 28
+  日本の欠損: 25 / 1025
+統合A kNN借用5 30
+  日本の欠損: 25 / 1025
+統合A kNN借用6 30
+  日本の欠損: 25 / 1025
+統合A kNN借用7 28
+  日本の欠損: 25 / 1025
+統合A kNN借用8 28
+  日本の欠損: 25 / 1025
+統合A kNN借用9 28
+  日本の欠損: 25 / 1025
+統合A 欠損のある変数を除く 63
+  日本の欠損: 29 / 1883
+統合B 元の方法 4
+  日本の欠損: 29 / 1883
+統合B kNN借用0 5
+  日本の欠損: 29 / 1883
+統合B kNN借用1 7
+  日本の欠損: 29 / 1883
+統合B kNN借用2 5
+  日本の欠損: 29 / 1883
+統合B kNN借用3 4
+  日本の欠損: 29 / 1883
+統合B kNN借用4 4
+  日本の欠損: 29 / 1883
+統合B kNN借用5 5
+  日本の欠損: 29 / 1883
+統合B kNN借用6 4
+  日本の欠損: 29 / 1883
+統合B kNN借用7 4
+  日本の欠損: 29 / 1883
+統合B kNN借用8 4
+  日本の欠損: 29 / 1883
+統合B kNN借用9 4
+  日本の欠損: 29 / 1883
+統合B 欠損のある変数を除く 8
+WALS 元の方法 22
+WALS kNN借用0 22
+WALS kNN借用1 24
+WALS kNN借用2 24
+WALS kNN借用3 23
+WALS kNN借用4 23
+WALS kNN借用5 23
+WALS kNN借用6 25
+WALS kNN借用7 26
+WALS kNN借用8 24
+WALS kNN借用9 25
+Grambank 元の方法 1140
+Grambank kNN借用0 799
+Grambank kNN借用1 565
+Grambank kNN借用2 745
+Grambank kNN借用3 461
+Grambank kNN借用4 567
+Grambank kNN借用5 785
+Grambank kNN借用6 1026
+Grambank kNN借用7 927
+Grambank kNN借用8 439
+Grambank kNN借用9 794
+Ethnographic Atlas 元の方法 77
+Ethnographic Atlas kNN借用0 55
+Ethnographic Atlas kNN借用1 75
+Ethnographic Atlas kNN借用2 62
+Ethnographic Atlas kNN借用3 83
+Ethnographic Atlas kNN借用4 76
+Ethnographic Atlas kNN借用5 53
+Ethnographic Atlas kNN借用6 57
+Ethnographic Atlas kNN借用7 76
+Ethnographic Atlas kNN借用8 71
+Ethnographic Atlas kNN借用9 80
+SCCS 元の方法 34
+SCCS kNN借用0 41
+SCCS kNN借用1 29
+SCCS kNN借用2 42
+SCCS kNN借用3 29
+SCCS kNN借用4 33
+SCCS kNN借用5 24
+SCCS kNN借用6 32
+SCCS kNN借用7 38
+SCCS kNN借用8 38
+SCCS kNN借用9 38
+SCCS 欠損のある変数を除く 101
+               データ        補い方  方法   単位の数    順位   順位_新
+             V-Dem     kNN借用1 LOF  159.0 153.0  154.0
+              WALS       元の方法 LOF  321.0  14.0   22.0
+              WALS     kNN借用0 LOF  321.0  18.0   22.0
+              WALS     kNN借用1 LOF  321.0  20.0   24.0
+              WALS     kNN借用2 LOF  321.0  17.0   24.0
+              WALS     kNN借用3 LOF  321.0  20.0   23.0
+              WALS     kNN借用4 LOF  321.0  18.0   23.0
+              WALS     kNN借用5 LOF  321.0  17.0   23.0
+              WALS     kNN借用6 LOF  321.0  11.0   25.0
+              WALS     kNN借用7 LOF  321.0  12.0   26.0
+              WALS     kNN借用8 LOF  321.0  18.0   24.0
+              WALS     kNN借用9 LOF  321.0  16.0   25.0
+          Grambank       元の方法 LOF 1475.0 954.0 1140.0
+          Grambank     kNN借用0 LOF 1475.0 837.0  799.0
+          Grambank     kNN借用1 LOF 1475.0 665.0  565.0
+          Grambank     kNN借用2 LOF 1475.0 937.0  745.0
+          Grambank     kNN借用3 LOF 1475.0 571.0  461.0
+          Grambank     kNN借用4 LOF 1475.0 629.0  567.0
+          Grambank     kNN借用5 LOF 1475.0 788.0  785.0
+          Grambank     kNN借用6 LOF 1475.0 953.0 1026.0
+          Grambank     kNN借用7 LOF 1475.0 837.0  927.0
+          Grambank     kNN借用8 LOF 1475.0 529.0  439.0
+          Grambank     kNN借用9 LOF 1475.0 724.0  794.0
+Ethnographic Atlas       元の方法 LOF  939.0  74.0   77.0
+Ethnographic Atlas     kNN借用0 LOF  939.0  66.0   55.0
+Ethnographic Atlas     kNN借用1 LOF  939.0  77.0   75.0
+Ethnographic Atlas     kNN借用2 LOF  939.0  67.0   62.0
+Ethnographic Atlas     kNN借用3 LOF  939.0  80.0   83.0
+Ethnographic Atlas     kNN借用4 LOF  939.0  79.0   76.0
+Ethnographic Atlas     kNN借用5 LOF  939.0  58.0   53.0
+Ethnographic Atlas     kNN借用7 LOF  939.0  73.0   76.0
+Ethnographic Atlas     kNN借用8 LOF  939.0  61.0   71.0
+Ethnographic Atlas     kNN借用9 LOF  939.0  65.0   80.0
+              SCCS       元の方法 LOF  182.0  31.0   34.0
+              SCCS     kNN借用0 LOF  182.0  37.0   41.0
+              SCCS     kNN借用1 LOF  182.0  28.0   29.0
+              SCCS     kNN借用2 LOF  182.0  44.0   42.0
+              SCCS     kNN借用3 LOF  182.0  28.0   29.0
+              SCCS     kNN借用4 LOF  182.0  34.0   33.0
+              SCCS     kNN借用5 LOF  182.0  25.0   24.0
+              SCCS     kNN借用6 LOF  182.0  30.0   32.0
+              SCCS     kNN借用7 LOF  182.0  37.0   38.0
+              SCCS     kNN借用8 LOF  182.0  37.0   38.0
+              SCCS     kNN借用9 LOF  182.0  37.0   38.0
+              SCCS 欠損のある変数を除く LOF  182.0  90.0  101.0
+               データ  方法   単位の数   元の順位  kNN順位の中央値  kNN最小  kNN最大  変数を除いた順位  p<0.05が分かれる
+               WDI LOF  154.0   26.0       27.0   25.0   30.0      29.0        False
+             V-Dem LOF  159.0  158.0      156.5  154.0  159.0     150.0        False
+               FAO LOF  145.0   34.0       34.0   34.0   34.0      63.0        False
+            WVS第7波 LOF   66.0    3.0        3.0    3.0    3.0       1.0        False
+         ISSP 2021 LOF   30.0    1.0        1.0    1.0    1.0       1.0        False
+         ISSP 2022 LOF   32.0    3.0        3.0    3.0    3.0       3.0        False
+               統合A LOF  155.0   25.0       28.0   26.0   30.0      63.0        False
+               統合B LOF   60.0    4.0        4.0    4.0    7.0       8.0        False
+              WALS LOF  321.0   22.0       24.0   22.0   26.0       NaN        False
+          Grambank LOF 1475.0 1140.0      765.0  439.0 1026.0       NaN        False
+Ethnographic Atlas LOF  939.0   77.0       73.0   53.0   83.0       NaN        False
+              SCCS LOF  182.0   34.0       35.5   24.0   42.0     101.0        False

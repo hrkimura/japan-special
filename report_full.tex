@@ -1,0 +1,327 @@
+\documentclass[a4paper,11pt]{ltjsarticle}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[margin=22mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=1pt,topsep=3pt}
+\graphicspath{{results/figs/}}
+
+\title{日本・日本人・日本語は特殊か\\[2pt]\large 公開データによる多重比較を考慮した検討}
+\date{2026年11月28日}
+\author{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+日本は特殊な国家であり、日本語は特殊な言語であり、日本人は特殊な民族である、という言説がある。本稿は、経済・政治・価値観・言語・民族誌・地理・体格・能力など14分野の公開データを使い、この言説を定量的に検討した。問いを「全体として他国より極端になりやすいか」と「個別の指標で極端か」の2つに分け、前者はデータごとに1回だけ順位で検定し、多重比較を補正した。その結果、どの分野・どの単位(国・言語・民族)でも、日本を全体として特殊だと言える有意な証拠はなかった。一方で、高齢化、複数の文字体系の併用、権威・国家・宗教への距離の置き方のように、個別に極端な点はあった。このうち価値観の3点は、別の回答者を対象とした過去の調査でも繰り返し確認された。
+\end{abstract}
+
+\section{はじめに}
+ネット上には、日本・日本語・日本人の特殊性を強調する言説が多い。これに対しては専門家による反論もある。例えば社会意識について、間淵(2002)はISSPと世界価値観調査を二次分析し、「日本人は同質的である」という通説を検討した。その要旨には次のようにある。
+\begin{quote}
+日本人の意識は必ずしも他国民より特に同質的とは言えず、家族・ジェンダー意識、政府役割観、職業意識についてはむしろ同質性が低い場合もあることがわかった。
+\end{quote}
+
+では、日本には、いかなる意味でも特殊なところがないのだろうか。本稿はこの問いを、分野を限らず公開データで検討する。検討にあたっては、次の3つの方針を守る。
+\begin{enumerate}
+\item \textbf{定量的に有意な差に限る。} 印象や逸話ではなく、国(言語・民族)どうしの比較で統計的に有意かどうかで判断する。
+\item \textbf{多重比較を補正する。} 何千もの指標を調べれば、どの国も偶然どこかで1位になる。補正なしに「日本は○○で1位」を集めても、特殊さの証拠にはならない。
+\item \textbf{規模に依存する量を除く。} 人口や面積のように国の大きさで決まる量は、大国ほど1位になりやすいので除く。人口密度や1人あたりの量のように規模で割った量は使う。
+\end{enumerate}
+
+結論を先に述べる。調べた全ての分野と単位で、日本を全体として特殊だと言える有意な証拠はなかった。個別の指標では極端な点がいくつかあり、そのうち価値観の3点は独立した調査でも確認された。
+
+\section{方法}
+本節では、問いを2つの水準に分け、それぞれの検定と補正の方法を述べる。
+
+\subsection{問いの2つの水準}
+「特殊か」という問いには、2つの意味がある。
+\begin{itemize}
+\item \textbf{全体として特殊か}:多くの指標をまとめて見たとき、日本は他国より極端になりやすいか
+\item \textbf{個別に極端か}:ある1つの指標で、日本は他国から大きく外れているか
+\end{itemize}
+前者が本稿の主な問いである。後者は、どの国にも必ずいくつかは見つかるので、それだけでは特殊さの証拠にならない。
+
+\subsection{全体として特殊かの検定}
+全体としての特殊さは、データごとに1回だけ検定する。まず、ある「外れ具合」を全ての国について計算する。次に、日本の順位から順位p値
+\begin{equation}
+p = \frac{\text{日本と同じかより極端な国の数}}{\text{国の数}}
+\label{eq:p}
+\end{equation}
+を求める。この方法では、他の国が帰無分布の役割を果たす。日本が国々の中で特に外れていなければ、日本の順位は一様に分布するはずである。外れ具合には、次のものを使った。
+\begin{itemize}
+\item \textbf{記録の割合}:指標のうち、その国が単独の1位または最下位になる割合(同値の1位は数えない)
+\item \textbf{上下の端の割合}:上下2.5〜10\%に入る割合
+\item \textbf{珍しさ}:言語・民族について、各変数でその値を持つ単位の割合の対数の平均(近縁の単位が重複して数えられないよう、語族・地域の大きさで重みを付ける)
+\item \textbf{多変量の外れ値の指標}:PCA(主成分分析)の主成分空間での距離と主成分空間からの距離(直交距離)、LOF(局所外れ値因子、近傍の密度に比べた孤立の度合い)、カーネルPCAの再構成誤差(非線形な外れ方)
+\item \textbf{因果の構造からの外れ}:LiNGAM(線形非ガウス非巡回モデルによる因果探索)で推定した構造では説明できない部分の大きさ
+\end{itemize}
+PCA、カーネルPCA、LiNGAMは、外れ具合を測る国を除いて推定する(leave-one-out)。これにより、日本自身がモデルを日本寄りに歪めることを防ぐ。同じデータの中の複数の検定には、Holm法で補正をかける。
+
+\subsection{個別に極端かの検定}
+指標ごとには、日本の両側順位p値 $p = \min(1, 2\min(r_\text{上}, r_\text{下})/N)$ を求める。ここで $r_\text{上}$ と $r_\text{下}$ は上と下からの順位、$N$ は国の数である。この $p$ には Benjamini--Yekutieli 法(BY法、指標どうしの相関を許す偽発見率の補正)をかけ、補正後の値 $q<0.05$ を有意とする。
+
+この検定には限界がある。$N$ か国しかなければ、1位でも $p$ は $2/N$ より小さくならない。例えば66か国なら最小でも約0.03なので、数百の指標で補正すると有意にはまずならない。そのため本稿では、この検定で有意な指標がないことを「日本に極端な点がない」とは解釈しない。個別の極端さは、別の調査で確かめられるかどうかで判断する(\ref{sec:design}節)。
+
+\subsection{事前登録と確認}\label{sec:design}
+分析の基準は、結果を見る前にファイル(\texttt{preregistration.md})に書いた。結果を見てから追加・変更した分析は、そのつど「探索的」と明記して同じファイルに追記した。
+
+世界価値観調査(WVS)の第7波(2017〜22年)で見つかった日本の極端な点は、仮説として登録した。そのうえで、別の回答者である第5波(2005〜09年)と第6波(2010〜14年)で確かめた。
+
+\subsection{データ}
+扱ったデータを表\ref{tab:data}に示す。
+
+\begin{table}[tbp]
+\centering
+\caption{扱ったデータ}\label{tab:data}
+\footnotesize
+\begin{tabular}{p{36mm}p{76mm}p{36mm}}
+\toprule
+分野 & データ & 単位の数 \\
+\midrule
+経済・社会・健康・教育・環境 & World Bank WDI(規模に依存しない654指標) & 158か国(人口100万以上) \\
+政治制度 & V-Dem v16(514指標) & 179か国 \\
+食 & FAO 食料需給表(101品目) & 182か国 \\
+価値観 & WVS 第7波(779指標)、確認用に第5・6波 & 66か国 \\
+価値観 & ISSP 2021(健康と医療)、2022(家族と性役割) & 30・32か国 \\
+経済的な選好 & Global Preferences Survey(6指標) & 76か国 \\
+言語(文法) & WALS、Grambank v1.0.3 & 321・1,475言語 \\
+言語(音・文字・発話) & PHOIBLE、Unicode CLDR、Coupé et al.\ (2019) & 2,098・251・17言語 \\
+民族誌 & Ethnographic Atlas、SCCS(D-PLACE版) & 939・183社会 \\
+体格 & NCD-RisC(肥満・低体重、19歳の身長) & 200か国 \\
+大人の能力 & PIAAC 2023 & 31か国・地域 \\
+学力・文化次元・生活時間・戦争 & PISA 2022、Hofstede、OECD生活時間、Correlates of War & 35〜77か国 \\
+地理・自然環境 & 地形(Nunn \& Puga 2012)、火山、地震、熱帯低気圧、降水量、森林 & 約150〜200か国 \\
+性格 & Big Five(IPIP、オンライン調査) & 回答者300人以上の国 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{結果}
+本節では、まず全体としての検定の結果を示し、次に個別に極端な点と、その確認の結果を示す。
+
+\subsection{日本は全体として特殊ではない}
+主要な検定29件の結果を図\ref{fig:primary}に示す。補正前に $p<0.05$ だったのは5件で、補正後はいずれも有意ではない。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.82\textwidth]{primary_tests.png}
+\caption{国・言語・民族単位の主要な検定での日本の片側p値(補正前、式\eqref{eq:p})。右端の数字は日本の順位と単位の数。塗りつぶした点は補正前に $p<0.05$ のもの。}
+\label{fig:primary}
+\end{figure}
+
+補正前に $p<0.05$ だった5件のうち4件は、WVS第7波という同じデータから出ている。5件の補正後の値は次のとおりである。
+\begin{itemize}
+\item WVS7の同質性(国内のばらつきの小ささ、66か国中2位):副次的な4検定のHolm補正で0.12
+\item WVS7のPCAの直交距離とLOF(いずれも66か国中3位):次元削減の3検定のHolm補正で0.136
+\item WVS7×WDIのLiNGAM(61か国中3位、$p=0.049$):この検定だけなら事前登録の基準を形式上満たす。しかし、8変数のうち2つ(権威の尊重、国のために戦う意思)は、日本が極端だと分かった後に選んでおり、日本が外れて見えるのは当然である。確認的な検定としては無効である
+\item 統合データのLiNGAM(155か国中4位):統合データの10検定のHolm補正で0.258
+\end{itemize}
+LiNGAMの2件は、いずれにしても参考程度にとどめるべきである。\ref{sec:lingam}節で示すとおり、推定した因果の構造そのものがほとんど信頼できないからである。
+
+データの量が多い3分野について、記録の割合の分布を図\ref{fig:records}に示す。経済・社会では158か国中18位、価値観では66か国中5位(韓国と同値)、政治制度では179か国中114位だった。どの分野でも、日本より記録の多い国がある。例えば経済・社会ではカタール・香港・南スーダン、価値観ではベトナム・エジプトが上位にいる。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{records.png}
+\caption{単独1位/最下位になる指標の割合の、国ごとの分布。青が日本。}
+\label{fig:records}
+\end{figure}
+
+言語と民族でも同じである(図\ref{fig:language}上段、図\ref{fig:ethno})。日本語の文法の珍しさは、WALSで321言語中190位、Grambankで1,475言語中484位で、分布の中央付近にある。民族誌(Ethnographic Atlas)では939社会中48位($p=0.051$)とやや珍しい側にある。しかし国家を持つ109社会だけで比べると64位になる。やや珍しく見えた理由は、狩猟採集民や小規模な農耕社会が大半を占めるデータの中に、大規模な農耕国家が混じっていたことにある。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{language.png}
+\caption{言語。上段:文法の珍しさの分布(青が日本語)。左下:主要な文字集合に含まれる文字体系の数。右下:情報密度と発話速度(点線は情報伝達率が中央値で一定の曲線)。}
+\label{fig:language}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{ethno.png}
+\caption{民族誌(Ethnographic Atlas)での珍しさの分布。左は全ての社会、右は国家を持つ社会だけ。民族誌の「日本」は1950年ごろの岡山の村落の記述である。}
+\label{fig:ethno}
+\end{figure}
+
+\subsection{個別に極端な点}
+全体としては特殊でなくても、個別の指標で日本が大きく外れる点はある。日本が1位かそれに近く、かつ他国との差が大きいものを図\ref{fig:extremes}に示す。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.92\textwidth]{extremes.png}
+\caption{日本が個別に極端な主な指標。点が1つの国(言語)、青が日本、点線が中央値。右上は日本の順位。}
+\label{fig:extremes}
+\end{figure}
+
+特に差が大きいのは次の5つである。
+\begin{itemize}
+\item 65歳以上の割合:29.8\%で1位(2位のプエルトリコは24.7\%)
+\item 「権威をもっと尊重する」を良いとする割合:1.9\%で最下位(次に低い韓国は18.1\%、中央値は60.8\%)
+\item 「国のために戦う」と答える割合:21.3\%で最下位(次に低いチェコは37.8\%、中央値は74.0\%)
+\item 宗教団体を「全く信頼しない」割合:45.0\%で1位(中央値は9.2\%)
+\item 主要な文字集合に含まれる文字体系の数:3つ(漢字・ひらがな・カタカナ)で、251言語のうち複数の体系を持つのは日本語だけ(図\ref{fig:language}左下)
+\end{itemize}
+これらは指標ごとの補正では有意にならないが、2位との差は大きい。図\ref{fig:extremes}の女性の低体重の割合は、比べる範囲を高所得国に絞ったのが結果を見た後なので、探索的な結果である。体格全体を見ると、日本は肥満が少なく低体重が多い側にいる(図\ref{fig:body})。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{body.png}
+\caption{肥満と低体重の割合(NCD-RisC、2024年、年齢調整)。濃い灰色が高所得国。}
+\label{fig:body}
+\end{figure}
+
+発話速度は17言語中最速だが、情報伝達率(bit/秒)は普通である(図\ref{fig:language}右下)。日本語は1音節あたりの情報量が少ないからである。Coupé et al.\ (2019) は、言語ごとの1音節あたりの情報量について次のように書いている。
+\begin{quote}
+ID, computed at the language level, varies in a more limited but still substantial way (from 4.8 bits per syllable for Basque to 8.0 bits per syllable for Vietnamese)
+\end{quote}
+日本語の5.03 bit/音節は、この範囲の低い側にある。
+
+\subsection{価値観の3点は別の回答者でも確認された}
+第7波で見つかった価値観の極端な点のうち、3点は第5波と第6波でも日本が1位か2位だった(図\ref{fig:waves})。権威の尊重、国のために戦う意思、宗教団体への信頼の3点である。この3点は、「分からない」と答えた人を分母に含めても、第5〜7波の全てで日本が1位だった。本稿で見つかった中で、最も確かな日本の特徴である。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.95\textwidth]{waves.png}
+\caption{第7波で見つけた仮説の、第5・6波での確認。横軸は日本の順位を国の数で割った値。}
+\label{fig:waves}
+\end{figure}
+
+一方、「日本人は同質的である」は確認されなかった。回答のばらつきの小ささは、第7波では66か国中2位だったが、第6波では4位で、他国から突出してはいなかった。第7波の10段階の質問51問を見ても、日本が箱ひげ図の外れ値になった問は0問だった。ただし、日本のばらつきは69\%の問で下位25\%に入っていた。日本は、突出はしないが一貫して回答がそろっている側にいる。これは間淵(2002)の結論と矛盾しない。
+
+回答の仕方の特徴も、調査によって変わる(図\ref{fig:issp})。ISSPの5段階の質問で真ん中(どちらともいえない)を選ぶ割合は、2021年の調査では30か国中1位だったが、2022年の調査では32か国中25位だった。「日本人は真ん中を選びやすい」は、質問の内容によって成り立たない。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.85\textwidth]{issp_mid.png}
+\caption{ISSPの5段階の質問で真ん中を選ぶ割合(国ごとの平均)。}
+\label{fig:issp}
+\end{figure}
+
+\subsection{同じ概念でも測り方で順位が変わる}
+同じ「信頼」でも、質問の形で日本の位置は逆になる(図\ref{fig:trust})。WVSの「たいていの人は信頼できる」では66か国中13位と高い側にいる。一方、Global Preferences Survey(GPS)の「人はみな最善の意図を持っていると思う」(自己評価)では76か国中74位と低い側にいる。GPSの他の5つの選好では、日本は中位にある(図\ref{fig:gps})。6つの選好の組み合わせでの外れ具合は、76か国中21位($p=0.28$)だった。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.62\textwidth]{trust.png}
+\caption{WVSとGPSの「信頼」の関係(両方にある42か国)。}
+\label{fig:trust}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.88\textwidth]{gps.png}
+\caption{Global Preferences Surveyの6つの選好。青が日本、点線が中央値。}
+\label{fig:gps}
+\end{figure}
+
+\subsection{データを統合しても特殊ではない}
+最後に、データごとの検定では見えない、組み合わせとしての特殊さを調べた。統合したのは次の2つの層である。
+\begin{itemize}
+\item \textbf{層A}:WDI・V-Dem・FAO・体格・地形(155か国×1,011指標)
+\item \textbf{層B}:層AにWVS第7波を加えたもの(60か国×1,860指標)
+\end{itemize}
+指標の多いデータが全体を支配しないよう、データごとに第1特異値で割って重みを付けた(多重因子分析と同じ重み付け)。PCAの2つの距離、LOF、カーネルPCA、LiNGAMを両方の層に適用した10検定では、Holm補正後の最小が0.258で、有意ではなかった。主成分の平面で見ても、日本は韓国・シンガポール・香港などの近くにいて、孤立していない(図\ref{fig:integrated})。因子分析では、層Aの第1因子が高齢化の因子で、日本は155か国中1位だった。これは図\ref{fig:extremes}の高齢化と同じものである。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{integrated.png}
+\caption{統合データ。左・中央:第1・第2主成分の平面。右:層Aの第1因子(高齢化)の因子得点。}
+\label{fig:integrated}
+\end{figure}
+
+\subsection{LiNGAMで推定した因果の構造は信頼できない}\label{sec:lingam}
+LiNGAMの結果は、推定した因果の構造に依存する。そこで、構造の確かさをブートストラップで調べた。再標本化を1,000回行い、それを乱数の種を変えて5通り繰り返した。全ての種で出現確率が0.8以上の辺を「確かな辺」とした(基準は結果を見る前に決めた)。
+
+確かな辺は、WVS×WDIの8変数(1人あたりGDP、平均寿命、出生率、65歳以上の割合、宗教心、信頼、権威の尊重、国のために戦う意思)のモデルで0本、統合データの層A・層Bでそれぞれ1本だった(図\ref{fig:lingam})。種による出現確率の揺れは0.02〜0.07と小さく、問題は確率そのものが低いことにある。残った1本(体格→食事)も、体格が食事の原因とは考えにくい。所得や地理のような共通の原因による見かけの向きと考える方が自然である。LiNGAMは観測されない共通の原因がないことを仮定するが、国のデータではこの仮定が満たされにくい。以上から、LiNGAMに基づく2件の検定は参考程度にとどめる。
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{lingam_edges.png}
+\caption{LiNGAMの辺の出現確率(再標本化1,000回、乱数の種5通りの最小〜最大)。青は全ての種で0.8以上の辺。}
+\label{fig:lingam}
+\end{figure}
+
+\section{考察}
+本節では、結果の意味と結論の限界を述べる。
+
+\subsection{「特殊」の意味}
+本稿の結果は、「日本は特殊か」への答えが「特殊」の定義で決まることを示している。
+\begin{itemize}
+\item \textbf{「全体として他国より極端になりやすい」という意味}:日本は特殊ではない。調べた全ての分野と単位で、日本の外れ具合は中位から上位の範囲に収まった。
+\item \textbf{「何かで世界一である」という意味}:日本は特殊である。ただし、この意味ではどの国も特殊である。経済・社会の指標では、カタールや香港の方が日本より多くの指標で1位になっている。
+\end{itemize}
+ネット上の「日本は特殊」という言説の多くは、後者の意味の事実から前者の結論を導いている。高齢化や文字体系のように日本が本当に極端な点はあるが、それらは「日本は全てにおいて特殊だ」ということを意味しない。
+
+\subsection{確かな特徴は価値観の特定の領域にある}
+本稿で最も確かな日本の特徴は、権威・国家・宗教への距離の置き方である。権威の尊重を良いとしない、国のために戦わない、宗教団体を信頼しない、という3点は、3つの波の異なる回答者で繰り返し確認された。
+
+ただし、この特徴の解釈には注意が要る。質問文の翻訳や、「権威」「戦う」という語の日本語での響きが、回答に影響している可能性がある。日本は「分からない」と答える人の割合も高い。これらの点は本稿では検討しておらず、今後の課題である(\ref{sec:future}節)。
+
+\subsection{限界}
+本稿の結論には、次の限界がある。
+\begin{itemize}
+\item \textbf{国は独立な標本ではない。} 近い国どうしは歴史や地理を共有するので似る(Galtonの問題)。順位p値はこの依存を考慮していない。
+\item \textbf{単位の数が少ないデータでは、検出力が低い。} 30か国程度のデータでは、1位でも補正前の $p$ は0.03〜0.07にしかならない。
+\item \textbf{データには時点と代表性の偏りがある。} 例えば、民族誌の「日本」は1950年ごろの岡山の村落の記述で、現代の日本を代表しない。
+\item \textbf{質問の形で結果が変わる。} 信頼のように、同じ概念でも質問によって日本の位置は逆になる。
+\item \textbf{扱わなかった分野がある。} 遺伝的な多様性、交通、企業の寿命、王朝の長さなどは、国際的に揃ったデータがないか、国単位の比較に向かないので扱わなかった。
+\end{itemize}
+
+\section{今後の予定}\label{sec:future}
+本稿の問いは「日本は他国から外れているか」であり、因果は問わない。今後は、結論の補強と、因果の問いへの展開の2つの方向で進める。
+
+\subsection{本稿の結論の補強}
+\begin{itemize}
+\item \textbf{翻訳の影響の検討}:権威・国家・宗教の3点について、日本語の質問文を他国の版と比べる。
+\item \textbf{回答の傾向の補正}:「分からない」の多さを、回答の傾向を分離するモデル(例えば項目反応理論)で補正し、価値観の結論が変わるかを確かめる。
+\item \textbf{国どうしの依存の考慮}:地理的・言語的に近い国の影響を除く検定(例えば空間的な並べ替え検定)で、主要な結論が変わるかを確かめる。
+\end{itemize}
+
+\subsection{因果の問いへの展開}
+本稿で整備したデータは、日本についての因果の問いにも使える。
+\begin{itemize}
+\item \textbf{日本経済の停滞の要因}:合成コントロール法で、他国の加重平均から「その出来事がなかった日本」を作り、実際の日本と比べる。対象の候補はバブル崩壊、1997〜98年の金融危機、アベノミクス、消費税の引き上げである。ただし日本は高齢化で1位なので、他国の組み合わせで日本を再現できるかを最初に確かめる必要がある。
+\item \textbf{自殺率の要因}:国の比較より、都道府県×年のパネルデータが向いている。失業率や景気、自殺対策の政策と結び付けられるからである。先行研究が多い分野なので、まず文献を集めてから設計する。
+\end{itemize}
+
+\subsection{その他の構想}
+本稿の仕組みをそのまま使える構想として、次のものがある。
+\begin{itemize}
+\item \textbf{全ての国の「特殊さ」のランキング}:同じ検定を全ての国に当てはめ、最も特殊な国を求める。計算はほぼ済んでいる。
+\item \textbf{「日本人論」の主張の検証}:「集団主義」「勤勉」「察しの文化」など、よく言われる主張を集め、対応するデータで1つずつ確かめる。
+\item \textbf{日本は他国に似てきているか}:WVSの1981〜2022年の時系列で、日本と他国との距離の変化を見る。
+\item \textbf{日本に最も似た国}:分野ごとに日本の最近傍の国を求め、分野によって答えが変わるかを見る。
+\end{itemize}
+
+\appendix
+\section{結果を見た後の変更と、見つけた誤り}
+本稿の数値は、次の誤りを直した後のものである。直す前の値も、事前登録のファイルと結果の記録に残した。
+\begin{enumerate}
+\item \textbf{WDIの除外規則}:「deflator」を含む指標を一律に除いていたため、規模に依存しないインフレ率まで除いていた。直しても結論は変わらなかった。
+\item \textbf{WVS第5波の「分からない」}:この波では日本などで「分からない」と「無回答」を区別しておらず、仮説の検定が成り立っていなかった。判定は事前登録どおり「確認されず」とした。
+\item \textbf{文字体系の分類}:「々」「ー」や、中黒「·」、ゼロ幅の結合子を独立した文字体系として数えていた。直した後も、複数の体系を持つのは日本語だけである。
+\item \textbf{民族誌の欠測}:符号の「Missing data」を1つの値として数えていた。直す前はEthnographic Atlasで日本が12位($p=0.011$、Holm補正後0.033)と有意に見えたが、直すと48位($p=0.051$)で有意ではなくなった。
+\item \textbf{同順位の扱い}:WVSの一部の集計で、日本の順位を並べ替えた後の位置で数えていたため、同値の国を数えていなかった。第7波の記録の割合で、日本と同値の韓国を数えると $p$ は0.076から0.091になった。
+\item \textbf{因子分析の負荷量の単位}:統合データで、重み付け後の単位のまま負荷量を並べていた。相関の単位に直してから解釈した。
+\item \textbf{LiNGAMの変数の選び方}:WVS×WDIのLiNGAM(分析H)では、日本が極端だと分かっていた2項目(権威の尊重、国のために戦う意思)を変数に含めた。日本の外れの大部分はこの2つから来ており($-2.84$、$-2.56$)、確認的な検定としては無効と判断した。全ての変数の値を見た後なので、選び直しての再検定はしない。
+\item \textbf{LiNGAMのブートストラップ}:200回の再標本化では、辺の出現確率が実行ごとに0.04〜0.06揺れていた。再標本化を1,000回にし、種を5通り変えて確かめた(\ref{sec:lingam}節)。
+\end{enumerate}
+
+\section{再現}
+分析のコードは \texttt{scripts/}、結果は \texttt{results/}、図は \texttt{results/figs/} にある。図は \texttt{fig\_report.py} と \texttt{fig\_primary.py}(いずれも \texttt{scripts/} の中)で作る。テストは44件で、全て通る。中心の関数(\texttt{scripts/core.py})はミューテーションテストで確かめ、生き残った変異は全て結果に影響しない等価な変異だった。
+
+\section*{参考文献}
+\begin{itemize}[label={},leftmargin=1em,itemindent=-1em]
+\item 間淵領吾 (2002)「二次分析による日本人同質論の検証」『理論と方法』17(1): 3--22.
+\item Coupé, C., Oh, Y. M., Dediu, D., \& Pellegrino, F. (2019). Different languages, similar encoding efficiency: Comparable information rates across the human communicative niche. \textit{Science Advances}, 5(9), eaaw2594.
+\item Falk, A., Becker, A., Dohmen, T., Enke, B., Huffman, D., \& Sunde, U. (2018). Global evidence on economic preferences. \textit{Quarterly Journal of Economics}, 133(4), 1645--1692.
+\item Falk, A., Becker, A., Dohmen, T. J., Huffman, D., \& Sunde, U. (2016). The preference survey module: A validated instrument for measuring risk, time, and social preferences. IZA Discussion Paper No.\ 9674.
+\item Nunn, N., \& Puga, D. (2012). Ruggedness: The blessing of bad geography in Africa. \textit{Review of Economics and Statistics}, 94(1), 20--36.
+\item データ:World Bank WDI、V-Dem v16、FAOSTAT、World Values Survey(第5〜7波、Time-Series)、ISSP 2021(ZA8000)・2022(ZA10000)、WALS、Grambank v1.0.3、PHOIBLE、Unicode CLDR 49、D-PLACE(Ethnographic Atlas・SCCS)、NCD-RisC、PIAAC 2023(イングランドの国別報告書の表から)、PISA 2022、Hofstede、OECD生活時間、Correlates of War、Smithsonian Global Volcanism Program、USGS地震カタログ、IBTrACS、Natural Earth、IPIP Big Five。
+\end{itemize}
+
+\end{document}

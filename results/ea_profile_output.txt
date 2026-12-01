@@ -1,0 +1,34 @@
+== 日本(岡山): 変数 51
+                                                      変数                        値の意味     割合  国家社会での割合
+EA044                     Sex differences: metal working              Sex irrelevant  0.001     0.009
+EA055  Age or occupational specialization: metal working                  Industrial  0.002     0.019
+EA005                   Subsistence economy: agriculture                     86-100%  0.017     0.046
+EA030                                Settlement patterns           Complex permanent  0.030     0.110
+EA008                              Domestic organization            Minimal extended  0.038     0.073
+EA033    Jurisdictional hierarchy beyond local community                 Four levels  0.043     0.367
+EA006          Transactions at marriage: prevailing type               Gift exchange  0.068     0.064
+EA054                       Sex differences: agriculture                 Males alone  0.070     0.190
+EA068                     Caste differentiation: primary  Despised occupation groups  0.079     0.129
+EA082                  House construction: shape of roof                 Four slopes  0.082     0.104
+EA066                     Class differentiation: primary      Complex stratification  0.084     0.541
+EA051                           Sex differences: hunting          Activity is absent  0.096     0.267
+EA062        Age or occupational specialization: hunting          Activity is absent  0.097     0.267
+EA028                             Agriculture: intensity         Intensive irrigated  0.113     0.294
+EA013       Transfer of residence at marriage: alternate              Ambi/neo-local  0.117     0.165
+== 沖縄: 変数 51
+                                                    変数                    値の意味     割合  国家社会での割合
+EA067        Class differentiation: secondary features  Complex stratification  0.010     0.028
+EA007         Transactions at marriage: alternate type                   Dowry  0.025     0.110
+EA008                            Domestic organization        Minimal extended  0.038     0.073
+EA043                              Descent: major type                   Mixed  0.051     0.101
+EA006        Transactions at marriage: prevailing type      Token bride-wealth  0.057     0.083
+EA080                  House construction: floor level       Elevated slightly  0.070     0.167
+EA082                House construction: shape of roof             Four slopes  0.082     0.104
+EA051                         Sex differences: hunting      Activity is absent  0.096     0.267
+EA062      Age or occupational specialization: hunting      Activity is absent  0.097     0.267
+EA013     Transfer of residence at marriage: alternate          Ambi/neo-local  0.117     0.165
+EA021                              Cognatic kin groups      Bilateral kindreds  0.122     0.303
+EA014            Marital residence with kin: alternate                Neolocal  0.124     0.193
+EA033  Jurisdictional hierarchy beyond local community              Two levels  0.128     0.000
+EA039               Domestic animals: plow cultivation                 Present  0.135     0.633
+EA054                     Sex differences: agriculture     Equal participation  0.140     0.171

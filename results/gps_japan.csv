@@ -1,0 +1,7 @@
+dataset,indicator,N,JPN,median,rank_top,rank_bottom,top,bottom,p,q_BY6,q_BY49
+GPS,patience,76,0.108412586,-0.09251606,22,55,Sweden,Nicaragua,0.5789473684210527,1.0,1.0
+GPS,risktaking,76,-0.3558383,-0.019576767,71,6,South Africa,Portugal,0.15789473684210525,1.0,1.0
+GPS,posrecip,76,-0.23702188,0.024422033,57,20,Egypt,Mexico,0.5263157894736842,1.0,1.0
+GPS,negrecip,76,0.22034328,0.0039092125,18,59,Croatia,Guatemala,0.47368421052631576,1.0,1.0
+GPS,altruism,76,-0.24104115,-0.0971514,58,19,Bangladesh,Czech Republic,0.5,1.0,1.0
+GPS,trust,76,-0.5187299,-0.08117457,74,3,Egypt,Uganda,0.07894736842105263,1.0,1.0

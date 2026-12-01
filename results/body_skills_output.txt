@@ -1,0 +1,13 @@
+         dataset                indicator   N     JPN  median  rank_top  rank_bottom         top      bottom     p  q_BY_L  q_BY_all
+   NCD-RisC 2024                肥満の割合 Men 200   0.082   0.204       157           44       Nauru    Ethiopia 0.440   1.000       1.0
+   NCD-RisC 2024               低体重の割合 Men 200   0.049   0.027        73          128     Eritrea       Nauru 0.730   1.000       1.0
+   NCD-RisC 2024              肥満の割合 Women 200   0.038   0.266       199            2       Tonga    Viet Nam 0.020   0.509       1.0
+   NCD-RisC 2024             低体重の割合 Women 200   0.166   0.036         9          192     Eritrea       Tonga 0.090   0.657       1.0
+NCD-RisC 身長 2019            19歳の平均身長 Boys 200 172.063 173.546       114           87 Netherlands Timor-Leste 0.870   1.000       1.0
+NCD-RisC 身長 2019           19歳の平均身長 Girls 200 158.504 160.657       146           55 Netherlands   Guatemala 0.550   1.000       1.0
+      PIAAC 2023                 literacy  31 289.000 258.000         2           30     Finland       Chile 0.129   0.657       1.0
+      PIAAC 2023                 numeracy  31 291.000 263.000         2           30     Finland       Chile 0.129   0.657       1.0
+      PIAAC 2023 adaptive_problem_solving  31 276.000 249.000         2           31     Finland       Chile 0.129   0.657       1.0
+BY(全58指標)でq<0.05: 0
+探索的: 高所得国(66か国)の低体重 Men: 日本 0.049 順位 4, 2位 TTO 0.051, 中央値 0.012
+探索的: 高所得国(66か国)の低体重 Women: 日本 0.166 順位 1, 2位 SGP 0.084, 中央値 0.029

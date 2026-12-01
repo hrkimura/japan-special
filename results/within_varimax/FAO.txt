@@ -1,0 +1,28 @@
+==== FAO: 国 145、指標 60
+  平行分析の因子数 8 → 使う因子数 6
+  F1 正: Vegetables(+0.97) / Vegetables, other(+0.94) / Tomatoes and products(+0.62) / Grapes and products (excl wine)(+0.50) / Apples and products(+0.44) / Honey(+0.42)
+  F1 負: Starchy Roots(-0.16) / Pineapples and products(-0.16) / Rice and products(-0.11) / Pelagic Fish(-0.10)
+     得点の高い国: CHN, HRV, ALB, MKD, OMN  低い国: COG, ECU, COD, TCD, HTI
+  F2 正: Aquatic Animals(+0.97) / Crustaceans(+0.69) / Demersal Fish(+0.58) / Freshwater and Diadromous Fish(+0.58) / Pelagic Fish(+0.53) / Rice and products(+0.38)
+  F2 負: Mutton & Goat Meat(-0.20) / Wheat and products(-0.16) / Grapes and products (excl wine)(-0.15) / Pulses(-0.15)
+     得点の高い国: HKG, KOR, PRT, MYS, NOR  低い国: MNG, BOL, AZE, TJK, KGZ
+  F3 正: Rice and products(+0.44) / Cereals - Excluding Beer(+0.40) / Pulses(+0.27) / Pulses, Other and products(+0.27) / Spices(+0.24) / Dates(+0.23)
+  F3 負: Animal fats(-0.83) / Wine(-0.80) / Alcoholic Beverages(-0.76) / Fats, Animals, Raw(-0.72)
+     得点の高い国: MYS, GIN, NER, OMN, CHN  低い国: BEL, DNK, AUT, PRT, EST
+  F4 正: Fruits - Excluding Wine(+0.88) / Fruits, other(+0.66) / Pineapples and products(+0.53) / Oilcrops(+0.43) / Oranges, Mandarines(+0.38) / Lemons, Limes and products(+0.35)
+  F4 負: Cereals - Excluding Beer(-0.24) / Mutton & Goat Meat(-0.17) / Rice and products(-0.15) / Sweeteners, Other(-0.14)
+     得点の高い国: DOM, PNG, GRC, MWI, UGA  低い国: MNG, GMB, MRT, DJI, TGO
+  F5 正: Poultry Meat(+0.82) / Meat(+0.75) / Sugar & Sweeteners(+0.60) / Sugar (Raw Equivalent)(+0.56) / Bovine Meat(+0.56) / Eggs(+0.49)
+  F5 負: Starchy Roots(-0.37) / Rice and products(-0.26) / Pulses(-0.24) / Pulses, Other and products(-0.22)
+     得点の高い国: ISR, ARG, USA, MNG, BOL  低い国: KHM, UGA, NER, MLI, COD
+  F6 正: Sweeteners, Other(+0.32) / Offals(+0.32) / Beverages, Alcoholic(+0.28) / Meat, Other(+0.28) / Freshwater and Diadromous Fish(+0.21) / Alcoholic Beverages(+0.19)
+  F6 負: Tomatoes and products(-0.53) / Olive Oil(-0.43) / Wheat and products(-0.40) / Olives (including preserved)(-0.40)
+     得点の高い国: MNG, CHN, LAO, VNM, HRV  低い国: TUR, TUN, LBY, SAU, ESP
+  正規性 F1: Shapiro p=3.67e-10、歪度 +1.49、尖度 +2.31
+  正規性 F2: Shapiro p=3.86e-09、歪度 +1.36、尖度 +1.98
+  正規性 F3: Shapiro p=1.33e-09、歪度 -1.16、尖度 +0.54
+  正規性 F4: Shapiro p=7.44e-10、歪度 +1.96、尖度 +7.74
+  正規性 F5: Shapiro p=0.0047、歪度 +0.45、尖度 -0.42
+  正規性 F6: Shapiro p=0.00634、歪度 +0.13、尖度 +1.69
+  順序: F3 → F5 → F2 → F6 → F1 → F4
+  確かな辺: 0本

@@ -1,0 +1,8 @@
+cause,effect,p_min,p_max,coef
+under_Men,obese_Men,0.495,0.54,0.0
+obese_Men,under_Men,0.46,0.505,-0.6167753033357971
+under_Women,under_Men,0.691,0.716,0.7249547831705544
+obese_Men,obese_Women,0.647,0.685,0.5350811042380196
+under_Men,obese_Women,0.47,0.501,0.0
+under_Women,obese_Women,0.827,0.853,-0.28622066905580995
+obese_Men,under_Women,0.482,0.533,-0.6799998151573583

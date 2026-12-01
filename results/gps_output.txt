@@ -1,0 +1,10 @@
+J1 マハラノビス距離(1国除外): 国数=76, 日本の順位=21, p=0.276, 上位5: Bangladesh, Hungary, South Korea, South Africa, Czech Republic
+比較: 二乗平均の平方根: 国数=76, 日本の順位=31, p=0.408, 上位5: South Africa, Mexico, Egypt, Saudi Arabia, Czech Republic
+日本のz値: {'patience': 0.30000001192092896, 'risktaking': -1.2200000286102295, 'posrecip': -0.6000000238418579, 'negrecip': 0.75, 'altruism': -0.5899999737739563, 'trust': -1.7899999618530273}
+dataset  indicator  N    JPN  median  rank_top  rank_bottom          top         bottom     p  q_BY6  q_BY49
+    GPS   patience 76  0.108  -0.093        22           55       Sweden      Nicaragua 0.579    1.0     1.0
+    GPS risktaking 76 -0.356  -0.020        71            6 South Africa       Portugal 0.158    1.0     1.0
+    GPS   posrecip 76 -0.237   0.024        57           20        Egypt         Mexico 0.526    1.0     1.0
+    GPS   negrecip 76  0.220   0.004        18           59      Croatia      Guatemala 0.474    1.0     1.0
+    GPS   altruism 76 -0.241  -0.097        58           19   Bangladesh Czech Republic 0.500    1.0     1.0
+    GPS      trust 76 -0.519  -0.081        74            3        Egypt         Uganda 0.079    1.0     1.0

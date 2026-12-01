@@ -1,0 +1,98 @@
+データ,方法,1位,単位の数,日本の順位
+WDI,上下の数%に入る割合,"Somalia, Fed. Rep. (SOM)",158,20
+WDI,単独1位・最下位の割合,Qatar (QAT),158,18
+WDI,PCA 主成分空間での距離,Qatar (QAT),154,70
+WDI,PCA 直交距離,Timor-Leste (TLS),154,70
+WDI,カーネルPCA 再構成誤差,Singapore (SGP),154,76
+WDI,LOF,Cyprus (CYP),154,26
+WDI,LiNGAM 外生的な誤差,Qatar (QAT),156,37
+WDI,マハラノビス距離,United Arab Emirates (ARE),156,18
+V-Dem,上下の数%に入る割合,"Korea, Democratic People’s Republic of (PRK)",179,41
+V-Dem,単独1位・最下位の割合,"Korea, Democratic People’s Republic of (PRK)",179,122
+V-Dem,PCA 主成分空間での距離,Qatar (QAT),159,77
+V-Dem,PCA 直交距離,Niger (NER),159,156
+V-Dem,カーネルPCA 再構成誤差,Switzerland (CHE),159,142
+V-Dem,LOF,Niger (NER),159,158
+V-Dem,LiNGAM 外生的な誤差,Eswatini (SWZ),156,63
+V-Dem,マハラノビス距離,Eswatini (SWZ),156,65
+FAO,単独1位・最下位の割合,Democratic Republic of the Congo (Democratic Republic of the Congo),182,182
+FAO,上下の数%に入る割合,Democratic Republic of the Congo (Democratic Republic of the Congo),182,86
+FAO,PCA 主成分空間での距離,"Hong Kong SAR, China (HKG)",145,30
+FAO,PCA 直交距離,Mongolia (MNG),145,80
+FAO,カーネルPCA 再構成誤差,Mongolia (MNG),145,69
+FAO,LOF,Mongolia (MNG),145,34
+FAO,LiNGAM 外生的な誤差,Dominican Republic (DOM),145,39
+FAO,マハラノビス距離,Dominican Republic (DOM),145,39
+WVS第7波,単独1位・最下位の割合,Viet Nam (VNM),66,6
+WVS第7波,平均の隔たり,"Egypt, Arab Republic of (EGY)",66,12
+WVS第7波,上下の数%に入る割合,"Egypt, Arab Republic of (EGY)",66,5
+WVS第7波,PCA 主成分空間での距離,Viet Nam (VNM),66,43
+WVS第7波,PCA 直交距離,Myanmar (MMR),66,3
+WVS第7波,カーネルPCA 再構成誤差,Myanmar (MMR),66,8
+WVS第7波,LOF,Viet Nam (VNM),66,3
+WVS第7波,LiNGAM 外生的な誤差,"Egypt, Arab Republic of (EGY)",61,18
+WVS第7波,マハラノビス距離,"Egypt, Arab Republic of (EGY)",61,15
+ISSP 2021,単独1位・最下位の割合,TW (TW),30,2
+ISSP 2021,上下の数%に入る割合,TW (TW),30,2
+ISSP 2021,平均の隔たり,TW (TW),30,5
+ISSP 2021,PCA 主成分空間での距離,TW (TW),30,18
+ISSP 2021,PCA 直交距離,Japan (JP),30,1
+ISSP 2021,カーネルPCA 再構成誤差,TW (TW),30,4
+ISSP 2021,LOF,Japan (JP),30,1
+ISSP 2021,マハラノビス距離,TW (TW),30,3
+ISSP 2021,LiNGAM 外生的な誤差,TW (TW),30,3
+ISSP 2022,上下の数%に入る割合,India (IN),32,16
+ISSP 2022,単独1位・最下位の割合,India (IN),32,10
+ISSP 2022,平均の隔たり,India (IN),32,16
+ISSP 2022,PCA 主成分空間での距離,India (IN),32,22
+ISSP 2022,PCA 直交距離,India (IN),32,4
+ISSP 2022,カーネルPCA 再構成誤差,India (IN),32,7
+ISSP 2022,LOF,TW (TW),32,3
+ISSP 2022,マハラノビス距離,India (IN),32,8
+ISSP 2022,LiNGAM 外生的な誤差,India (IN),32,11
+GPS,単独1位・最下位の割合,"Egypt, Arab Republic of (EGY)",76,76
+GPS,PCA 主成分空間での距離,Hungary (HUN),76,15
+GPS,PCA 直交距離,Bangladesh (BGD),76,51
+GPS,カーネルPCA 再構成誤差,South Africa (ZAF),76,19
+GPS,LOF,Hungary (HUN),76,21
+GPS,LiNGAM 外生的な誤差,South Africa (ZAF),76,35
+GPS,マハラノビス距離,Bangladesh (BGD),76,21
+WALS,平均の不一致率,Kisi (kis),321,179
+WALS,PCA 主成分空間での距離,Wintu (win),321,117
+WALS,PCA 直交距離,Doyayo (doy),321,298
+WALS,カーネルPCA 再構成誤差,Kisi (kis),321,297
+WALS,LOF,Nivkh (niv),321,23
+WALS,値の珍しさ,Tiipay (Jamul) (tja),321,190
+Grambank,PCA 主成分空間での距離,Northern Tosk Albanian (tosk1239),1475,599
+Grambank,PCA 直交距離,Kwaza (kwaz1243),1475,936
+Grambank,カーネルPCA 再構成誤差,Taulil (taul1251),1475,911
+Grambank,LOF,Yurok (yuro1248),1475,1140
+Grambank,値の珍しさ,Tariana (tari1256),1475,484
+Ethnographic Atlas,平均の不一致率,Tuareg Ahaggar (Cc9),939,12
+Ethnographic Atlas,PCA 主成分空間での距離,Comox (Nb14),939,84
+Ethnographic Atlas,PCA 直交距離,Tuareg Ahaggar (Cc9),939,123
+Ethnographic Atlas,カーネルPCA 再構成誤差,Tuareg Ahaggar (Cc9),939,46
+Ethnographic Atlas,LOF,Nabesna (Na1),939,77
+Ethnographic Atlas,値の珍しさ,Punjabi (Ea13),939,48
+SCCS,平均の不一致率,Tuareg Ahaggar (SCCS41),182,11
+SCCS,PCA 主成分空間での距離,Javanese (SCCS83),182,3
+SCCS,PCA 直交距離,Tuareg Ahaggar (SCCS41),182,61
+SCCS,カーネルPCA 再構成誤差,Tuareg Ahaggar (SCCS41),182,11
+SCCS,LOF,Tuareg Ahaggar (SCCS41),182,34
+SCCS,値の珍しさ,Blin (SCCS38),183,66
+統合A,単独1位・最下位の割合,Afghanistan (AFG),155,36
+統合A,上下の数%に入る割合,Afghanistan (AFG),155,22
+統合A,PCA 主成分空間での距離,Lesotho (LSO),155,10
+統合A,PCA 直交距離,Mongolia (MNG),155,92
+統合A,カーネルPCA 再構成誤差,Mongolia (MNG),155,81
+統合A,LOF,Mongolia (MNG),155,25
+統合A,LiNGAM 外生的な誤差,Lesotho (LSO),155,4
+統合A,マハラノビス距離,Lesotho (LSO),155,4
+統合B,単独1位・最下位の割合,Myanmar (MMR),60,6
+統合B,上下の数%に入る割合,Myanmar (MMR),60,6
+統合B,PCA 主成分空間での距離,Tajikistan (TJK),60,7
+統合B,PCA 直交距離,Mongolia (MNG),60,21
+統合B,カーネルPCA 再構成誤差,Mongolia (MNG),60,18
+統合B,LOF,Korea (KOR),60,4
+統合B,LiNGAM 外生的な誤差,Ethiopia (ETH),60,4
+統合B,マハラノビス距離,Ethiopia (ETH),60,3

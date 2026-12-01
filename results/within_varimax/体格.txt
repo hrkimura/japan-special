@@ -1,0 +1,15 @@
+==== 体格: 国 158、指標 4
+  因子分析なし(変数をそのまま使う)
+  正規性 obese_Men: Shapiro p=1.32e-05、歪度 +0.15、尖度 -1.14
+  正規性 under_Men: Shapiro p=9.25e-13、歪度 +1.49、尖度 +2.84
+  正規性 obese_Women: Shapiro p=0.0097、歪度 +0.34、尖度 -0.63
+  正規性 under_Women: Shapiro p=2.03e-14、歪度 +2.36、尖度 +8.30
+  順序: obese_Men → under_Women → obese_Women → under_Men
+  under_Women → obese_Women: 出現確率 0.827〜0.853 係数 -0.29 確か
+  under_Women → under_Men: 出現確率 0.691〜0.716 係数 +0.72 
+  obese_Men → obese_Women: 出現確率 0.647〜0.685 係数 +0.54 
+  under_Men → obese_Men: 出現確率 0.495〜0.540 係数 +0.00 
+  obese_Men → under_Women: 出現確率 0.482〜0.533 係数 -0.68 
+  under_Men → obese_Women: 出現確率 0.470〜0.501 係数 +0.00 
+  obese_Men → under_Men: 出現確率 0.460〜0.505 係数 -0.62 
+  確かな辺: 1本

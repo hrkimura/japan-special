@@ -1,0 +1,28 @@
+国数 61 日本あり True
+因果の順序: religion → fight_yes → trust → authority_good → aged65 → fertility → life_exp → log_gdp
+係数(行=結果, 列=原因, |b|>0.1):
+  life_exp → log_gdp: +0.30
+  fertility → log_gdp: -0.25
+  aged65 → log_gdp: +0.18
+  trust → log_gdp: +0.18
+  fight_yes → log_gdp: -0.16
+  fertility → life_exp: -0.78
+  trust → life_exp: +0.16
+  aged65 → fertility: -0.75
+  religion → aged65: -0.44
+  fight_yes → aged65: -0.41
+  religion → trust: -0.97
+  fight_yes → trust: +0.21
+  religion → authority_good: +0.55
+  religion → fight_yes: +0.61
+ブートストラップで出現確率0.5以上の辺:
+  aged65 → log_gdp: 0.57
+  religion → log_gdp: 0.50
+  fertility → life_exp: 0.55
+  religion → aged65: 0.65
+  fight_yes → aged65: 0.59
+  religion → trust: 0.74
+  religion → fight_yes: 0.58
+主要検定: 外生的な誤差のスコア 日本 1.87、3/61、p=0.049  上位: NGA:2.32, CHN:2.27, JPN:1.87, PRI:1.79, GRC:1.61, MAC:1.55
+比較: 単純な距離 日本 2.08、2/61、p=0.033
+日本の外生的な誤差(標準化): {'log_gdp': -2.03, 'life_exp': 1.05, 'fertility': 1.77, 'aged65': 1.42, 'religion': -1.59, 'trust': -0.68, 'authority_good': -2.56, 'fight_yes': -2.84}

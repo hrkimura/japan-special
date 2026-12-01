@@ -1,0 +1,11 @@
+  日本の欠損: 25 / 1025
+==== 層A: 国 155
+  各方法での日本の順位: SD 10, OD 92, LOF 25, KPCA 81, LiNGAM 4
+  mean: 日本の値 0.274、順位 28/155、p=0.181  上位: CHE, LSO, HKG, NER, TJK, CHN
+  min: 日本の値 0.026、順位 12/155、p=0.077  上位: LSO, MNG, HKG, QAT, PNG, SGP
+  日本の欠損: 29 / 1883
+==== 層B: 国 60
+  各方法での日本の順位: SD 7, OD 21, LOF 4, KPCA 18, LiNGAM 4
+  mean: 日本の値 0.180、順位 8/60、p=0.133  上位: TJK, ETH, HKG, MMR, NLD, LBY
+  min: 日本の値 0.067、順位 11/60、p=0.183  上位: ETH, KOR, TJK, MNG, NLD, HKG
+主の2検定のHolm補正: 層A p=0.181 → 0.267, 層B p=0.133 → 0.267

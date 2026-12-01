@@ -1,0 +1,102 @@
+ind,name,N,rank_top,rank_bottom,JPN,median,p,q_BY
+"Fish, Body Oil","Fish, Body Oil",151,3,149,0.32,0.0,0.039735099337748346,1.0
+Aquatic Plants,Aquatic Plants,176,4,173,0.92,0.0,0.045454545454545456,1.0
+"Aquatic Products, Other","Aquatic Products, Other",176,4,173,0.92,0.0,0.045454545454545456,1.0
+Soyabeans,Soyabeans,182,5,178,7.95,0.1,0.054945054945054944,1.0
+Rape and Mustard Oil,Rape and Mustard Oil,151,9,143,5.4,0.04,0.11920529801324503,1.0
+Cephalopods,Cephalopods,179,12,168,2.49,0.07,0.1340782122905028,1.0
+Crustaceans,Crustaceans,182,13,171,6.39,0.475,0.14285714285714285,1.0
+"Beverages, Alcoholic","Beverages, Alcoholic",182,13,170,8.92,2.085,0.14285714285714285,1.0
+Eggs,Eggs,182,14,169,19.05,8.055,0.15384615384615385,1.0
+"Molluscs, Other","Molluscs, Other",181,14,168,4.68,0.17,0.15469613259668508,1.0
+Aquatic Animals,Aquatic Animals,182,19,164,41.9,15.385,0.2087912087912088,1.0
+"Aquatic Animals, Other","Aquatic Animals, Other",160,17,145,0.13,0.01,0.2125,1.0
+Tea (including mate),Tea (including mate),182,21,162,2.82,0.345,0.23076923076923078,1.0
+"Marine Fish, Other","Marine Fish, Other",178,22,157,4.73,0.55,0.24719101123595505,1.0
+Mutton & Goat Meat,Mutton & Goat Meat,182,161,23,0.18,1.435,0.25274725274725274,1.0
+Pulses,Pulses,182,158,25,1.23,4.1899999999999995,0.27472527472527475,1.0
+Demersal Fish,Demersal Fish,181,26,156,6.48,1.79,0.287292817679558,1.0
+Fruits - Excluding Wine,Fruits - Excluding Wine,182,156,27,39.72,84.515,0.2967032967032967,1.0
+"Beverages, Fermented","Beverages, Fermented",181,27,155,5.38,0.24,0.2983425414364641,1.0
+Sesame seed,Sesame seed,148,23,127,0.57,0.07,0.3108108108108108,1.0
+"Fruits, other","Fruits, other",182,152,31,10.27,22.475,0.34065934065934067,1.0
+Sunflowerseed Oil,Sunflowerseed Oil,178,148,31,0.1,1.185,0.34831460674157305,1.0
+Freshwater and Diadromous Fish,Freshwater and Diadromous Fish,182,36,147,5.6,2.16,0.3956043956043956,1.0
+Rice and products,Rice and products,182,36,147,87.15,24.490000000000002,0.3956043956043956,1.0
+Starchy Roots,Starchy Roots,182,146,37,29.6,52.365,0.4065934065934066,1.0
+Pelagic Fish,Pelagic Fish,182,38,145,11.39,4.18,0.4175824175824176,1.0
+"Pulses, Other and products","Pulses, Other and products",182,144,39,0.32,1.525,0.42857142857142855,1.0
+Maize Germ Oil,Maize Germ Oil,169,37,134,0.56,0.03,0.4378698224852071,1.0
+Sugar (Raw Equivalent),Sugar (Raw Equivalent),182,141,42,15.57,25.104999999999997,0.46153846153846156,1.0
+Maize and products,Maize and products,179,42,138,28.88,9.38,0.4692737430167598,1.0
+Cream,Cream,165,165,39,0.0,0.12,0.4727272727272727,1.0
+Coconuts - Incl Copra,Coconuts - Incl Copra,181,141,43,0.18,0.7,0.47513812154696133,1.0
+"Lemons, Limes and products","Lemons, Limes and products",182,136,47,0.41,1.87,0.5164835164835165,1.0
+"Oilcrops Oil, Other","Oilcrops Oil, Other",182,48,136,2.91,1.27,0.5274725274725275,1.0
+Soyabean Oil,Soyabean Oil,181,50,132,3.49,1.37,0.5524861878453039,1.0
+"Citrus, Other","Citrus, Other",181,50,132,0.59,0.08,0.5524861878453039,1.0
+Cassava and products,Cassava and products,148,110,41,0.02,1.255,0.5540540540540541,1.0
+Sweet potatoes,Sweet potatoes,165,46,121,4.12,0.82,0.5575757575757576,1.0
+"Meat, Other","Meat, Other",182,135,51,0.12,0.505,0.5604395604395604,1.0
+Palm Oil,Palm Oil,133,96,38,0.83,2.4,0.5714285714285714,1.0
+Pigmeat,Pigmeat,181,52,130,22.4,10.89,0.574585635359116,1.0
+"Sweeteners, Other","Sweeteners, Other",182,54,129,20.59,8.57,0.5934065934065934,1.0
+Yams,Yams,117,36,82,1.13,0.1,0.6153846153846154,1.0
+Oilcrops,Oilcrops,182,57,126,10.79,7.385,0.6263736263736264,1.0
+Plantains,Plantains,157,111,50,0.01,0.4,0.6369426751592356,1.0
+Coconut Oil,Coconut Oil,145,47,101,0.25,0.12,0.6482758620689655,1.0
+"Spices, Other","Spices, Other",182,59,124,0.86,0.41,0.6483516483516484,1.0
+"Roots, Other","Roots, Other",174,58,117,1.35,0.165,0.6666666666666666,1.0
+Barley and products,Barley and products,180,60,121,0.72,0.165,0.6666666666666666,1.0
+"Oranges, Mandarines","Oranges, Mandarines",182,120,63,6.6,10.88,0.6923076923076923,1.0
+Grapefruit and products,Grapefruit and products,181,63,119,0.78,0.38,0.6961325966850829,1.0
+Peas,Peas,177,119,64,0.11,0.35,0.7231638418079096,1.0
+Cereals - Excluding Beer,Cereals - Excluding Beer,182,66,117,167.68,151.005,0.7252747252747253,1.0
+Honey,Honey,181,66,117,0.39,0.2,0.7292817679558011,1.0
+Wheat and products,Wheat and products,182,116,67,49.51,70.71000000000001,0.7362637362637363,1.0
+Cocoa Beans and products,Cocoa Beans and products,182,67,116,1.38,0.89,0.7362637362637363,1.0
+Dates,Dates,180,124,67,0.02,0.10500000000000001,0.7444444444444445,1.0
+Olive Oil,Olive Oil,182,68,115,0.35,0.12,0.7472527472527473,1.0
+Onions,Onions,175,66,110,10.27,7.82,0.7542857142857143,1.0
+Groundnut Oil,Groundnut Oil,172,172,65,0.0,0.03,0.7558139534883721,1.0
+Vegetable Oils,Vegetable Oils,182,69,114,14.16,11.955,0.7582417582417582,1.0
+Beer,Beer,181,113,69,13.46,24.42,0.7624309392265194,1.0
+Poultry Meat,Poultry Meat,182,70,113,29.18,23.08,0.7692307692307693,1.0
+Animal fats,Animal fats,182,113,70,1.72,2.5549999999999997,0.7692307692307693,1.0
+Treenuts,Treenuts,182,70,113,5.79,2.35,0.7692307692307693,1.0
+Nuts and products,Nuts and products,182,70,113,5.79,2.35,0.7692307692307693,1.0
+Bananas,Bananas,180,111,70,6.98,8.45,0.7777777777777778,1.0
+Milk - Excluding Butter,Milk - Excluding Butter,182,112,71,58.44,97.96000000000001,0.7802197802197802,1.0
+"Cereals, other","Cereals, other",182,72,111,0.9,0.495,0.7912087912087912,1.0
+Rape and Mustardseed,Rape and Mustardseed,181,72,112,0.2,0.1,0.7955801104972375,1.0
+"Vegetables, other","Vegetables, other",182,73,110,86.1,68.73,0.8021978021978022,1.0
+Miscellaneous,Miscellaneous,169,102,68,2.35,3.33,0.8047337278106509,1.0
+Apples and products,Apples and products,182,75,108,9.15,6.735,0.8241758241758241,1.0
+Stimulants,Stimulants,182,75,108,8.01,5.109999999999999,0.8241758241758241,1.0
+Wine,Wine,182,76,107,2.38,1.2650000000000001,0.8351648351648352,1.0
+Olives (including preserved),Olives (including preserved),182,119,77,0.03,0.16,0.8461538461538461,1.0
+Potatoes and products,Potatoes and products,182,106,77,22.99,27.58,0.8461538461538461,1.0
+Spices,Spices,182,77,106,1.07,0.855,0.8461538461538461,1.0
+Alcoholic Beverages,Alcoholic Beverages,182,105,78,30.15,37.545,0.8571428571428571,1.0
+Coffee and products,Coffee and products,182,79,104,3.81,2.6900000000000004,0.8681318681318682,1.0
+"Fats, Animals, Raw","Fats, Animals, Raw",182,103,80,0.65,1.045,0.8791208791208791,1.0
+Vegetables,Vegetables,182,81,102,115.47,108.14,0.8901098901098901,1.0
+Oats,Oats,181,82,101,0.46,0.33,0.9060773480662984,1.0
+Sugar & Sweeteners,Sugar & Sweeteners,182,100,83,36.62,38.87,0.9120879120879121,1.0
+Pepper,Pepper,182,84,107,0.08,0.07,0.9230769230769231,1.0
+Pimento,Pimento,181,84,100,0.13,0.11,0.9281767955801105,1.0
+Sunflower seed,Sunflower seed,109,63,51,0.02,0.03,0.9357798165137615,1.0
+Meat,Meat,182,87,96,60.81,57.775000000000006,0.9560439560439561,1.0
+"Butter, Ghee","Butter, Ghee",182,95,88,0.75,0.79,0.967032967032967,1.0
+Beans,Beans,178,92,87,0.8,0.82,0.9775280898876404,1.0
+Tomatoes and products,Tomatoes and products,182,94,89,19.11,20.19,0.978021978021978,1.0
+Groundnuts,Groundnuts,182,94,89,1.86,1.9699999999999998,0.978021978021978,1.0
+Pineapples and products,Pineapples and products,182,89,95,2.88,2.59,0.978021978021978,1.0
+"Offals, Edible","Offals, Edible",182,93,90,2.33,2.3899999999999997,0.989010989010989,1.0
+Offals,Offals,182,93,90,2.33,2.3899999999999997,0.989010989010989,1.0
+Bovine Meat,Bovine Meat,182,90,93,8.93,8.65,0.989010989010989,1.0
+"Oilcrops, Other","Oilcrops, Other",171,171,98,0.0,0.0,1.0,1.0
+Rye and products,Rye and products,136,136,72,0.0,0.0,1.0,1.0
+Grapes and products (excl wine),Grapes and products (excl wine),182,91,92,2.03,2.0199999999999996,1.0,1.0
+"Fish, Liver Oil","Fish, Liver Oil",137,137,128,0.0,0.0,1.0,1.0
+Cloves,Cloves,175,175,101,0.0,0.0,1.0,1.0

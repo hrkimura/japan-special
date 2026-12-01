@@ -1,0 +1,10 @@
+# 元データと論文の全文は再配布できないものを含む(WVS・ISSP・GPSの利用条件、論文の著作権)
+data/
+papers/
+
+__pycache__/
+.pytest_cache/
+mutants/
+*.aux
+*.log
+*.out
