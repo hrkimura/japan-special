@@ -11,6 +11,7 @@ def test_outcomes_from_levels():
                       "emp": [5.0], "avh": [2.0]})
     o = outcomes_from_levels(d)
     assert np.isclose(o["Y/N"][0], np.log(25)) and np.isclose(o["Y/WA"][0], np.log(50))
+    assert np.isclose(o["H/E"][0], np.log(2)) and np.isclose(o["Y/E"][0], np.log(20))
     assert np.isclose(o["Y/H"][0], np.log(10)) and o["year"].dtype.kind == "i" and o["countrycode"][0] == "A"
 
 

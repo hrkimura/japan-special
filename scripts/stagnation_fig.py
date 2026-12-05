@@ -89,3 +89,26 @@ def crisis_main():
 if __name__ == "__main__":
     main()
     crisis_main()
+
+
+def plot_hours(gaps, path, methods=("SCM", "dSCM", "ASCM", "SDID")):
+    labels = {"H/E": "就業者1人あたりの労働時間", "Y/E": "就業者あたり", "Y/H": "総労働時間あたり"}
+    fig, axes = plt.subplots(1, 3, figsize=(10, 3.4), sharey=True)
+    for ax, outcome in zip(axes, ("H/E", "Y/E", "Y/H")):
+        h = gaps[gaps.outcome == outcome]
+        for u, d in h[(h.method == "SCM") & (h.unit != "JPN")].groupby("unit"):
+            ax.plot(d.year, d.gap, color="#c8c8c8", lw=0.8, zorder=1)
+        for m in methods:
+            d = h[(h.method == m) & (h.unit == "JPN")]
+            ax.plot(d.year, d.gap, color=COLORS[m], lw=2, label=m, zorder=3)
+        ax.axhline(0, color="#7a7a7a", lw=0.8)
+        ax.axvline(1988.5, color="#7a7a7a", lw=0.8, ls="--")
+        ax.set_title(labels[outcome])
+        ax.set_xlabel("年")
+        ax.grid(axis="y", color="#ececec", lw=0.6)
+    axes[0].set_ylabel("日本 − 合成日本(対数)")
+    axes[0].plot([], [], color="#c8c8c8", lw=0.8, label="ドナー国の置換(SCM)")
+    axes[0].legend(frameon=False, fontsize=8, loc="lower left")
+    fig.tight_layout()
+    fig.savefig(path, dpi=200)
+    plt.close(fig)

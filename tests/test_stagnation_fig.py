@@ -43,3 +43,13 @@ def test_plot_crisis_paths_draws_japan_once(tmp_path, monkeypatch):
     lp = pd.DataFrame({"h": range(11), "beta": np.zeros(11)})
     plot_crisis_paths(lny, [("A", 1990), ("JPN", 1997)], lp, tmp_path / "c.png")
     assert labels.count("日本(1997年を危機とする)") == 2
+
+
+def test_plot_hours_writes_png(tmp_path):
+    from scripts.stagnation_fig import plot_hours
+    rows = [{"unit": u, "year": y, "gap": 0.01 * (y - 1989), "outcome": o, "method": m}
+            for o in ("H/E", "Y/E", "Y/H") for m in ("SCM", "dSCM", "ASCM", "SDID") for u in ("JPN", "A")
+            for y in range(1970, 2020)]
+    p = tmp_path / "h.png"
+    plot_hours(pd.DataFrame(rows), p)
+    assert p.exists() and p.stat().st_size > 10000

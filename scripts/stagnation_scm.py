@@ -43,6 +43,8 @@ def outcomes_from_levels(d):
     o["Y/N"] = np.log(d["rgdpna"] / d["pop"])
     o["Y/WA"] = np.log(d["rgdpna"] / d["wa"])
     o["Y/H"] = np.log(d["rgdpna"] / (d["emp"] * d["avh"]))
+    o["H/E"] = np.log(d["avh"])
+    o["Y/E"] = np.log(d["rgdpna"] / d["emp"])
     return o
 
 
