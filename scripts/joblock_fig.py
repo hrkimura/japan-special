@@ -31,18 +31,39 @@ def bars(ax, s, title, xlabel):
     ax.set_axisbelow(True)
 
 
-def fig_dissat(d):
+LABEL_OFFSET = {"US": (-5, 3), "FI": (5, -1), "LV": (2, 7), "CZ": (-5, -2), "RU": (-5, -9), "PL": (5, -1),
+                "HU": (-5, -9), "CN": (5, -4)}
+
+
+def dissat_search_table(d, min_n=30):
     t = country_table(d, ["dissat"])
     dis = country_table(d[d.dissat == 1], ["search"])
-    dis = dis[dis.n >= 30]
-    fig, (a, b) = plt.subplots(1, 2, figsize=(9, 7), gridspec_kw={"width_ratios": [1, 1]})
-    bars(a, t.dissat, f"仕事に不満な人の割合({len(t)}か国)", "%")
-    bars(b, dis.search, f"不満な人のうち、1年以内に転職先を\n探しそうな人の割合(不満な人が30人以上の{len(dis)}か国)", "%")
-    fig.suptitle("日本は不満な人が最も多く、不満な人が最も転職先を探さない", fontsize=11)
-    fig.text(0.01, 0.005, "ISSP 2015、20〜64歳の被雇用者、重み付き。不満 = 「少し不満」〜「まったく不満」。",
-             fontsize=7.5, color="#666666")
-    fig.tight_layout(rect=(0, 0.02, 1, 1))
+    return t[["dissat"]].join(dis[["search", "n"]], how="inner").query("n >= @min_n")
+
+
+def fig_dissat(d):
+    t = dissat_search_table(d)
+    rho = t.dissat.corr(t.search, method="spearman")
+    fig, ax = plt.subplots(figsize=(7, 5))
+    oth = t.drop("JP")
+    ax.scatter(oth.dissat * 100, oth.search * 100, s=36, color=GRAY, edgecolor="white", lw=1, zorder=2)
+    ax.scatter(t.loc["JP", "dissat"] * 100, t.loc["JP", "search"] * 100, s=60, color=JP_C,
+               edgecolor="white", lw=1, zorder=3)
+    for c, r in t.iterrows():
+        ax.annotate(NAMES[c], (r.dissat * 100, r.search * 100), xytext=LABEL_OFFSET.get(c, (4, 3)),
+                    textcoords="offset points", ha="right" if LABEL_OFFSET.get(c, (4, 3))[0] < 0 else "left",
+                    fontsize=7.5 if c != "JP" else 9, color="#555555" if c != "JP" else JP_C)
+    ax.set_xlabel("仕事に不満な人の割合(%)")
+    ax.set_ylabel("不満な人のうち、1年以内に転職先を探しそうな人の割合(%)")
+    ax.set_xlim(0, 30)
+    ax.grid(color="#ececec", lw=0.6)
+    ax.set_axisbelow(True)
+    ax.set_title("日本は不満な人が最も多く、不満な人が最も転職先を探さない", fontsize=10)
+    fig.text(0.01, 0.005, f"ISSP 2015、20〜64歳の被雇用者、重み付き。不満な人が30人以上の{len(t)}か国。"
+             f"不満 = 「少し不満」〜「まったく不満」。順位相関 {rho:.2f}。", fontsize=7, color="#666666")
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.savefig(OUT / "note_dissat_search.png", dpi=200)
+    return t, rho
 
 
 def cell_stats(d, reps=500):
@@ -85,7 +106,37 @@ def fig_cells(d):
     fig.savefig(OUT / "note_effort_cells.png", dpi=200)
 
 
+def fig_cause():
+    c = pd.read_csv(OUT / "cause_oaxaca.csv", index_col=0)
+    a = c[c.model == "A"]
+    blocks = [("中身", "仕事の中身\n(面白さ、役に立つ等)"), ("人間関係", "職場の人間関係"), ("報酬", "報酬\n(安定・収入・昇進)"),
+              ("負担", "負担\n(ストレス、休みにくさ等)"), ("裁量", "時間の裁量"), ("属性", "年齢・性別・学歴等"),
+              ("share", "合計")]
+    fig, ax = plt.subplots(figsize=(7.5, 4.2))
+    for k, (ref, col, lab, off) in enumerate([("1", "#257de0", "他国の傾きで計算", -0.18),
+                                              ("2", JP_C, "日本の傾きで計算", 0.18)]):
+        y = [i + off for i in range(len(blocks))]
+        est = [a.loc[b + ref, "est"] * 100 for b, _ in blocks]
+        lo = [a.loc[b + ref, "lo"] * 100 for b, _ in blocks]
+        hi = [a.loc[b + ref, "hi"] * 100 for b, _ in blocks]
+        ax.barh(y, est, height=0.34, color=col, label=lab)
+        ax.errorbar(est, y, xerr=[[e - l for e, l in zip(est, lo)], [h - e for e, h in zip(est, hi)]],
+                    fmt="none", ecolor="#444444", lw=1, capsize=2)
+    ax.set_yticks(range(len(blocks)), [l for _, l in blocks], fontsize=8.5)
+    ax.invert_yaxis()
+    ax.axvline(0, color="#7a7a7a", lw=0.8)
+    ax.set_xlabel("日本の不満な人の多さ(他国との差)のうち、説明できる割合(%)")
+    ax.legend(loc="upper right", frameon=False, fontsize=8)
+    ax.grid(axis="x", color="#ececec", lw=0.6)
+    ax.set_axisbelow(True)
+    ax.set_title("日本の不満の多さの半分〜全部を、主に仕事の中身と職場の人間関係で説明できる", fontsize=10)
+    fig.text(0.01, 0.005, "ISSP 2015、20〜64歳の被雇用者。仕事の条件は本人の評価。横線は95%区間。", fontsize=7, color="#666666")
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    fig.savefig(OUT / "note_cause.png", dpi=200)
+
+
 if __name__ == "__main__":
     data = load()
-    fig_dissat(data)
+    tab, rho = fig_dissat(data)
+    print(tab.round(3).sort_values("dissat"), f"順位相関 {rho:.3f}")
     fig_cells(data)
