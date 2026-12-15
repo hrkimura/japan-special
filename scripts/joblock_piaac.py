@@ -166,6 +166,53 @@ def main(reps=300):
     print("\n".join(lines))
 
 
+def work_group(d):
+    """大企業・無期 / 中小企業・無期 / 有期。"""
+    g = pd.Series(np.nan, index=d.index, dtype=object)
+    perm = d.fixed_term == 0
+    g[perm & (d.D2_Q07a >= 4)] = "大企業・無期"
+    g[perm & (d.D2_Q07a <= 3)] = "中小企業・無期"
+    g[d.fixed_term == 1] = "有期"
+    return g
+
+
+def excess_by_group(d, group, jp, others, y="dissat"):
+    """群ごとの (日本の割合, 比較群の割合, 差)。比較群は群の中で国を等しく重み付け。"""
+    from scripts.joblock_cause import country_weights
+    rows = {}
+    for g in sorted(d[group].dropna().unique()):
+        s = d[(d[group] == g) & d[y].notna() & d.w.notna()]
+        j, o = s[s.country == jp], s[s.country.isin(others)]
+        pj = float(np.average(j[y], weights=j.w))
+        wo = country_weights(o)
+        po = float((o[y] * wo).sum() / wo.sum())
+        rows[g] = {"jp": pj, "others": po, "diff": pj - po}
+    return pd.DataFrame(rows).T
+
+
+def main_groups(reps=300):
+    """§16: 不満の超過が働き方の群に集中しているか。"""
+    d = load()
+    d["group"] = work_group(d)
+    d["ageband"] = np.select([d.age25 == 1, d.age35 == 1, d.age45 == 1, d.age55 == 1],
+                             ["25-34", "35-44", "45-54", "55-65"], "16-24")
+    d.loc[d.age25.isna(), "ageband"] = np.nan
+    others = [c for c in OECD if c in set(d.country)]
+    keep = d[d.country.isin(others + ["JPN"])]
+    lines = ["# PIAAC 2023 働き方の群ごとの不満の超過(§16)"]
+    for col in ["group", "ageband"]:
+        est = excess_by_group(keep, col, "JPN", others)
+        rng = np.random.default_rng(0)
+        b = pd.concat([excess_by_group(resample_within(keep, rng), col, "JPN", others)["diff"].rename(i)
+                       for i in range(reps)], axis=1)
+        est["lo"], est["hi"] = b.quantile(0.025, axis=1), b.quantile(0.975, axis=1)
+        est["n_jp"] = keep[keep.country == "JPN"].groupby(col).size()
+        lines += ["", f"## {col}", est.round(3).to_string()]
+        est.to_csv(OUT / f"piaac_groups_{col}.csv")
+    (OUT / "piaac_groups.txt").write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
+
 def main_health(reps=300):
     """§14: 健康の評価で「評価の厳しさ」を確かめる。"""
     d = load()
@@ -188,4 +235,9 @@ def main_health(reps=300):
 
 if __name__ == "__main__":
     import sys
-    main_health() if "health" in sys.argv else main()
+    if "health" in sys.argv:
+        main_health()
+    elif "groups" in sys.argv:
+        main_groups()
+    else:
+        main()

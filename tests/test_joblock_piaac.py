@@ -156,3 +156,26 @@ def test_run_models_drops_missing_vars_and_labels_models():
     assert (out.model == "M").all() and "bx1" in out.index and "bz1" not in out.index
     assert out.loc["share1", "est"] == pytest.approx(out.loc["bx1", "est"])
     assert out.loc["n_jp", "est"] == 200
+
+
+def test_work_group():
+    from scripts.joblock_piaac import work_group
+    d = pd.DataFrame({"fixed_term": [0, 0, 0, 1, np.nan, 0], "D2_Q07a": [4, 3, 6, 5, 4, np.nan]})
+    g = work_group(d)
+    assert list(g[:4]) == ["大企業・無期", "中小企業・無期", "大企業・無期", "有期"]
+    assert pd.isna(g[4]) and pd.isna(g[5])
+
+
+def test_excess_by_group():
+    from scripts.joblock_piaac import excess_by_group
+    d = pd.DataFrame({
+        "country": ["J", "J", "J", "A", "A", "B", "B", "B", "B", "A"],
+        "g":       ["x", "x", "y", "x", "y", "x", "x", "y", "y", np.nan],
+        "w":       [1.0, 3.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+        "dissat":  [1.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.0]})
+    e = excess_by_group(d, "g", "J", ["A", "B"])
+    assert e.loc["x", "jp"] == pytest.approx(0.25)
+    assert e.loc["x", "others"] == pytest.approx(0.5)      # A 1.0, B 0.0 を等しく
+    assert e.loc["y", "others"] == pytest.approx(0.25)     # A 0.0, B 0.5
+    assert e.loc["y", "diff"] == pytest.approx(0.75)
+    assert list(e.index) == ["x", "y"]
