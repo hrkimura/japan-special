@@ -108,29 +108,33 @@ def fig_cells(d):
 
 def fig_cause():
     c = pd.read_csv(OUT / "cause_oaxaca.csv", index_col=0)
-    a = c[c.model == "A"]
-    blocks = [("中身", "仕事の中身\n(面白さ、役に立つ等)"), ("人間関係", "職場の人間関係"), ("報酬", "報酬\n(安定・収入・昇進)"),
-              ("負担", "負担\n(ストレス、休みにくさ等)"), ("裁量", "時間の裁量"), ("属性", "年齢・性別・学歴等"),
-              ("share", "合計")]
-    fig, ax = plt.subplots(figsize=(7.5, 4.2))
-    for k, (ref, col, lab, off) in enumerate([("1", "#257de0", "他国の傾きで計算", -0.18),
-                                              ("2", JP_C, "日本の傾きで計算", 0.18)]):
-        y = [i + off for i in range(len(blocks))]
-        est = [a.loc[b + ref, "est"] * 100 for b, _ in blocks]
-        lo = [a.loc[b + ref, "lo"] * 100 for b, _ in blocks]
-        hi = [a.loc[b + ref, "hi"] * 100 for b, _ in blocks]
+    c = c[c.model == "A"]
+    p = pd.read_csv(OUT / "piaac_oaxaca.csv", index_col=0)
+    pa, pl = p[p.model == "P-A"], p[p.model == "P-L"]
+    rows = [(c, "share", "ISSP: 本人が評価した\n仕事の条件(全体)"),
+            (c, "中身", "  うち 仕事の中身\n  (おもしろい等)"),
+            (c, "人間関係", "  うち 職場の人間関係"),
+            (pa, "share", "PIAAC: 頻度や程度で\n尋ねた仕事の中身(全体)"),
+            (pl, "生活満足度", "PIAAC: 生活全体の満足度")]
+    fig, ax = plt.subplots(figsize=(7.5, 4.4))
+    for ref, col, lab, off in [("1", "#257de0", "他国の傾きで計算", -0.18), ("2", JP_C, "日本の傾きで計算", 0.18)]:
+        y = [i + off for i in range(len(rows))]
+        est = [t.loc[b + ref, "est"] * 100 for t, b, _ in rows]
+        lo = [t.loc[b + ref, "lo"] * 100 for t, b, _ in rows]
+        hi = [t.loc[b + ref, "hi"] * 100 for t, b, _ in rows]
         ax.barh(y, est, height=0.34, color=col, label=lab)
         ax.errorbar(est, y, xerr=[[e - l for e, l in zip(est, lo)], [h - e for e, h in zip(est, hi)]],
                     fmt="none", ecolor="#444444", lw=1, capsize=2)
-    ax.set_yticks(range(len(blocks)), [l for _, l in blocks], fontsize=8.5)
+    ax.set_yticks(range(len(rows)), [l for _, _, l in rows], fontsize=8.5)
     ax.invert_yaxis()
+    ax.axhline(2.5, color="#bbbbbb", lw=0.8, ls="--")
     ax.axvline(0, color="#7a7a7a", lw=0.8)
     ax.set_xlabel("日本の不満な人の多さ(他国との差)のうち、説明できる割合(%)")
-    ax.legend(loc="upper right", frameon=False, fontsize=8)
+    ax.legend(loc="lower right", frameon=False, fontsize=8)
     ax.grid(axis="x", color="#ececec", lw=0.6)
     ax.set_axisbelow(True)
-    ax.set_title("日本の不満の多さの半分〜全部を、主に仕事の中身と職場の人間関係で説明できる", fontsize=10)
-    fig.text(0.01, 0.005, "ISSP 2015、20〜64歳の被雇用者。仕事の条件は本人の評価。横線は95%区間。", fontsize=7, color="#666666")
+    fig.text(0.01, 0.005, "ISSP 2015(20〜64歳)、PIAAC 2023(16〜65歳)の被雇用者。負の値は、その違いからは日本の不満がむしろ少ないと予測されること。横線は95%区間。",
+             fontsize=6.5, color="#666666")
     fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.savefig(OUT / "note_cause.png", dpi=200)
 
