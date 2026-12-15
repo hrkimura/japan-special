@@ -126,3 +126,33 @@ def test_usable_vars():
     d.loc[(d.country == "B") & (d.index % 5 < 2), "z"] = np.nan
     assert usable_vars(d, ["x", "y", "z"], "J", ["A", "B", "C", "D"]) == ["x"]
     assert usable_vars(d, ["x", "z"], "J", ["A", "B", "C", "D", "E", "F", "G", "H", "I"]) == ["x", "z"]
+
+
+def test_health_range():
+    r = _raw(3)
+    r["I2_Q03"] = [1, 5, 7]
+    o = recode(r, "X")
+    assert o.I2_Q03[0] == 1 and o.I2_Q03[1] == 5 and pd.isna(o.I2_Q03[2])
+
+
+def test_run_models_drops_missing_vars_and_labels_models():
+    from scripts.joblock_piaac import run_models
+    rng = np.random.default_rng(1)
+    parts = []
+    for c, shift in [("JPN", 1.5), ("AUT", 0.0), ("BEL", 0.2)]:
+        n = 200
+        x = rng.normal(shift, 1, n)
+        parts.append(pd.DataFrame({"country": c, "w": 1.0, "x": x, "z": rng.normal(size=n) if c != "JPN" else np.nan,
+                                   "dissat": (x + rng.normal(size=n) > 1).astype(float)}))
+    d = pd.concat(parts, ignore_index=True)
+    d["v"] = np.where(d.country == "JPN", 1.0, np.nan)
+    out, lines = run_models(d, {"M": (["x", "z", "v"], {"bx": ["x"], "bz": ["z"], "bv": ["v"]})}, reps=5)
+    assert any("除いた変数 ['z', 'v']" in l for l in lines)
+    assert all(isinstance(l, str) for l in lines)
+    assert {"est", "lo", "hi"} <= set(out.columns)
+    assert out.loc["share1", "lo"] <= out.loc["share1", "hi"]
+    out2, _ = run_models(d, {"M": (["x", "z", "v"], {"bx": ["x"], "bz": ["z"], "bv": ["v"]})}, reps=5)
+    pd.testing.assert_frame_equal(out, out2)
+    assert (out.model == "M").all() and "bx1" in out.index and "bz1" not in out.index
+    assert out.loc["share1", "est"] == pytest.approx(out.loc["bx1", "est"])
+    assert out.loc["n_jp", "est"] == 200

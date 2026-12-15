@@ -111,12 +111,15 @@ def fig_cause():
     c = c[c.model == "A"]
     p = pd.read_csv(OUT / "piaac_oaxaca.csv", index_col=0)
     pa, pl = p[p.model == "P-A"], p[p.model == "P-L"]
+    h = pd.read_csv(OUT / "piaac_health_oaxaca.csv", index_col=0)
+    ph = h[h.model == "P-H"]
     rows = [(c, "share", "ISSP: 本人が評価した\n仕事の条件(全体)"),
             (c, "中身", "  うち 仕事の中身\n  (おもしろい等)"),
             (c, "人間関係", "  うち 職場の人間関係"),
             (pa, "share", "PIAAC: 頻度や程度で\n尋ねた仕事の中身(全体)"),
-            (pl, "生活満足度", "PIAAC: 生活全体の満足度")]
-    fig, ax = plt.subplots(figsize=(7.5, 4.4))
+            (pl, "生活満足度", "PIAAC: 生活全体の満足度"),
+            (ph, "健康の評価", "PIAAC: 自分の健康の評価")]
+    fig, ax = plt.subplots(figsize=(7.5, 4.8))
     for ref, col, lab, off in [("1", "#257de0", "他国の傾きで計算", -0.18), ("2", JP_C, "日本の傾きで計算", 0.18)]:
         y = [i + off for i in range(len(rows))]
         est = [t.loc[b + ref, "est"] * 100 for t, b, _ in rows]

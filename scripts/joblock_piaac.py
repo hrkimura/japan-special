@@ -17,7 +17,7 @@ RANGES = {
     "H2_Q08a": (1, 5), "H2_Q08b": (1, 5), "H2_Q08c": (1, 5), "H2_Q08d": (1, 5), "H2_Q04a": (1, 5), "H2_Q04b": (1, 5),
     "H2_Q14a": (1, 5), "H2_Q14b": (1, 5), "H2_Q09a": (1, 5), "H2_Q09b": (1, 5), "H2_Q09c": (1, 5), "H2_Q10": (1, 5),
     "H2_Q03a": (1, 5), "H2_Q13b": (1, 3), "H2_Q13c": (1, 3), "H2_Q01": (1, 5), "H2_Q12": (1, 5), "H2_Q07a": (1, 5),
-    "D2_Q11_C": (0, 60), "D2_Q07a": (1, 6), "EDCAT7_TC1": (1, 7), "I2_Q05": (0, 10),
+    "D2_Q11_C": (0, 60), "D2_Q07a": (1, 6), "EDCAT7_TC1": (1, 7), "I2_Q05": (0, 10), "I2_Q03": (1, 5),
     "READWORKC2_T1": (-20, 20), "WRITWORKC2": (-20, 20), "NUMWORKC2": (-20, 20), "ICTWORKC2": (-20, 20),
     "INFLUENCEC2_T1": (-20, 20),
 }
@@ -110,6 +110,34 @@ def load():
     return pd.concat(parts, ignore_index=True)
 
 
+def run_models(d, models, reps):
+    """models: 名前 → (変数, ブロック)。(結果の表, 記録の行) を返す。"""
+    lines = []
+    rows = []
+    present = [c for c in OECD if c in set(d.country)]
+    for name, (cols, blocks) in models.items():
+        kept = usable_vars(d, cols, "JPN", present)
+        lines.append(f"## {name}: 除いた変数 {[c for c in cols if c not in kept]}")
+        cols = kept
+        blocks = {k: [c for c in v if c in kept] for k, v in blocks.items()}
+        blocks = {k: v for k, v in blocks.items() if v}
+        ok = usable_countries(d[d.country.isin(OECD)], cols)
+        others = [c for c in OECD if c in ok]
+        lines.append(f"## {name}(比較群 {len(others)}か国、除いた国 {sorted(set(OECD) - set(others))})")
+        est = oaxaca(d, "dissat", cols, blocks, jp="JPN", others=others)
+        rng = np.random.default_rng(0)
+        keep = d[d.country.isin(others + ["JPN"])]
+        b = pd.DataFrame([oaxaca(resample_within(keep, rng), "dissat", cols, blocks, jp="JPN", others=others)
+                          for _ in range(reps)])
+        q = b.quantile([0.025, 0.975])
+        rows.append(pd.DataFrame({"est": est, "lo": q.loc[0.025], "hi": q.loc[0.975]}).assign(model=name))
+        lines.append(f"  日本 n={est['n_jp']}、比較群 n={est['n_oth']}、差 {est['gap']:.3f}")
+        for k in ["share"] + list(blocks):
+            lines.append(f"  {k}: 参照1 {est[k + '1']:.3f} [{q.loc[0.025, k + '1']:.3f}, {q.loc[0.975, k + '1']:.3f}]、"
+                         f"参照2 {est[k + '2']:.3f} [{q.loc[0.025, k + '2']:.3f}, {q.loc[0.975, k + '2']:.3f}]")
+    return pd.concat(rows), lines
+
+
 def main(reps=300):
     d = load()
     a_cols = sum(BLOCKS.values(), [])
@@ -125,32 +153,9 @@ def main(reps=300):
     lines.append(f"日本で20%超が欠測の変数: {list(miss_jp[miss_jp > 0.2].index)}")
     models = {"P-A": (a_cols, BLOCKS), "P-L": (a_cols + ["I2_Q05"], BLOCKS | {"生活満足度": ["I2_Q05"]}),
               "P-M": (a_cols + CHANGE, BLOCKS | {"勤め先での変化": CHANGE, "仕事内容の変更": ["task_changed"]})}
-    rows = []
-    present = [c for c in OECD if c in set(d.country)]
-    for name, (cols, blocks) in models.items():
-        kept = usable_vars(d, cols, "JPN", present)
-        lines.append(f"## {name}: 除いた変数 {[c for c in cols if c not in kept]}")
-        cols = kept
-        blocks = {k: [c for c in v if c in kept] for k, v in blocks.items()}
-        blocks = {k: v for k, v in blocks.items() if v}
-        ok = usable_countries(d[d.country.isin(OECD + ["JPN"])], cols)
-        if "JPN" not in ok:
-            lines.append(f"## {name}: 日本の欠測が多く計算しない")
-            continue
-        others = [c for c in OECD if c in ok]
-        lines.append(f"## {name}(比較群 {len(others)}か国、除いた国 {sorted(set(OECD) - set(others))})")
-        est = oaxaca(d, "dissat", cols, blocks, jp="JPN", others=others)
-        rng = np.random.default_rng(0)
-        keep = d[d.country.isin(others + ["JPN"])]
-        b = pd.DataFrame([oaxaca(resample_within(keep, rng), "dissat", cols, blocks, jp="JPN", others=others)
-                          for _ in range(reps)])
-        q = b.quantile([0.025, 0.975])
-        rows.append(pd.DataFrame({"est": est, "lo": q.loc[0.025], "hi": q.loc[0.975]}).assign(model=name))
-        lines.append(f"  日本 n={est['n_jp']}、比較群 n={est['n_oth']}、差 {est['gap']:.3f}")
-        for k in ["share"] + list(blocks):
-            lines.append(f"  {k}: 参照1 {est[k + '1']:.3f} [{q.loc[0.025, k + '1']:.3f}, {q.loc[0.975, k + '1']:.3f}]、"
-                         f"参照2 {est[k + '2']:.3f} [{q.loc[0.025, k + '2']:.3f}, {q.loc[0.975, k + '2']:.3f}]")
-    pd.concat(rows).to_csv(OUT / "piaac_oaxaca.csv")
+    out, more = run_models(d, models, reps)
+    lines += more
+    out.to_csv(OUT / "piaac_oaxaca.csv")
     from scripts.joblock_cause import std_diff
     jp_cols = [c for c in a_cols + ["I2_Q05"] + CHANGE if d.loc[d.country == "JPN", c].notna().any()]
     sd = std_diff(d[d.country.isin(OECD + ["JPN"])], jp_cols, jp="JPN",
@@ -161,5 +166,26 @@ def main(reps=300):
     print("\n".join(lines))
 
 
+def main_health(reps=300):
+    """§14: 健康の評価で「評価の厳しさ」を確かめる。"""
+    d = load()
+    d["poor_health"] = (d.I2_Q03 >= 4).astype(float).where(d.I2_Q03.notna())
+    t = country_table(d, ["poor_health", "I2_Q05"])
+    lines = ["# PIAAC 2023 健康の評価(§14)", ""]
+    for c in ["poor_health", "I2_Q05"]:
+        s = t[c].dropna()
+        lines.append(f"{c}: 日本 {t.loc['JPN', c]:.3f}、大きい方から {rank_desc(s, 'JPN'):.0f}/{len(s)}位、"
+                     f"OECD他国平均 {s[s.index.isin(OECD)].mean():.3f}")
+    a_cols = sum(BLOCKS.values(), [])
+    models = {"P-H": (a_cols + ["I2_Q03"], BLOCKS | {"健康の評価": ["I2_Q03"]}),
+              "P-LH": (a_cols + ["I2_Q05", "I2_Q03"], BLOCKS | {"生活満足度": ["I2_Q05"], "健康の評価": ["I2_Q03"]})}
+    out, more = run_models(d, models, reps)
+    out.to_csv(OUT / "piaac_health_oaxaca.csv")
+    lines += more
+    (OUT / "piaac_health.txt").write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    main_health() if "health" in sys.argv else main()
