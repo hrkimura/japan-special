@@ -113,31 +113,35 @@ def fig_cause():
     pa, pl = p[p.model == "P-A"], p[p.model == "P-L"]
     h = pd.read_csv(OUT / "piaac_health_oaxaca.csv", index_col=0)
     ph = h[h.model == "P-H"]
-    rows = [(c, "share", "ISSP: 本人が評価した\n仕事の条件(全体)"),
-            (c, "中身", "  うち 仕事の中身\n  (おもしろい等)"),
-            (c, "人間関係", "  うち 職場の人間関係"),
-            (pa, "share", "PIAAC: 頻度や程度で\n尋ねた仕事の中身(全体)"),
-            (pl, "生活満足度", "PIAAC: 生活全体の満足度"),
-            (ph, "健康の評価", "PIAAC: 自分の健康の評価")]
-    fig, ax = plt.subplots(figsize=(7.5, 4.8))
-    for ref, col, lab, off in [("1", "#257de0", "他国の傾きで計算", -0.18), ("2", JP_C, "日本の傾きで計算", 0.18)]:
-        y = [i + off for i in range(len(rows))]
-        est = [t.loc[b + ref, "est"] * 100 for t, b, _ in rows]
-        lo = [t.loc[b + ref, "lo"] * 100 for t, b, _ in rows]
-        hi = [t.loc[b + ref, "hi"] * 100 for t, b, _ in rows]
-        ax.barh(y, est, height=0.34, color=col, label=lab)
-        ax.errorbar(est, y, xerr=[[e - l for e, l in zip(est, lo)], [h - e for e, h in zip(est, hi)]],
-                    fmt="none", ecolor="#444444", lw=1, capsize=2)
-    ax.set_yticks(range(len(rows)), [l for _, _, l in rows], fontsize=8.5)
+    rows = [(c, "share", "仕事の条件の本人の評価\n(おもしろい、経営との関係など)", "ISSP"),
+            (pa, "share", "頻度や程度で尋ねた仕事の中身\n(裁量、締め切り、学びなど)", "PIAAC"),
+            (pl, "生活満足度", "生活全体の満足度", "PIAAC"),
+            (ph, "健康の評価", "自分の健康の評価", "PIAAC")]
+    fig, ax = plt.subplots(figsize=(7.5, 4.0))
+    ax.axvspan(-100, 0, color="#f4f4f4", zorder=0)
+    for i, (t, b, lab, src) in enumerate(rows):
+        est = [t.loc[b + r, "est"] * 100 for r in "12"]
+        lo = min(t.loc[b + r, "lo"] for r in "12") * 100
+        hi = max(t.loc[b + r, "hi"] for r in "12") * 100
+        col = JP_C if min(est) > 0 else "#7a7a7a"
+        ax.plot([lo, hi], [i, i], color="#999999", lw=1.2, zorder=2)
+        ax.barh(i, max(est) - min(est), left=min(est), height=0.42, color=col, zorder=3)
+        rng = f"{min(est):.0f}〜{max(est):.0f}%".replace("-", "−")
+        ax.text(hi + 3, i, rng, va="center", fontsize=8.5)
+    ax.set_yticks(range(len(rows)), [f"{r[2]}【{r[3]}】" for r in rows], fontsize=8.5)
     ax.invert_yaxis()
-    ax.axhline(2.5, color="#bbbbbb", lw=0.8, ls="--")
-    ax.axvline(0, color="#7a7a7a", lw=0.8)
-    ax.set_xlabel("日本の不満な人の多さ(他国との差)のうち、説明できる割合(%)")
-    ax.legend(loc="lower right", frameon=False, fontsize=8)
+    ax.set_xlim(-100, 160)
+    ax.axvline(0, color="#444444", lw=0.9)
+    ax.axvline(100, color="#444444", lw=0.9, ls="--")
+    ax.text(100, -0.75, "100%: 差を全部説明", ha="center", fontsize=7.5, color="#444444")
+    ax.text(3, -0.75, "0%: 説明しない", ha="left", fontsize=7.5, color="#444444")
+    ax.text(-55, -0.75, "負: 日本の不満はむしろ\n少ないはずと予測される", ha="center", va="center", fontsize=7, color="#666666")
+    ax.set_ylim(3.6, -1.0)
+    ax.set_xlabel("日本で不満な人が多いこと(他国との差)のうち、その違いで説明できる割合(%)")
     ax.grid(axis="x", color="#ececec", lw=0.6)
     ax.set_axisbelow(True)
-    fig.text(0.01, 0.005, "ISSP 2015(20〜64歳)、PIAAC 2023(16〜65歳)の被雇用者。負の値は、その違いからは日本の不満がむしろ少ないと予測されること。横線は95%区間。",
-             fontsize=6.5, color="#666666")
+    fig.text(0.01, 0.005, "棒の幅は、計算の仕方(影響の大きさを他国と日本のどちらから取るか)による結果の幅。細い線は95%区間を含めた幅。"
+             "ISSP 2015・PIAAC 2023 の被雇用者。", fontsize=6.3, color="#666666")
     fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.savefig(OUT / "note_cause.png", dpi=200)
 
