@@ -179,3 +179,4 @@ def test_excess_by_group():
     assert e.loc["y", "others"] == pytest.approx(0.25)     # A 0.0, B 0.5
     assert e.loc["y", "diff"] == pytest.approx(0.75)
     assert list(e.index) == ["x", "y"]
+
