@@ -8,3 +8,7 @@ mutants/
 *.aux
 *.log
 *.out
+
+# 災害の分析で取得したデータと中間出力
+disaster/cache/
+disaster/output/
