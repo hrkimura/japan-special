@@ -125,6 +125,7 @@ def main(reps=300):
         "B": (a_cols + IMPORTANCE, BLOCKS | {"期待": IMPORTANCE}),
         "C2": (FACTUAL, {"客観的な項目": FACTUAL}),
         "C3": (a_cols + ["ers", "mrs"], BLOCKS | {"答え方": ["ers", "mrs"]}),
+        "D2": (a_cols + ["v50"], BLOCKS | {"移りにくさ": ["v50"]}),
     }
     lines = ["# 日本で不満な人が多い原因の切り分け(§10)", ""]
     rows = []

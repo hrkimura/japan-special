@@ -108,6 +108,7 @@ def fig_cells(d):
 
 def fig_cause():
     c = pd.read_csv(OUT / "cause_oaxaca.csv", index_col=0)
+    cb, cd = c[c.model == "B"], c[c.model == "D2"]
     c = c[c.model == "A"]
     p = pd.read_csv(OUT / "piaac_oaxaca.csv", index_col=0)
     pa, pl = p[p.model == "P-A"], p[p.model == "P-L"]
@@ -115,9 +116,11 @@ def fig_cause():
     ph = h[h.model == "P-H"]
     rows = [(c, "share", "仕事の条件の本人の評価\n(おもしろい、経営との関係など)", "ISSP"),
             (pa, "share", "頻度や程度で尋ねた仕事の中身\n(裁量、締め切り、学びなど)", "PIAAC"),
+            (cb, "期待", "仕事に求めるもの(期待の高さ)", "ISSP"),
+            (cd, "移りにくさ", "同じくらい良い仕事の\n見つけにくさ", "ISSP"),
             (pl, "生活満足度", "生活全体の満足度", "PIAAC"),
             (ph, "健康の評価", "自分の健康の評価", "PIAAC")]
-    fig, ax = plt.subplots(figsize=(7.5, 4.0))
+    fig, ax = plt.subplots(figsize=(7.5, 5.0))
     ax.axvspan(-100, 0, color="#f4f4f4", zorder=0)
     for i, (t, b, lab, src) in enumerate(rows):
         est = [t.loc[b + r, "est"] * 100 for r in "12"]
@@ -127,7 +130,7 @@ def fig_cause():
         ax.plot([lo, hi], [i, i], color="#999999", lw=1.2, zorder=2)
         ax.barh(i, max(est) - min(est), left=min(est), height=0.42, color=col, zorder=3)
         rng = f"{min(est):.0f}〜{max(est):.0f}%".replace("-", "−")
-        ax.text(hi + 3, i, rng, va="center", fontsize=8.5)
+        ax.text(max(hi, 0) + 3, i, rng, va="center", fontsize=8.5)
     ax.set_yticks(range(len(rows)), [f"{r[2]}【{r[3]}】" for r in rows], fontsize=8.5)
     ax.invert_yaxis()
     ax.set_xlim(-100, 160)
@@ -136,7 +139,7 @@ def fig_cause():
     ax.text(100, -0.75, "100%: 差を全部説明", ha="center", fontsize=7.5, color="#444444")
     ax.text(3, -0.75, "0%: 説明しない", ha="left", fontsize=7.5, color="#444444")
     ax.text(-55, -0.75, "負: 日本の不満はむしろ\n少ないはずと予測される", ha="center", va="center", fontsize=7, color="#666666")
-    ax.set_ylim(3.6, -1.0)
+    ax.set_ylim(len(rows) - 0.4, -1.0)
     ax.set_xlabel("日本で不満な人が多いこと(他国との差)のうち、その違いで説明できる割合(%)")
     ax.grid(axis="x", color="#ececec", lw=0.6)
     ax.set_axisbelow(True)
