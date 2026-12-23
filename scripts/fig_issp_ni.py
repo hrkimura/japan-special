@@ -64,9 +64,11 @@ def main():
     b.text(p["JPN"] + 2, yy["JPN"], f"日本 {yy['JPN']:.0f}%", color=JP, va="center", fontsize=8.5, fontweight="bold")
     b.text(p["JPN"] - 2, (yy["JPN"] + p["JPN"]) / 2, f"予測 {p['JPN']:.0f}%\n差 +{yy['JPN'] - p['JPN']:.0f}ポイント",
            color=JP, va="center", ha="right", fontsize=7.5)
-    for k in ["SVN", "CHE", "EST"]:
+    pos = {"USA": (1.2, 0, "left"), "GBR": (1.2, 0, "left"), "DEU": (-1.2, 0, "right"), "FRA": (1.2, 0, "left"),
+           "KOR": (1.2, 0, "left"), "IND": (-1.2, 0, "right"), "RUS": (0, -3.2, "center")}
+    for k, (dx, dy, ha) in pos.items():
         if k in yy.index:
-            b.text(p[k] + 1.2, yy[k], JA[k], fontsize=7, color=SUB, va="center")
+            b.text(p[k] + dx, yy[k] + dy, JA[k], fontsize=7, color=SUB, va="center", ha=ha)
     b.set_xlim(0, 100)
     b.set_ylim(0, 100)
     b.set_xlabel("国の特徴(統合Aの5因子)からの予測(%)")
